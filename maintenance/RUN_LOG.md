@@ -6843,3 +6843,18 @@ No new figures or sources.
 **Discoverability:** README sales row, `AGENTS_INDEX.md` role, `llms.txt` sales line, the `sales-enablement` description (1,008/1,024; `which tools does this prospect use`, made room by dropping the redundant `executing sales sequences`), its agent table and its phrase list.
 
 **No count change** (96 / 19 / 17), so the About text, badges, manifests and router tables were not edited.
+
+## 2026-11-29 — Marketing Ops Architect: lifecycle stages carry date-entered stamps
+
+**Health check (clean, no P0).** The marketplace and both plugin manifests (`saas-marketing` 1.4.7, `campaign-board` 1.0.0) jq-parse with their required fields. All 19 skills have `name` + `description`, and every description is within 1,024 characters. There are 96 agents across the 17 CI directories and 0 broken internal `.md` links across 269 tracked Markdown files. The AEO/GEO playbook "Last reviewed" date (2026-11-22) is inside 90 days. Public counts 96/19/17 match the live GitHub About.
+
+**Pulled from the backlog:** the 11-24 P2 on two unowned analytic traps from C-Kapsalis/devils-analyst (MIT), named as next-oldest in the 11-28 entry. Only part (a) was done, to keep the run to one change. The P1 items are still blocked on issue #1 decisions and on star/usage thresholds.
+
+**Gap evidence.** `stage.entered`, `date stamp`, `current stage` and `censor` grep to zero across `analytics/` and the analytics skill. The source trap was read this run: row C13 of `skills/audit/references/crm-lifecycle.md` (repo pushed 2026-11-28, licence MIT via the GitHub API).
+
+**Shipped (both copies byte-identical, lint passed):** `analytics-marketing-ops-architect` Rule 1 now requires a date-entered stamp on every stage, written once and never overwritten. Monthly funnel counts use stage-entry dates, conversion is compared between records created in the same month, and a stage with no stamp counts as an instrumentation gap. The wording stays vendor-neutral and tells the reader to check what their CRM does. The Lead Lifecycle deliverable now lists the stamp each stage writes. Attribution is inline. CHANGELOG `[Unreleased]`.
+
+**No count change** (96 / 19 / 17), so the About text, badges, index surfaces and manifests were not edited.
+
+**Next oldest:** part (b) of the same item (censored retention across cohorts of different ages, for the Performance Analyst's *Maturity* section).
+
