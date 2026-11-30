@@ -6880,3 +6880,19 @@ No new figures or sources.
 
 **No count change** (96 / 19 / 17), so the About text, badges, index surfaces and manifests were not edited.
 
+
+## 2026-11-30 — Scout: ENHANCED the PPC Strategist (ChatGPT Ads conversion campaigns and the Max Bid retirement)
+
+**Job:** [SKILL_SCOUT.md](SKILL_SCOUT.md), one iteration. **This run ENHANCED.**
+
+**Focus:** paid/social, the oldest in the rotation (last 11-25). The last five scout runs were ENHANCE, so rule 4 put an ADD hunt first. It failed the gap test. The paid program layer stays with `paid-media-budget-optimizer` (11-05, 11-14, 11-17). Cloud marketplaces are owned by `partner-ecosystem-marketer` (killed 09-07, 09-12 and 10-12). An "assistant-platform ads specialist" would split the PPC Strategist's AI-answer-surface section, which is one buy decision. Sponsored Agents are a closed alpha, which makes them a fad-risk format, not a role. No agent was manufactured.
+
+**Source:** [SeePm/paid-skills](https://github.com/SeePm/paid-skills) (5★, Apache-2.0, created 2026-11-16, pushed 11-24). Its `media-audit/references/chatgpt-ads.md` names conversion-campaign facts our 09-25 section lacked. Every fact was re-read at the source in OpenAI's Help Center (eleven articles, read 2026-11-30 with curl), and nothing was taken from SeePm's text.
+
+**Gap evidence.** Our section said only "conversion measurement with a pixel". `Conversions API`, `oppref`, `Target CPA` (ChatGPT context), `view-through`, `advanced matching` and `HubSpot` were all absent from its ChatGPT Ads text.
+
+**Shipped (both copies byte-identical, lint passed):** the new subsection *Conversion campaigns: what the platform can optimize toward, and what it cannot see* in `paid-media-ppc-strategist`, with six numbered points. (1) One standard event, fixed at creation. Custom events are not optimizable, so a campaign that can only see a form fill will buy form fills; route it to the Conversion Signal Engineer. (2) Click vs impression billing, the one-day view-through window, and the click winning when both qualify. (3) Target CPA and Target CPC from 9 Nov 2026, Max Bid and Max CPC retiring 1 Jan 2027, and Rule 10 anchoring carried over. (4) `oppref` surviving redirects, plus pixel and CAPI deduplicated on a shared event ID. (5) Automatic advanced matching on by default goes to `ops-legal-compliance`, and modeled conversions are treated as the platform's estimate. (6) Reconciling totals before calling a discrepancy. The subsection also covers the HubSpot connection and its Business/Enterprise admin gate, and formats (the multi-image test, Sponsored Agents in closed alpha, undocumented learning or frequency rules). Also refreshed: the *What you get* paragraph (weekly daily-budget mechanics, home-country hold, sub-national geo, bid adjustments, three one-way doors), the custom-audience floor for bid adjustments and the net audience after exclusions, and first-buy gate 1. **Correction:** the Temporary Chat exclusion cited on 09-25 is no longer stated on OpenAI's *Ads in ChatGPT* page, so it was removed.
+
+**Discoverability:** the frontmatter description, the AGENTS_INDEX row, the README Paid Media row, llms.txt, the `paid-media-ops` agent table, two new router lines, and the full phrase list. In the skill `description:`, "should we advertise on ChatGPT" (kept in the full list) was swapped for "ChatGPT Ads Target CPA, ChatGPT Ads conversion tracking". The description is now 1,007 characters.
+
+**No count change** (96 / 19 / 17), so the About text, badges, CITATION, manifests and orchestrator tables were not edited.
