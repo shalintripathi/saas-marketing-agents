@@ -6867,3 +6867,16 @@ No new figures or sources.
 **Shipped (both copies byte-identical, lint passed):** a new subsection in `analytics-performance-analyst`, *Censored cohorts: retention a young cohort has not had time to lose*, placed after *Maturity*. Its four rules: mark unreached cells, average month-N only over cohorts aged at least N (size-weighted, cohort count printed), compare at equal age, and split by billing term, reading annual cohorts at first renewal. It also sets a start-of-month churn denominator and cites Kaplan–Meier (1958, DOI checked) with its non-informative-censoring caveat. The Cohort Analysis Report deliverable now applies the rules. The billing-term rule and the KM framing are ours; the source supplied the censored-grid trap. Ideas only, credited in-file.
 
 **Discoverability:** frontmatter description, the AGENTS_INDEX row, the README Analytics row, llms.txt, and the `marketing-analytics` description. In that description "why do newer cohorts retain better" replaced "how do I track ChatGPT traffic in GA4", which is kept in the full list; the description is now 998 chars. Four phrases were added under *More phrases that route here*. **No count change** (96 / 19 / 17), so the About text, badges and manifests were not edited.
+
+## 2026-11-30 — social-media-ops router: unsourced benchmarks replaced with own-history rules
+
+**Health check (clean, no P0).** The marketplace and both plugin manifests (`saas-marketing` 1.4.7, `campaign-board` 1.0.0) jq-parse with their required fields. All 19 skills have `name` + `description`, every description is within 1,024 characters, and lint passes on all 96 agents across the 17 CI directories. There are 0 broken internal `.md` links across 269 tracked Markdown files. The AEO/GEO playbook "Last reviewed" date (2026-11-22) is inside 90 days. Public counts 96/19/17 match the live GitHub About.
+
+**Pulled from the backlog:** the 11-25 P2 on the `social-media-ops` SKILL benchmark block. The P1 items are still blocked on issue #1 decisions and star/usage thresholds.
+
+**Shipped:** the *Performance Baselines (B2B SaaS)* and *Key Metrics by Platform* blocks (about 60 unsourced figures, among them "employee advocacy reach: 3-5x") are replaced by *Reading Social Metrics*. It has five rules and a per-platform track-and-owner table, and each row was checked against that agent's own Success Metrics. The fixed X follower-growth, YouTube subscriber-growth and LinkedIn/X engagement-rate targets in Quality Requirements were removed or re-based too. The SKILL `description:` is unchanged. No agent file was edited, so the dual-copy rule does not apply. CHANGELOG `[Unreleased]`.
+
+**Deferred:** a repo-wide `3-5x` grep turned up `pmm-customer-advocacy` line 164 (unsourced "25-35% of new customer acquisitions" and "ROI of 3-5x"). It was filed as a new P2 rather than fixed this run. The remaining `3-5x` hits are posting cadences (plan inputs), not outcome claims.
+
+**No count change** (96 / 19 / 17), so the About text, badges, index surfaces and manifests were not edited.
+

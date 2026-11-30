@@ -287,15 +287,14 @@ The Social Media Operations skill coordinates a team of 9 specialist agents to b
 - Hashtag strategy: 3-5 relevant hashtags per post
 - Engagement: Comment on 5-10 relevant posts daily
 - Connection growth: 10-50 relevant connections per week
-- Monthly engagement rate: 2-5% (comments, likes, shares relative to followers)
+- Engagement rate: read against the page's own history, printed with the impressions behind it (see Reading Social Metrics)
 
 **Twitter/X Standards**
 - Tweets: Original daily tweets plus retweets/replies
 - Brevity: Concise, punchy, under 280 characters (or short threads)
 - Engagement: Reply to 5-10 relevant tweets daily
 - Conversations: Participate in trending/relevant topics
-- Follower growth: 50-200 new followers per month (organic)
-- Engagement rate: 1-3% (likes, retweets, replies relative to impressions)
+- Engagement rate: read against the account's own history, printed with the impressions behind it (see Reading Social Metrics)
 
 **YouTube Standards**
 - Video quality: Professional production (clear audio, proper lighting)
@@ -305,7 +304,6 @@ The Social Media Operations skill coordinates a team of 9 specialist agents to b
 - Engagement: Respond to comments within 24 hours
 - Playlist strategy: Organize content for series and related watching
 - CTAs: Links to website, landing pages, or next content piece
-- Subscriber growth: 50-200 new subscribers per month (mature channels)
 
 **Community Standards**
 - Authenticity: Honest participation, provide value before any ask
@@ -322,71 +320,24 @@ The Social Media Operations skill coordinates a team of 9 specialist agents to b
 - Performance tracking: Clicks, conversions, sentiment measured
 - Relationship: Professional communication and mutual respect
 
-### Performance Baselines (B2B SaaS)
+### Reading Social Metrics (no universal benchmarks)
 
-**LinkedIn Growth**
-- Company followers: 100-500 per month (depending on company size and industry)
-- Post engagement rate: 2-5% (likes, comments, shares)
-- Thought leadership posts: 10-20% engagement rate (higher than promotional)
-- Employee shares: 3-5x amplification of reach vs. company-only posting
-- LinkedIn traffic: 10-30% of total organic traffic (mature programs)
+This skill states **no fixed growth, engagement, click-through or advocacy targets**. Published social benchmarks rarely describe a company like yours: follower growth, engagement rate, CTR, watch time, karma and advocacy reach move with company size, category, channel age, audience maturity and content mix. Each specialist's **Success Metrics** section carries the measurement rules for its platform. Every output from this team follows the same five:
 
-**Twitter/X Growth**
-- Followers: 50-200 per month (organic, depends on niche and activity)
-- Tweet engagement rate: 1-3% (retweets, likes, replies)
-- Trending topics: 5-10 participations per month
-- Impressions per tweet: 500-2,000 (varies by follower count and engagement)
-- Click-through rate: 1-3% to website or landing pages
+1. **Read against your own history.** Compare a metric with this account's own prior periods, split by content type, CTA or traffic source where they behave differently. State no target that the account's own data cannot support.
+2. **Print the count behind every rate.** An engagement rate comes with its impressions, a CTR with its CTA and impression base, and a subscription share with both counts. A rate built on a small sample is labelled directional.
+3. **Measure advocacy reach; don't assert it.** The extra reach that employee and executive shares add over the page alone is a ratio computed from your own advocacy data, reported with the post count. It depends on how many people actually share and how big their networks are, so it describes your program, not an industry multiplier. (See `social-linkedin-strategist`, *Employee Advocacy Reach Multiplier*.)
+4. **Treat attribution as a claim.** "Sourced from LinkedIn/X/YouTube/Reddit" depends on the model: first-touch, self-reported and multi-touch give different answers. Attribution-model definition belongs to `analytics-marketing-ops-architect`.
+5. **Causation needs a control.** A claim that social activity *caused* a downstream outcome (a lead, a shorter sales cycle, a higher win rate) needs a comparison group, not a correlation.
 
-**YouTube Growth**
-- Subscribers: 50-300 per month (highly variable, depends on niche)
-- Watch time: 4,000+ hours per year (monetization threshold)
-- View duration: 40%+ of video length (indicator of quality content)
-- Click-through rate: 2-5% (on CTAs and links)
-- Playlist completion rate: 40-60% (series engagement)
-
-**Reddit Participation**
-- Karma accumulation: 1,000-5,000 per month (community-dependent)
-- Upvotes per comment: 10-50 (depends on relevance and subreddit)
-- Post participation: 5-10 substantive contributions per week
-- Community perception: Helpful, authoritative, non-spammy
-- Soft conversion: 1-5% of engaged Redditors visiting website/free trial
-
-**Community Metrics**
-- Monthly active members: 5-20% of total members
-- Discussion threads: 2-4 per week
-- User-generated content: 10-30% of total content
-- Community sentiment: Positive tone, helpful culture
-- Retention: 30-50% of members active after 3 months
-
-### Key Metrics by Platform
-
-**LinkedIn**
-- Profile completeness: 100%
-- Follower growth rate: 10-30% month-over-month
-- Post engagement rate: 2-5%
-- Click-through rate to website: 1-2%
-- Employee advocacy reach: 3-5x company reach
-
-**Twitter**
-- Follower growth: 50-200 per month
-- Tweet engagement rate: 1-3%
-- Tweet impressions: 500-2,000 per post
-- Retweet rate: 5-10% of impressions
-- Click rate: 1-3% of impressions
-
-**YouTube**
-- Subscriber growth: 50-300 per month
-- Watch time: 100+ hours per month (baseline)
-- Average view duration: 40-60% of video length
-- Click-through rate: 2-5%
-- Playlist completion: 40-60%
-
-**Reddit**
-- Comment upvotes: 10-50 per contribution
-- Karma: 1,000-5,000 per month
-- Perceived credibility: High (based on comment quality)
-- Referral traffic: 2-5% of total visits
+| Platform | What to track (no target implied) | Owner |
+|---|---|---|
+| LinkedIn | Follower trend, engagement rate with impressions, CTR by CTA, measured advocacy ratio, newsletter subscribers as a share of followers | `social-linkedin-strategist` |
+| X | Engagement rate with impressions, CTR by CTA, substantive replies and quote posts, share of voice in chosen conversations | `social-twitter-strategist` |
+| YouTube | View trend, CTR by traffic source, retention curve, subscriber trend, leads from video | `social-youtube-producer` |
+| Reddit | Subreddit-specific karma trajectory, answer reception against your own baseline, zero bans or removals (a binary, not a rate), Reddit sessions as a share of your own organic traffic | `social-reddit-specialist` |
+| Community | Net member growth by phase, 30-day activation, active-member share (with both counts), cohort retention, member-to-member answers | `social-community-builder` |
+| Program | An enter-or-hold decision recorded for every platform, cadence kept against capacity, dark social captured through coded self-reported answers, social stated in pipeline terms with the method named | `social-program-lead` |
 
 ### Handoff & Deliverables
 
