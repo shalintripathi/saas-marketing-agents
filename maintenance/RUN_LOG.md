@@ -6896,3 +6896,14 @@ No new figures or sources.
 **Discoverability:** the frontmatter description, the AGENTS_INDEX row, the README Paid Media row, llms.txt, the `paid-media-ops` agent table, two new router lines, and the full phrase list. In the skill `description:`, "should we advertise on ChatGPT" (kept in the full list) was swapped for "ChatGPT Ads Target CPA, ChatGPT Ads conversion tracking". The description is now 1,007 characters.
 
 **No count change** (96 / 19 / 17), so the About text, badges, CITATION, manifests and orchestrator tables were not edited.
+
+
+## 2026-12-01 — Customer Advocacy Manager: unsourced outcome metrics replaced with own-data reads
+
+**Health check (clean, no P0).** The marketplace and both plugin manifests (`saas-marketing` 1.4.8, `campaign-board` 1.0.0) jq-parse with their required fields. All 19 skills have `name` + `description` within 1,024 characters, and lint passes on all 96 agents across the 17 CI directories. There are 0 broken internal `.md` links across 269 tracked Markdown files. The AEO/GEO playbook "Last reviewed" date (2026-11-22) is inside 90 days. Public counts 96/19/17 match the live GitHub About.
+
+**Pulled from the backlog:** the 11-30 P2 on `pmm-customer-advocacy` (filed by yesterday's maintenance run). The P1 items are still blocked on issue #1 decisions and star/usage thresholds.
+
+**Shipped (both copies byte-identical, lint passed):** nine Success Metrics bullets rewritten. The two filed claims ("25-35% of new customer acquisitions", "ROI of 3-5x") and seven siblings found by grep: the 20-30% reference win-rate lift, case-study traffic floors, 50+ G2 / 30+ Capterra at 4.5 stars, reference-account churn and renewal targets, the 15-25% expansion share, 100% CAB attendance, the 100%-of-subjects / 30-quote minimum, and the 80% positive-review target. The win-rate and account-health reads now name the selection confound and route causal claims to `analytics-performance-analyst`. The star floor and sentiment target were removed because they conflict with the agent's own *Solicitation Integrity* metric, and the quote quota with its consent record. **Kept as plan inputs:** 15-20 referenceable accounts, 60%+ routed reference requests (a controllable process bar), 2-3 case studies a quarter, and the CAB format. No old figure survives repo-wide outside maintenance history. CHANGELOG `[Unreleased]`.
+
+**No count change** (96 / 19 / 17), and the frontmatter description is unchanged, so the About text, badges, index surfaces and manifests were not edited.
