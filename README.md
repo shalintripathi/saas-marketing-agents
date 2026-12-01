@@ -38,7 +38,7 @@ Most "marketing prompt" collections are a flat grab-bag: you get 50 clever promp
 This is the opposite. It's a marketing team shaped like a real **B2B SaaS marketing org** — 96 specialist agents with defined roles and hand-offs, plus an orchestrator that turns one brief into assigned sub-tasks. You brief the team; it routes the work.
 
 - 🧑‍💼 **96 role-based agents** across 17 disciplines — content, SEO/AEO, paid media, social, email, design, sales enablement, product marketing, account-based marketing (ABM), growth/PLG, analytics, comms & analyst relations, partnerships, events & field, developer marketing, project management, and client ops — coordinated by the CATALYST orchestrator.
-- 🎛️ **CATALYST orchestrator** — coordinates the specialists for large, multi-channel initiatives.
+- 🎛️ **CATALYST orchestrator** — coordinates the specialists for large, multi-channel initiatives, and has a Review mode that checks one proposal, page, ad or post with the specialist who owns it before it ships.
 - 🔁 **Worked workflows & loops** — ABM, product launch, demand gen, and a weekly content engine you can actually run.
 - 🤖 **AI-search native** — a sourced [AEO/GEO playbook](guides/aeo-geo-playbook.md) we maintain, so your content gets *cited* by ChatGPT, Perplexity, Google AI Overviews, and Copilot.
 - 🧩 **Runs anywhere** — installable as a Claude Code plugin, or copy the plain-Markdown agents into Cursor, Copilot, Aider, or Windsurf.

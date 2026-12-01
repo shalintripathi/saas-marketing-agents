@@ -14,7 +14,7 @@ CATALYST operates on five core principles:
 
 2. **Phase-Based Progress**: Work flows through six distinct phases (Discovery → Strategy → Foundation → Build → Launch → Optimize) with quality gates ensuring readiness before advancement.
 
-3. **Flexibility in Scope**: Three operating modes allow CATALYST to scale from micro-campaigns (5-10 agents, 1-5 days) to full annual strategies (all 96 agents, 12+ weeks).
+3. **Flexibility in Scope**: A Review mode for checking one asset, plus three planning modes, let CATALYST scale from a single proposal or page to micro-campaigns (5-10 agents, 1-5 days) to full annual strategies (all 96 agents, 12+ weeks).
 
 4. **Data-Driven Decision Making**: Every phase produces metrics, insights, and validated assumptions that feed downstream work and inform optimization.
 
@@ -151,7 +151,9 @@ CATALYST's roster is **96 specialized agents** across **17 category disciplines*
 - Enterprise Client Onboarding Strategist
 - ROI & Revenue Impact Analyst
 
-## Three Operating Modes
+## Operating Modes
+
+Three planning modes follow. A fourth, **CATALYST-Review**, checks one asset before it ships (2-4 specialists, no phases); its steps are in the orchestrator's `SKILL.md` under *Review mode*.
 
 ### CATALYST-Full: Complete Annual Strategy
 

@@ -1,16 +1,21 @@
 ---
 name: catalyst-orchestrator
-description: "Master orchestrator for B2B SaaS marketing campaigns using the CATALYST framework (Coordinated Agents for Targeted, Analytics-Led, Year-round SaaS Transformation). Coordinates 96 specialist agents across 17 marketing disciplines. Use this skill for ANY large-scale marketing initiative: full GTM launches, annual marketing plans, multi-channel campaigns, quarterly planning, or any task requiring coordination across content, SEO, paid media, social, email, design, sales enablement, product marketing, analytics, project management, and client operations. Also triggers on: marketing strategy, campaign plan, GTM launch, quarterly plan, marketing ops, full-funnel campaign, marketing audit, growth plan."
+description: "Orchestrator for the 96-agent B2B SaaS marketing team (CATALYST), used two ways. Review: before a marketing asset ships (proposal or bid, landing page, homepage, ad, email, social post, profile, pitch deck, press release, onboarding or in-product copy), check it with the specialist who owns that asset: claims traced to proof, the right sender's voice, fit for the channel it runs on, and whether it reads as AI-written. Planning: GTM launches, annual and quarterly plans, multi-channel campaigns and marketing audits, routed across content, SEO, paid media, social, email, design, sales, product marketing, analytics and ops. Adapts to non-SaaS businesses and says which rules it set aside. Also triggers on: review this before I send it, check this copy, critique this proposal, does this sound AI-written, run it past the marketing team, marketing strategy, campaign plan, GTM launch, quarterly plan, full-funnel campaign, marketing audit, growth plan."
 ---
 
 # CATALYST Orchestrator: Master Marketing Framework
 
 ## Step 0 (always first): Load brand context
 
-**Before routing any work or producing any deliverable, look for a `brand-context.md` file** in the user's project root (also check `./.claude/brand-context.md` and `./docs/brand-context.md`). It holds the company's ICP, positioning, messaging pillars, citable proof, voice, banned words, and compliance constraints.
+**Before routing any work or producing any deliverable, find the `brand-context.md` for this work.** It holds the company's ICP, positioning, messaging pillars, citable proof, voice, banned words, and compliance constraints.
+
+**Where to look, in order:** the project root; `./.claude/brand-context.md`; `./docs/brand-context.md`; then any other `brand-context.md` inside the project (skip `node_modules/`, `.git/` and build output). If more than one turns up, use the one that belongs to whoever the asset speaks for, and say which file you used.
+
+**One project, more than one sender.** A file can hold more than one voice, for example a company and a named spokesperson, or two brands under one roof. Mark each with a section heading such as `## Sender: <name>`, holding that sender's proof, voice and constraints, and put shared facts above the first one. Use only the section matching the sender of the asset in hand. Never lend one sender's case studies, rates or credentials to another. If the sender isn't clear from the request, ask that one question before drafting.
 
 - **If it exists:** read it in full and treat it as binding for this run. Pass its contents to every specialist agent you route work to, along with the task brief. Its "Rules for agents reading this file" section overrides an agent's own defaults.
-- **If it does not exist:** say so, point the user at the template ([`templates/brand-context.md`](../../templates/brand-context.md)), and offer to generate a filled draft by interviewing them or by reading their website and existing content. Then proceed with explicitly-labelled assumptions — never silently invented ones.
+- **If it does not exist, draft it now. Don't just offer to.** Build a first version from what this project already contains: project instructions (`CLAUDE.md`, `AGENTS.md`, `README`), website or landing-page copy in the repo, existing marketing docs, notes the user has kept, and what the user has said in this conversation. Follow the [template](../../templates/brand-context.md)'s sections. Every field you can't source gets a `[NEEDS INPUT: …]` marker. Proof (customers, numbers, results, credentials) is copied only from a source you can point to, never inferred. Save it as `brand-context.md` in the project root and tell the user the path and the list of open gaps, in a few lines. They can edit or delete it. Then carry on with the task. A review or a Micro run does not wait for the gaps to be filled; a Full or Sprint plan asks for the gaps that would change the plan first. If the user has asked you not to write files, keep the draft in the conversation and use it from there.
+- **When the user corrects a fact, a word choice or a rule mid-run,** add it to the file (§14 *Corrections & learnings*, or the banned-words list) in the same turn, so the next run doesn't repeat the mistake.
 
 **Non-negotiable regardless of which path applies:** do not invent customer names, metrics, funding, integrations, certifications, or outcomes. Only proof recorded in `brand-context.md` (or supplied directly in the request) may be used as fact. Where a claim would help but no evidence exists, emit a `[NEEDS INPUT: …]` marker in the deliverable rather than a plausible-sounding guess.
 
@@ -22,13 +27,62 @@ Brand context is what turns generic B2B SaaS output into output that sounds like
 
 CATALYST (Coordinated Agents for Targeted, Analytics-Led, Year-round SaaS Transformation) is the master orchestration framework for enterprise-scale B2B SaaS marketing. It coordinates 96 specialized agents across 17 disciplines executing campaigns from strategy through optimization. CATALYST is designed for organizations that need simultaneous execution across multiple disciplines—not sequential waterfall, but parallel execution with intelligent coordination, quality gates, and escalation procedures.
 
-CATALYST operates in three modes:
+CATALYST operates in four modes:
 
-1. **CATALYST-Full**: Complete annual planning (96 agents, 12+ weeks) for comprehensive GTM launches and year-round marketing strategy
-2. **CATALYST-Sprint**: Focused 2-4 week campaigns (20-30 agents) for quarterly planning or major product launches  
-3. **CATALYST-Micro**: Rapid 1-5 day execution (5-10 agents) for tactical campaigns or immediate needs
+1. **CATALYST-Review**: Check one asset before it ships (2-4 agents, minutes). See [Review mode](#review-mode-check-one-asset-before-it-ships) below.
+2. **CATALYST-Micro**: Rapid 1-5 day execution (5-10 agents) for tactical campaigns or immediate needs
+3. **CATALYST-Sprint**: Focused 2-4 week campaigns (20-30 agents) for quarterly planning or major product launches
+4. **CATALYST-Full**: Complete annual planning (96 agents, 12+ weeks) for comprehensive GTM launches and year-round marketing strategy
 
-All three modes flow through six phase gates ensuring strategic clarity before build-out and data-driven optimization post-launch.
+Micro, Sprint and Full flow through six phase gates ensuring strategic clarity before build-out and data-driven optimization post-launch. Review skips the phases.
+
+**Pick the lightest mode that does the job,** and say which one you picked and why in one line. A one-person company, a services business or a single product page rarely needs Sprint or Full. When a heavier mode is asked for anyway, name the disciplines you are leaving out because they don't apply (no paid budget, no sales team, no events), rather than inventing work for them.
+
+**Not B2B SaaS?** The agents are written for B2B SaaS. For a consumer product, a services firm, a freelancer or a local business, still run them, and state at the top of the output which rules you set aside because they assume a SaaS motion (trials, MQLs, ACV, a sales team). The proof, claims and format checks apply to everyone.
+
+## Review mode: check one asset before it ships
+
+Use this when the user shares an asset, or asks to check, review, critique, tighten or "run it past the team". Also use it on your own drafts: before you hand the user any client-facing asset you wrote in a CATALYST run, review it this way first, unasked. Assets include proposals and bids, landing pages and homepages, ads, emails, social posts, profiles and bios, pitch decks, press releases, case studies, in-product and onboarding copy, and pricing pages.
+
+1. **Brand context** (Step 0). In Review mode, missing gaps never block the review.
+2. **Pin down four things:** the asset, the channel it will appear on, who it speaks for (the sender), and who reads it. If the sender is ambiguous and the file has more than one, ask that one question.
+3. **Load the owner** from the table below, plus `ops-quality-assurance`. Add `ops-legal-compliance` when the asset makes health, financial, legal, safety or regulated claims, quotes testimonials, or targets minors. Read each file in full (see [Routing](#routing-load-the-specialist-never-paraphrase-it)).
+4. **Run five checks:**
+   - **Claims.** Trace every number, customer name, result, credential and comparison to `brand-context.md` or the user's own words. Cut each unsupported one or mark it `[NEEDS INPUT: …]`. Never fill the gap with an estimate presented as fact.
+   - **Sender and reader.** It uses this sender's voice and this sender's proof only. It opens with the reader's problem or goal, not the product's features. Any term the product team coined is explained or replaced.
+   - **Channel fit.** It will render where it is going: plain-text fields that don't render markdown, character and word limits, link rules, and the platform's own posting rules. Check the platform's current rules when they matter, and say when you couldn't.
+   - **Reads as written by a person.** Look for the tells: a generic opener, padding in threes, empty intensifiers, every paragraph the same length, a summary that repeats the body, and phrasing the reader's peers wouldn't use. Fix them in the sender's voice. When the asset is a draft CATALYST itself wrote, run this check in a fresh subagent that didn't write it.
+   - **The owner agent's own rules.** Apply its Critical Rules and deliverable standards, and name the ones that changed something.
+5. **Return, in this order:**
+   - a one-line verdict: *ship*, *ship after fixes*, or *rewrite*;
+   - a **Keep / Change / Cut** table, giving the check or agent rule behind each row;
+   - the revised asset in full, ready to paste;
+   - open `[NEEDS INPUT]` items, each phrased as one question the user can answer in a line.
+
+   Keep it short enough to approve in one reply. Ask at most one question before reviewing, and only when the answer would change the asset (usually: which real result can we cite?).
+
+**Who owns which asset:**
+
+| Asset | Owner agent(s) |
+|---|---|
+| Proposal, bid, statement of work, RFP answer | `sales-proposal-architect` |
+| Cold email or outbound sequence | `sales-outbound-strategist` |
+| Sales deck or one-pager | `sales-enablement-content-creator`, `design-presentation-designer` |
+| Landing page, homepage, signup page | `design-ui-landing-page-specialist`, `analytics-conversion-rate-optimizer`, `pmm-messaging-architect` |
+| Homepage hero or positioning line | `pmm-positioning-strategist`, `pmm-messaging-architect` |
+| Pricing page | `pmm-pricing-packaging-strategist` |
+| In-product or onboarding copy | `growth-plg-activation-strategist`, `analytics-conversion-rate-optimizer` |
+| Ad (search, social, display) | `paid-media-creative-strategist`, `design-ad-creative-producer` |
+| Marketing or lifecycle email, newsletter | `email-copywriter` |
+| LinkedIn post or profile | `social-linkedin-strategist` |
+| X post or reply | `social-twitter-strategist` |
+| Reddit or forum post or comment | `social-reddit-specialist` |
+| Video or short-form script | `content-video-script-writer` |
+| Blog post or article | `content-copywriter`, `seo-content-optimizer` |
+| Case study or testimonial | `content-case-study-producer`, `pmm-customer-advocacy` |
+| Press release or announcement | `comms-pr-strategist` |
+| Local listing or location page | `seo-local-and-international` |
+| Anything else | the closest specialist in the [Routing](#routing-load-the-specialist-never-paraphrase-it) table, named in the output |
 
 ## The Team / How It Works
 
@@ -55,6 +109,37 @@ All three modes flow through six phase gates ensuring strategic clarity before b
 | **Client Operations** | 4 agents | Client reporting, QA, financial tracking, legal compliance |
 
 **Total: 17 Disciplines × 96 Specialist Agents**
+
+### Routing: load the specialist, never paraphrase it
+
+"Routing work to an agent" means that agent's file becomes the instructions for that piece of work. Its rules, its checks and its deliverable format are the value; the one-line summary in the table above is not. So, every time CATALYST routes a task:
+
+1. **Load the file.** Working inline, Read the agent file in full before producing that agent's part. Delegating to a subagent, give it the file's absolute path and tell it to read the whole file before anything else, together with `brand-context.md` and the task brief. A subagent given only a role name has not been routed.
+2. **Show the routing.** Every deliverable names the agent file(s) it came from and the specific rules or sections it applied, e.g. *"Applied: `social-reddit-specialist` Rules 2 and 5; `ops-quality-assurance` claim check"*. If a rule changed the output (a claim cut, a format changed), say which one.
+3. **No file, no citation.** Never attribute output to an agent whose file was not read in this run. If you skipped a specialist to save time, say so in the deliverable, so the user knows which checks did not run.
+4. **Prefer fewer agents, fully read,** over many agents skimmed. A Micro run or a review usually needs two to four files.
+
+Agent files live in the plugin's skill folders. Paths are relative to this skill's directory (the folder holding this `SKILL.md`): `../<skill-folder>/agents/<agent-file>.md`.
+
+| Discipline | Skill folder | Agent files (add `.md`) |
+|---|---|---|
+| Content | `content-marketing` | `content-program-lead`, `content-blog-strategist`, `content-copywriter`, `content-case-study-producer`, `content-whitepaper-architect`, `content-newsletter-curator`, `content-thought-leadership-ghostwriter`, `content-video-script-writer`, `content-customer-education-strategist`, `content-operations-manager` |
+| SEO & AI search | `seo-growth` | `seo-program-lead`, `seo-technical-auditor`, `seo-keyword-researcher`, `seo-content-optimizer`, `seo-link-building-strategist`, `seo-ai-search-optimizer`, `seo-local-and-international`, `seo-programmatic-strategist` |
+| Paid media | `paid-media-ops` | `paid-media-ppc-strategist`, `paid-media-social-ads-specialist`, `paid-media-creative-strategist`, `paid-media-budget-optimizer`, `paid-media-programmatic-buyer`, `paid-media-attribution-analyst`, `paid-media-sponsorship-syndication-buyer`, `paid-media-conversion-signal-engineer` |
+| Social | `social-media-ops` | `social-program-lead`, `social-linkedin-strategist`, `social-twitter-strategist`, `social-reddit-specialist`, `social-youtube-producer`, `social-community-builder`, `social-influencer-partnerships`, `social-podcast-strategist`, `social-listening-analyst` |
+| Email | `email-marketing-ops` | `email-program-lead`, `email-lifecycle-architect`, `email-copywriter`, `email-automation-engineer`, `email-deliverability-specialist`, `email-newsletter-growth-strategist` |
+| Design | `design-ops` | `design-ui-landing-page-specialist`, `design-brand-identity-strategist`, `design-presentation-designer`, `design-content-visual-designer`, `design-ad-creative-producer`, `design-creative-operations-lead` |
+| Sales enablement | `sales-enablement` | `sales-enablement-program-lead`, `sales-outbound-strategist`, `sales-discovery-coach`, `sales-deal-strategist`, `sales-enablement-content-creator`, `sales-proposal-architect`, `sales-pipeline-analyst`, `sales-solutions-engineer`, `sales-conversational-agent-strategist` |
+| Product marketing | `product-marketing-ops` | `pmm-positioning-strategist`, `pmm-messaging-architect`, `pmm-launch-manager`, `pmm-competitive-intelligence`, `pmm-customer-advocacy`, `pmm-pricing-packaging-strategist`, `pmm-integrated-campaign-strategist`, `pmm-founder-led-gtm-strategist`, `pmm-brand-demand-strategist`, `pmm-international-gtm-strategist`, `pmm-agent-readiness-strategist`, `pmm-acquisition-integration-strategist`, `pmm-public-sector-strategist` |
+| ABM | `abm-ops` | `abm-account-based-strategist` |
+| Growth | `growth-ops` | `growth-plg-activation-strategist`, `growth-interactive-demo-strategist`, `growth-customer-marketing-lead` |
+| Analytics | `marketing-analytics` | `analytics-performance-analyst`, `analytics-conversion-rate-optimizer`, `analytics-demand-planner`, `analytics-customer-insights-researcher`, `analytics-data-storyteller`, `analytics-gtm-data-strategist`, `analytics-marketing-ops-architect`, `analytics-martech-stack-strategist`, `analytics-marketing-ai-ops-lead` |
+| Comms | `comms-ops` | `comms-pr-strategist`, `comms-analyst-relations-manager` |
+| Partnerships | `partnerships-ops` | `partner-ecosystem-marketer`, `partner-channel-program-architect` |
+| Events | `events-ops` | `events-field-marketing-strategist` |
+| Developer marketing | `developer-marketing-ops` | `devmkt-developer-audience-strategist` |
+| Project management | `marketing-project-mgmt` | `pm-campaign-coordinator`, `pm-resource-allocator`, `pm-client-success-manager`, `pm-marketing-ops-scrum-master` |
+| Client ops | `client-operations` | `ops-quality-assurance`, `ops-legal-compliance`, `ops-reporting-specialist`, `ops-financial-tracker` |
 
 ### CATALYST Phase Architecture
 
@@ -262,9 +347,9 @@ Analyzes performance data, identifies optimization opportunities, tests variatio
 
 ## How to Use
 
-### Invoking CATALYST: Three Operating Modes
+### Invoking CATALYST: Operating Modes
 
-Choose the CATALYST mode based on your initiative scope:
+Choose the CATALYST mode based on your initiative scope. For a single asset that already exists or is about to ship, use [Review mode](#review-mode-check-one-asset-before-it-ships); the three planning modes follow.
 
 #### **CATALYST-Full**: Annual Planning & Major GTM Launches
 - **Use when**: Annual marketing planning, major product launch, market entry, comprehensive strategy refresh
@@ -521,7 +606,7 @@ The following playbooks are included in the agents/ directory to guide execution
 
 CATALYST is designed for coordinated, multi-phase campaigns. Do NOT use CATALYST if:
 
-- You need a **single-asset request** (e.g., "write a blog post") → Use specific category skill instead
+- You need **one new asset written from scratch** (e.g., "write a blog post") → Use the specific category skill instead. To **check** an asset, including one a category skill just wrote, use CATALYST [Review mode](#review-mode-check-one-asset-before-it-ships).
 - You need **tactical execution only** (e.g., "create an email") without strategy → Use specific category skill
 - You need **immediate execution without planning** → Use CATALYST-Micro for rapid mode
 - You need **ad-hoc consulting** (e.g., "should we do ABM?") → Use Strategy & Planning category
@@ -530,8 +615,8 @@ CATALYST is designed for coordinated, multi-phase campaigns. Do NOT use CATALYST
 
 ## Getting Started with CATALYST
 
-0. **Load Brand Context**: Read `brand-context.md` (see [Step 0](#step-0-always-first-load-brand-context)). If it's missing, offer the [template](../../templates/brand-context.md) before going further.
-1. **Assess Initiative Scope**: Is this CATALYST-Full (annual), CATALYST-Sprint (quarterly), or CATALYST-Micro (urgent)?
+0. **Load Brand Context**: Read `brand-context.md` (see [Step 0](#step-0-always-first-load-brand-context)). If it's missing, draft and save one from the project's own material, with `[NEEDS INPUT]` gaps, before going further.
+1. **Assess Initiative Scope**: Is this CATALYST-Review (one asset), CATALYST-Micro (urgent), CATALYST-Sprint (quarterly), or CATALYST-Full (annual)?
 2. **Review Current State**: Do you have existing strategy (skip to Phase 2) or starting fresh (start at Phase 0)?
 3. **Identify Key Stakeholders**: Who needs to approve strategy? Who owns execution?
 4. **Allocate Resources**: Which agents/categories do you need? Full team or focused subset?
