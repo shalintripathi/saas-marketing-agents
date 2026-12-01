@@ -6907,3 +6907,20 @@ No new figures or sources.
 **Shipped (both copies byte-identical, lint passed):** nine Success Metrics bullets rewritten. The two filed claims ("25-35% of new customer acquisitions", "ROI of 3-5x") and seven siblings found by grep: the 20-30% reference win-rate lift, case-study traffic floors, 50+ G2 / 30+ Capterra at 4.5 stars, reference-account churn and renewal targets, the 15-25% expansion share, 100% CAB attendance, the 100%-of-subjects / 30-quote minimum, and the 80% positive-review target. The win-rate and account-health reads now name the selection confound and route causal claims to `analytics-performance-analyst`. The star floor and sentiment target were removed because they conflict with the agent's own *Solicitation Integrity* metric, and the quote quota with its consent record. **Kept as plan inputs:** 15-20 referenceable accounts, 60%+ routed reference requests (a controllable process bar), 2-3 case studies a quarter, and the CAB format. No old figure survives repo-wide outside maintenance history. CHANGELOG `[Unreleased]`.
 
 **No count change** (96 / 19 / 17), and the frontmatter description is unchanged, so the About text, badges, index surfaces and manifests were not edited.
+
+
+## 2026-12-01 — Scout: ENHANCED the Content Optimizer (internal link routing to conversion pages)
+
+**Job:** [SKILL_SCOUT.md](SKILL_SCOUT.md), one iteration. **This run ENHANCED.**
+
+**Focus:** content/SEO, the oldest in the rotation (last 11-27). The last six scout runs were ENHANCE, so rule 4 put an ADD hunt first. It failed the gap test a thirteenth time. Every skill in [Illyism/seo-skills](https://github.com/Illyism/seo-skills) maps to an existing owner: migration, internal linking, YouTube SEO, AI-crawler blocking, directories and PR, comparison pages, and a proof knowledge base (ledger). No agent was manufactured.
+
+**Source:** Illyism/seo-skills (2,268★) added an MIT licence on 2026-11-27, the same day our ledger dismissed it as unlicensed. Its `internal-linking` skill was read in full. Facts are cited from Google's [Link best practices](https://developers.google.com/search/docs/crawling-indexing/links-crawlable) (read 2026-12-01).
+
+**Gap evidence.** The Content Optimizer's Core Mission already promised "internal linking strategy that distributes authority to high-value pages". But `contextual link`, `footer link`, `link graph` and `reverse internal` all grepped to zero across `seo/` and `content/`, and the deliverable was a generic one-liner. The 10-04 backlog note had flagged this exact residual (a standing-site link-graph audit for rankings, not crawl budget) as owned by no one.
+
+**Shipped (both copies byte-identical, lint passed):** the new section *Route the Traffic You Already Earn to the Pages That Convert* in `seo-content-optimizer`, with six steps: (1) contextual vs template inbound links, never summed; (2) the `<a href>` crawlability check, with failures routed to the Technical Auditor; (3) targets and sources from data, paired by topic, with unmatched targets logged as content gaps; (4) placement and anchors per Google's guidance; (5) hubs only at two or more children, depth read relative to baseline; (6) a before-and-after routing table, dated from the source recrawl and read against control pages through the SEO Change Readout, with conversion changes kept separate. Boundaries are set with the programmatic, blog, link-building, copy and technical owners. The source's numeric thresholds were deliberately not adopted. Also: Rule 5 now names the SEO Change Readout, which closes the 11-27 P2. The deliverable became the **Internal Link Routing Table**, the internal-link metric counts contextual links only, and the frontmatter description names the method.
+
+**Discoverability:** frontmatter description, the AGENTS_INDEX row, the README SEO row, llms.txt, the `seo-growth` agent table, one router line, and the full phrase list. Added to the skill `description:`: "internal linking, blog gets traffic but no signups" (1,009 characters, under the cap).
+
+**No count change** (96 / 19 / 17), so the About text, badges, CITATION, manifests and orchestrator tables were not edited.
