@@ -6,6 +6,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [1.5.0] — 2026-12-02
+
 - **The Launch Manager now decides what happens to an offer after launch, including how to retire a feature** ([`product-marketing/pmm-launch-manager.md`](product-marketing/pmm-launch-manager.md), both copies). A new section, *After the Verdict: The Offer Review*, runs once the outcome is readable. It recommends scale, iterate, re-position, maintain or retire to a named decider, keeps "is it worth keeping" apart from "does the next version deserve money", and routes each funnel gap to its owner. A retirement runs as a launch in reverse, with dated notices, migration, and the capability withdrawn from every sales surface. Ideas from [rocket](https://github.com/mthsg/rocket) (Apache-2.0), written from scratch.
 
 - **The Competitive Intelligence Specialist now reads a competitor's subprocessor list as stack evidence** ([`product-marketing/pmm-competitive-intelligence.md`](product-marketing/pmm-competitive-intelligence.md), both copies). A new row in *Reading a Competitor's Stack from Public Signals* covers the list a competitor publishes under its DPA: what it can name (the vendors that touch its customers' data, and dated additions or replacements), and how firm the read is (Confirmed as of the page date; a missing vendor is Unknown). It reuses the Outbound Strategist's subprocessor-list limits by pointer instead of restating them.
