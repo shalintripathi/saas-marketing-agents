@@ -40,6 +40,37 @@ Micro, Sprint and Full flow through six phase gates ensuring strategic clarity b
 
 **Not B2B SaaS?** The agents are written for B2B SaaS. For a consumer product, a services firm, a freelancer or a local business, still run them, and state at the top of the output which rules you set aside because they assume a SaaS motion (trials, MQLs, ACV, a sales team). The proof, claims and format checks apply to everyone.
 
+### Small team or solo: plan to the hours, not the org chart
+
+When `brand-context.md` or the request shows one to three people doing the marketing, or no paid budget, adjust whichever mode runs:
+
+- **Ask for, or state as an assumption, the hours a week** that are really available for marketing. Every plan fits inside them, replies and follow-up included. A plan that needs more hours than exist is a wish list.
+- **One primary channel, at most one secondary.** Pick them from where the buyers already are (the agents' own evidence rules apply) and say why the others wait. Each extra channel must name the hours it costs before it is added.
+- **Collapse the roles.** The specialists still apply their rules, but the output is one weekly routine for one person, not hand-offs between eleven roles. Merge the deliverables into that routine and drop the coordination overhead (stakeholder updates, resource allocation, sprint ceremonies).
+- **List what was left out** (paid media, ABM, events, analyst relations…) in one line with the trigger that would bring each in, such as "when a paid budget exists" or "once there is a second seller".
+
+### Before drafting any client-facing asset: the proof pass
+
+Drafting first and finding the missing proof afterwards costs the user several rounds of filling in `[NEEDS INPUT]` markers. In Micro, Sprint and Full runs, do this before the first draft of any asset a customer or prospect will see:
+
+1. **List the claims the asset will need** to work: results, numbers, named or anonymised customers, credentials, comparisons, timelines.
+2. **Check each against `brand-context.md`** and what the user has already said.
+3. **Ask for the rest in one batched message,** each gap as a question answerable in a line. Offer the safe alternatives: an anonymised example ("a 40-person logistics company") instead of a named one, a range the user can stand behind, or a process claim ("we review every change against a control group") instead of an outcome claim.
+4. **If the user can't answer now, draft anyway** with the markers in place, and say which ones limit the asset most. Never fill a gap with an invented figure, even an approximate one.
+
+Review mode does the same in one question at most, because the asset already exists.
+
+### Before a launch plan for a new product or offer: go / test / no-go
+
+A launch plan for something that has not yet sold assumes the economics work. Before Phase 1 planning for a new product, new offer, new price point or new market, run this short check with `pmm-pricing-packaging-strategist`, `analytics-demand-planner` and `ops-financial-tracker` (add `pmm-founder-led-gtm-strategist` before product-market fit):
+
+- **Price and margin:** what one customer pays, and what it costs to deliver and support them.
+- **Cost to acquire, by channel:** from the user's own history when it exists. Otherwise give a range labelled as an assumption, with what would confirm it.
+- **Payback and break-even:** how many months to earn the acquisition cost back, and how many customers cover the fixed costs of the plan.
+- **What has to be true:** the two or three assumptions the plan rests on, and the cheapest test of each (a waitlist, a pre-sale, ten sales conversations, a small paid test).
+
+Return a verdict: **go** (plan as asked), **test first** (plan only the tests, with the result that would turn each into a go) or **no-go** (with the reason and what would change it). Every figure is either sourced or labelled as an assumption; this check never invents market sizes, conversion rates or benchmarks. If the user only wants the launch plan, run the plan, keep the verdict at the top, and make the plan's first milestone the riskiest assumption's test.
+
 ## Review mode: check one asset before it ships
 
 Use this when the user shares an asset, or asks to check, review, critique, tighten or "run it past the team". Also use it on your own drafts: before you hand the user any client-facing asset you wrote in a CATALYST run, review it this way first, unasked. Assets include proposals and bids, landing pages and homepages, ads, emails, social posts, profiles and bios, pitch decks, press releases, case studies, in-product and onboarding copy, and pricing pages.
@@ -51,7 +82,7 @@ Use this when the user shares an asset, or asks to check, review, critique, tigh
    - **Claims.** Trace every number, customer name, result, credential and comparison to `brand-context.md` or the user's own words. Cut each unsupported one or mark it `[NEEDS INPUT: …]`. Never fill the gap with an estimate presented as fact.
    - **Sender and reader.** It uses this sender's voice and this sender's proof only. It opens with the reader's problem or goal, not the product's features. Any term the product team coined is explained or replaced.
    - **Channel fit.** It will render where it is going: plain-text fields that don't render markdown, character and word limits, link rules, and the platform's own posting rules. Check the platform's current rules when they matter, and say when you couldn't.
-   - **Reads as written by a person.** Look for the tells: a generic opener, padding in threes, empty intensifiers, every paragraph the same length, a summary that repeats the body, and phrasing the reader's peers wouldn't use. Fix them in the sender's voice. When the asset is a draft CATALYST itself wrote, run this check in a fresh subagent that didn't write it.
+   - **Reads as written by a person.** Run the [human-voice loop](#human-voice-loop-score-rewrite-stop) below.
    - **The owner agent's own rules.** Apply its Critical Rules and deliverable standards, and name the ones that changed something.
 5. **Return, in this order:**
    - a one-line verdict: *ship*, *ship after fixes*, or *rewrite*;
@@ -60,6 +91,16 @@ Use this when the user shares an asset, or asks to check, review, critique, tigh
    - open `[NEEDS INPUT]` items, each phrased as one question the user can answer in a line.
 
    Keep it short enough to approve in one reply. Ask at most one question before reviewing, and only when the answer would change the asset (usually: which real result can we cite?).
+
+### Human-voice loop: score, rewrite, stop
+
+Copy that reads as machine-written loses trust before the reader weighs the argument. This loop runs inside every review, and on any client-facing asset CATALYST drafts.
+
+1. **Score with a reader who didn't write it.** When CATALYST wrote the draft, the scoring runs in a fresh subagent that has not seen the drafting, given the asset, the channel, the reader and the sender's voice section. Score 1 to 10 on one question: *would this reader believe a competent person in the sender's role wrote this by hand?*
+2. **Name the tells behind the score**, quoted from the text: a generic or flattering opener; padding in threes; empty intensifiers ("truly", "seamless", "robust"); every sentence or paragraph the same length and shape; a closing summary that repeats the body; abstractions where a specific (a number, a name, a step) belongs; phrasing the reader's peers wouldn't use; a voice that drifts from the sender's.
+3. **Rewrite only what the tells point at,** in the sender's voice, keeping every claim, fact and `[NEEDS INPUT]` marker intact. Removing a tell never licenses adding a new claim.
+4. **Stop** at a score of 8 or more, after a round that gains less than one point, or after three rounds, whichever comes first. More rounds past that tend to sand the copy flat.
+5. **Report** the final score, the rounds run and the main tells removed, in one line under the verdict.
 
 **Who owns which asset:**
 
