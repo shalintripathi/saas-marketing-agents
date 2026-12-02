@@ -6937,3 +6937,19 @@ No new figures or sources.
 **Also checked:** the 11-23 P3 copy-drift item on `catalyst-strategy.md`. The only remaining diff is the `templates/brand-context.md` relative path, which is correct for each copy's location, so it was closed with no change.
 
 **No count change** (96 / 19 / 17), and the frontmatter description is unchanged, so the About text, badges, index surfaces and manifests were not edited.
+
+## 2026-12-02 — Scout: ENHANCED the Launch Manager (the post-launch offer review)
+
+**Job:** [SKILL_SCOUT.md](SKILL_SCOUT.md), one iteration. **This run ENHANCED.**
+
+**Focus:** PMM/sales/GTM, the oldest in the rotation (last 11-28). The last seven scout runs were ENHANCE, so rule 4 put an ADD hunt first. It failed the gap test again: sales-to-CS handover (enhanced 09-24), ICP drift (Ops Architect), territory planning (sales ops, out of scope) and a product-retirement role (section-sized, see below) are all owned or too narrow (ledger). No agent was manufactured.
+
+**Source:** [mthsg/rocket](https://github.com/mthsg/rocket) (Apache-2.0, created 2026-12-01), a full product-marketing method. `SKILL.md` and `reference/review.md` read in full. Ideas only, written from scratch, credited in-file.
+
+**Gap evidence.** The Launch Manager's retrospective judges the launch, but nothing on the roster decided what happens to the offer after it: `feature retirement` grepped to zero, `sunset` existed only inside the acquisition context (`pmm-acquisition-integration-strategist` Rule 6), and the launch manager had no maintain or retire outcome at all.
+
+**Shipped (both copies byte-identical, lint passed):** the new section *After the Verdict: The Offer Review* in `pmm-launch-manager`. It covers five outcomes (scale, iterate, re-position, maintain, retire) recommended to a decider named in advance, and two questions kept apart (keep the offer as it stands? fund the next increment?), with sunk cost, existing revenue and request backlogs ruled out as reasons to fund. It adds a six-row gap table routing each funnel break to its owning agent, credit only beyond a comparison, "not readable yet" as an open review with a reread date, and maintain as an active decision that takes the offer out of the roadmap story. Retirement runs as a launch in reverse: a maintain-versus-retire comparison with team-sourced costs, affected accounts by renewal date, the acquisition agent's notice standard, a dated withdrawal from every claim surface, and a competitor rebuttal. Also: Critical Rule 11, a Core Mission line, the **Offer Review & Retirement Plan** deliverable, the **Offer Review Closure** metric, and a longer frontmatter description.
+
+**Discoverability:** frontmatter description, the AGENTS_INDEX row, llms.txt (Product Marketing Ops line), the `product-marketing-ops` agent table, the full phrase list ("should we keep investing in this feature", "should we retire this feature", "feature deprecation", "sunset a plan"), and the README routing row ("should we retire this feature"). The skill `description:` already names "product sunsets", so it was left as is under the cap.
+
+**No count change** (96 / 19 / 17), so the About text, badges, CITATION, manifests and orchestrator tables were not edited.
