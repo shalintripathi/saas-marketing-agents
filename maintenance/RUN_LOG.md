@@ -6924,3 +6924,16 @@ No new figures or sources.
 **Discoverability:** frontmatter description, the AGENTS_INDEX row, the README SEO row, llms.txt, the `seo-growth` agent table, one router line, and the full phrase list. Added to the skill `description:`: "internal linking, blog gets traffic but no signups" (1,009 characters, under the cap).
 
 **No count change** (96 / 19 / 17), so the About text, badges, CITATION, manifests and orchestrator tables were not edited.
+
+
+## 2026-12-02 — Competitive Intelligence: competitor subprocessor lists as stack evidence
+
+**Health check (clean, no P0).** The marketplace and both plugin manifests jq-parse with their required fields. All 19 skills have a `SKILL.md` with `name` + `description`. 0 broken internal `.md` links. The AEO/GEO playbook "Last reviewed" date (2026-11-22) is inside 90 days. Public counts 96/19 match the live GitHub About description.
+
+**Pulled from the backlog:** the 11-28 P2 reciprocal pointer from `pmm-competitive-intelligence` to the Outbound Strategist's subprocessor-list limits. The P1 items are still blocked on issue #1 decisions and star/usage thresholds. Grep confirmed `subprocessor` was absent from the agent.
+
+**Shipped (both copies byte-identical, lint passed):** one row in the public-signal table of *Reading a Competitor's Stack from Public Signals*. It names what the list can show, labels listed vendors Confirmed as of the page date and missing ones Unknown, and points to limits 1–4 in `sales-outbound-strategist` (*Act on the Signal, Open on the Problem*) rather than restating them. Limit 5 (angle, never opener) is outbound-only and is marked so.
+
+**Also checked:** the 11-23 P3 copy-drift item on `catalyst-strategy.md`. The only remaining diff is the `templates/brand-context.md` relative path, which is correct for each copy's location, so it was closed with no change.
+
+**No count change** (96 / 19 / 17), and the frontmatter description is unchanged, so the About text, badges, index surfaces and manifests were not edited.
