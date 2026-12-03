@@ -6,6 +6,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+- **Moving to a new ESP no longer costs you suppressions or sender reputation.** The Email Deliverability Specialist now runs the deliverability leg of an ESP migration (*Moving to a New ESP*): every sender and contact writer still pointed at the old platform found, suppressions rebuilt from suppression exports (never a subscriber list) and read back by reason, new DKIM published beside the old records while DMARC is held still, streams moved in slices against the old platform's baseline, and a table of what can and cannot be undone. Ideas from [badass-courses/email-skills](https://github.com/badass-courses/email-skills) (MIT), rewritten from scratch. Both dual-located copies; lint 2/2; no count change (96 agents / 19 skills).
 - **A creator found in LinkedIn Creator Marketplace now reaches the right owner from both sides.** The LinkedIn Strategist hands creator sourcing, vetting and the deal to `social-influencer-partnerships` (*When the Platform Finds the Creator*), and the Social Ads Specialist's end-date register treats a marketplace approval as the same on/off switch as a Thought Leader approval, so the row still needs the contracted paid-usage window. Both dual-located copies of each agent; lint 4/4; no count change (96 agents / 19 skills).
 
 ## [1.5.0] — 2026-12-02

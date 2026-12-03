@@ -6967,3 +6967,19 @@ No new figures or sources.
 **Deferred:** the 11-25 P2 pointer from *Disclosure travels with the post* to the LinkedIn strategist's Advocacy Governance section (grep confirms `Advocacy Governance` is still absent from the paid agent) and the 11-23 Enablement Program Lead pointers. One item per run.
 
 **No count change** (96 / 19 / 17), and no frontmatter description changed, so the About text, badges, index surfaces and manifests were not edited.
+
+## 2026-12-03 — Scout: ENHANCED the Deliverability Specialist (the ESP-move deliverability leg)
+
+**Job:** [SKILL_SCOUT.md](SKILL_SCOUT.md), one iteration. **This run ENHANCED.**
+
+**Focus:** email/analytics/ops, the oldest in the rotation (last 11-29). The last seven scout runs were ENHANCE, so rule 4 put an ADD hunt first. It failed the gap test: an ESP-migration specialist is a project, not a role, and the switch is already owned by `analytics-martech-stack-strategist` (ledger). No agent was manufactured.
+
+**Source:** [badass-courses/email-skills](https://github.com/badass-courses/email-skills) (MIT, created 2026-11-29), its `esp-migration` skill and "Move to a new ESP" playbook read in full. Ideas only, written from scratch, credited in-file.
+
+**Gap evidence.** The MarTech Stack Strategist's Rule 11 assigns "the deliverability leg of any ESP move" to `email-deliverability-specialist`, but that agent never wrote it: `return-path`, `tracking domain`, `one provider`, `contact writer`, `writes contacts`, `hotlink` and `8301` grepped to zero across the agent directories, and the email skill's migration workflow said only "ensure warm-up and sender reputation transfer".
+
+**Shipped (both copies byte-identical, lint 2/2):** the new section *Moving to a New ESP: The Deliverability Leg* in `email-deliverability-specialist`. Six steps: find every caller, including systems that only write contacts, with a disposition each, old credentials rotated and old-CDN assets logged; take the old platform's baseline and prove each webhook route; rebuild suppressions from suppression sources at every provider (never a subscriber export), merged by harm (complaint > unsubscribe > hard bounce > manual), read back and reconciled by reason, with one opt-out store during the parallel run; publish new DKIM and return-path beside the old records with a fresh key (RFC 8301 §3.2) and DMARC held still; move streams in slices with one provider per message, advancing only against the baseline; and a reversibility table. Also: a Core Mission line, the **ESP Move: Deliverability Leg Plan** deliverable, the **ESP Move Integrity** metric, and a longer frontmatter description.
+
+**Discoverability:** frontmatter description, the AGENTS_INDEX row, llms.txt (Email Marketing Ops line), README (agent roster parenthetical and the routing phrase "we're switching ESPs"), and in `email-marketing-ops`: the `description:` ("switching ESPs", 1,003/1,024 chars), the agent table row, a new routing example, the migration workflow step, and the full phrase list.
+
+**No count change** (96 / 19 / 17), so the About text, badges, CITATION, manifests and orchestrator tables were not edited.
