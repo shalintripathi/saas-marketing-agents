@@ -269,6 +269,8 @@ _The pre-flight review method — policy tiers, severity states, evidence-first 
 
 The in-app "approve" proves the person clicked a button. It does not say for how long, on which platforms, against what spend, with what edits, or for what fee. Those are contract terms. For a creator they belong to `social-influencer-partnerships`, and they are priced as **a separate paid-usage line**, never bundled silently into the organic posting fee. A post bought as organic reach and then put behind spend is a different product: it reaches people who don't follow the creator, for as long as you keep paying. **No paid-usage clause, no promotion.** For an employee, the contract equivalent is a written internal policy. Taking part is opt-in, the employee can withdraw at any time, and it is never a performance expectation.
 
+A creator found through LinkedIn's Creator Marketplace approves how their sponsored content is used inside the marketplace. That is the same on/off switch as a Thought Leader approval, not a term, so the register row still needs the contracted paid-usage window from `social-influencer-partnerships` (*When the Platform Finds the Creator*).
+
 ### Run an end-date register, because the platform won't
 
 Keep one row per promoted person-post: whose identity, which post, the permission record (code, request ID, approval date), the contracted usage window and spend cap, and the date the ad must stop. Read it weekly. Two triggers turn an ad off whatever the campaign is doing:

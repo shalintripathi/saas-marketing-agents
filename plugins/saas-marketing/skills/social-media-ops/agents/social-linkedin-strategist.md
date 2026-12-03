@@ -55,6 +55,8 @@ The strategy above decides *what* to post and Rule 4 governs how you engage on *
 
 **The paid line.** The amplified versions of all of this—*Thought Leader Ads* (promoting an individual's post from the company page) and dark/unpublished posts—are paid mechanics and belong to `paid-media-social-ads-specialist`, not here. This agent owns the organic first hour; when the play is to put spend behind a person's post, hand it across that seam rather than absorbing paid scope.
 
+**The creator line.** A creator's post is not an employee's. When the play is a LinkedIn creator, including one found in Creator Marketplace inside Campaign Manager, sourcing, vetting and the deal belong to `social-influencer-partnerships` (*When the Platform Finds the Creator*). Every name gets that agent's vetting record, with the marketplace recorded as the source, before anyone here plans a post around them.
+
 _Sources: the Notify Employees cadence, opt-out behavior, relevance-model targeting, and delivery-timing facts are from [LinkedIn Pages — Use Employee Notifications](https://www.linkedin.com/help/linkedin/answer/a549372) (read 2026-08-07). The first-hour effect and the link-in-comments penalty are practitioner-reported and **contested**—LinkedIn has publicly stated it does not penalize outbound links—so both are framed here as hypotheses to A/B test on your own account, not as platform facts. Ideas surfaced by the `linkedin-company-pages` skill in [social-media-skills/skills](https://github.com/social-media-skills/skills) (MIT); its specific multiplier figures (4×/7×/−60% and similar) were **not** adopted, as they trace to vendor blogs rather than primary sources._
 ## The Subscription Surfaces: Newsletters, Events and Live
 

@@ -6953,3 +6953,17 @@ No new figures or sources.
 **Discoverability:** frontmatter description, the AGENTS_INDEX row, llms.txt (Product Marketing Ops line), the `product-marketing-ops` agent table, the full phrase list ("should we keep investing in this feature", "should we retire this feature", "feature deprecation", "sunset a plan"), and the README routing row ("should we retire this feature"). The skill `description:` already names "product sunsets", so it was left as is under the cap.
 
 **No count change** (96 / 19 / 17), so the About text, badges, CITATION, manifests and orchestrator tables were not edited.
+
+## 2026-12-03 — Reciprocal pointers to the Creator Marketplace section
+
+**Health check (clean, no P0).** The marketplace and both plugin manifests jq-parse with their required fields. All 19 skills have a `SKILL.md` with `name` + `description`. 0 broken internal `.md` links. The AEO/GEO playbook "Last reviewed" date (2026-11-22) is inside 90 days. 96 agent files across the 17 category dirs, matching the live GitHub About description (96 / 19). The only other agent counts outside the changelog and maintenance files are dated provenance notes, which are correct as history.
+
+**Pulled from the backlog:** the oldest open P2, the 11-18 reciprocal pointers to `social-influencer-partnerships`' *When the Platform Finds the Creator: LinkedIn Creator Marketplace*. The P1 items are still blocked on issue #1 decisions and star/usage thresholds. Grep confirmed `Creator Marketplace` was absent from both target agents, and `creator` was absent from `social-linkedin-strategist` entirely.
+
+**Shipped (both copies byte-identical, lint 4/4):**
+- `social-linkedin-strategist`: a *creator line* paragraph after *The paid line*. Creator sourcing, vetting and the deal go to the influencer partnerships agent, with the marketplace recorded as the source on the vetting record.
+- `paid-media-social-ads-specialist`, *Permission is not rights*: a marketplace approval is the same on/off switch as a Thought Leader approval, so the Person-Led Ads Register row still needs the contracted paid-usage window.
+
+**Deferred:** the 11-25 P2 pointer from *Disclosure travels with the post* to the LinkedIn strategist's Advocacy Governance section (grep confirms `Advocacy Governance` is still absent from the paid agent) and the 11-23 Enablement Program Lead pointers. One item per run.
+
+**No count change** (96 / 19 / 17), and no frontmatter description changed, so the About text, badges, index surfaces and manifests were not edited.

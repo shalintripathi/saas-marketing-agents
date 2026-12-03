@@ -6,6 +6,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+- **A creator found in LinkedIn Creator Marketplace now reaches the right owner from both sides.** The LinkedIn Strategist hands creator sourcing, vetting and the deal to `social-influencer-partnerships` (*When the Platform Finds the Creator*), and the Social Ads Specialist's end-date register treats a marketplace approval as the same on/off switch as a Thought Leader approval, so the row still needs the contracted paid-usage window. Both dual-located copies of each agent; lint 4/4; no count change (96 agents / 19 skills).
+
 ## [1.5.0] — 2026-12-02
 
 - **The Launch Manager now decides what happens to an offer after launch, including how to retire a feature** ([`product-marketing/pmm-launch-manager.md`](product-marketing/pmm-launch-manager.md), both copies). A new section, *After the Verdict: The Offer Review*, runs once the outcome is readable. It recommends scale, iterate, re-position, maintain or retire to a named decider, keeps "is it worth keeping" apart from "does the next version deserve money", and routes each funnel gap to its owner. A retirement runs as a launch in reverse, with dated notices, migration, and the capability withdrawn from every sales surface. Ideas from [rocket](https://github.com/mthsg/rocket) (Apache-2.0), written from scratch.
