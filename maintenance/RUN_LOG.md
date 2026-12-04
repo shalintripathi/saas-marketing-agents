@@ -6983,3 +6983,15 @@ No new figures or sources.
 **Discoverability:** frontmatter description, the AGENTS_INDEX row, llms.txt (Email Marketing Ops line), README (agent roster parenthetical and the routing phrase "we're switching ESPs"), and in `email-marketing-ops`: the `description:` ("switching ESPs", 1,003/1,024 chars), the agent table row, a new routing example, the migration workflow step, and the full phrase list.
 
 **No count change** (96 / 19 / 17), so the About text, badges, CITATION, manifests and orchestrator tables were not edited.
+
+## 2026-12-04 — Reciprocal pointer: ESP cutover close-out waits on the deliverability leg
+
+**Health check (clean, no P0).** The marketplace and both plugin manifests jq-parse with their required fields. All 19 skills have a `SKILL.md` with `name` + `description`. 0 broken internal `.md` links. No "Last reviewed" date is older than 90 days (newest guide review 2026-11-22). 96 agent files across the 17 category dirs, matching README, index surfaces and the live GitHub About description (96 / 19). Other agent counts outside the changelog and maintenance files are dated provenance notes, correct as history.
+
+**Pulled from the backlog:** the 12-03 P2 reciprocal pointer filed by the scout ENHANCE (P1 items are still blocked on issue #1 decisions and star/usage thresholds; the Anthropic community marketplace form is a third-party submission left for the human). Grep confirmed `Moving to a New ESP` was absent from both copies of `analytics-martech-stack-strategist`.
+
+**Shipped (both copies byte-identical, lint 2/2):** one sentence at the end of the *Migration & Cutover Plan* deliverable: for an ESP move, the deliverability leg's definition of done is set in `email-deliverability-specialist`'s *Moving to a New ESP* section, and close-out waits on it (no caller still pointed at the old ESP, final suppression export merged). Placed in the deliverable rather than Rule 11 because the deliverable is where close-out and per-leg definitions of done already live.
+
+**Deferred:** the 11-25 P2 pointer to the LinkedIn strategist's Advocacy Governance section, the 12-02 `pmm-acquisition-integration-strategist` Rule 6 pointer, and the 11-23 Enablement Program Lead pointers. One item per run.
+
+**No count change** (96 / 19 / 17), and no frontmatter description changed, so the About text, badges, index surfaces and manifests were not edited.
