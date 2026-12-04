@@ -6995,3 +6995,20 @@ No new figures or sources.
 **Deferred:** the 11-25 P2 pointer to the LinkedIn strategist's Advocacy Governance section, the 12-02 `pmm-acquisition-integration-strategist` Rule 6 pointer, and the 11-23 Enablement Program Lead pointers. One item per run.
 
 **No count change** (96 / 19 / 17), and no frontmatter description changed, so the About text, badges, index surfaces and manifests were not edited.
+
+
+## 2026-12-04 — Scout: ENHANCED the Attribution Analyst (the Counting-Rules Card)
+
+**Job:** [SKILL_SCOUT.md](SKILL_SCOUT.md), one iteration. **This run ENHANCED.**
+
+**Focus:** paid/social, the oldest in the rotation (last 11-30). The last eight scout runs were ENHANCE, so rule 4 put an ADD hunt first. It failed the gap test: a fresh sweep found only collections already ledgered, and the one gap found is a method inside the Attribution Analyst's reconciliation, not a role (ledger). No agent was manufactured.
+
+**Source:** [SeePm/paid-skills](https://github.com/SeePm/paid-skills) (Apache-2.0), its LinkedIn, Reddit and X `media-audit` references read in full (the 11-30 watch item). Ideas only, written from scratch, credited in-file. Every fact was re-read at the primary source on 2026-12-04: three LinkedIn Help pages (curl), Reddit's *Attribution* article and X's *Create a website conversions campaign* (built-in browser, because both block automated fetches).
+
+**Gap evidence.** The analyst's two-CPL reconciliation named "window mismatch" as a driver but gave no way to measure it. `attribution window`, `view-through`, `post-engagement` and `Compare Attribution` all grepped to zero in the agent.
+
+**Shipped (both copies byte-identical, lint 2/2):** the new section *Know What Each Platform Is Counting: The Counting-Rules Card* in `paid-media-attribution-analyst`. Seven points: read the setting in the account, because LinkedIn's own pages disagree on its default (90/90 vs. 1/7/30); name the scope (Reddit is one account-wide setting, LinkedIn is per conversion); know whether a change rewrites history (X updates past data retroactively, so keep exports with their windows and restate through Reddit's compare column rather than editing the setting); X's "engagement" includes likes, reposts, follows and replies, so rank platforms on the CRM-derived figure; log platform rule changes (LinkedIn's April 2025 event-registration widening); sum people only where the platform deduplicated (LinkedIn not across ad sets, X not without `conversion_id`); record the modeled share. The boundary with the Conversion Signal Engineer (bidding clock) and the channel owners (verdict) is stated. Also: Critical Rule 12, the **Platform Counting-Rules Card** deliverable, the **Counting-rule coverage** metric, and a longer frontmatter description. **Correction carried in the ledger:** SeePm gives LinkedIn's default as 30/7, but LinkedIn's current page says 90/90.
+
+**Discoverability:** frontmatter description, the AGENTS_INDEX row, llms.txt (Paid Media Ops line), the README routing row ("why don't LinkedIn and Reddit conversions match"), and in `paid-media-ops`: the agent table row, a new routing example, the full phrase list, and the `description:` ("are our campaigns competing with each other", which is kept in the full list, swapped for "why don't LinkedIn and Reddit conversions match"; 1,013/1,024 chars).
+
+**No count change** (96 / 19 / 17), so the About text, badges, CITATION, manifests and orchestrator tables were not edited.
