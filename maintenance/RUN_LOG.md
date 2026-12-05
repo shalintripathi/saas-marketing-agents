@@ -7024,3 +7024,20 @@ No new figures or sources.
 **Deferred:** the 11-23 Enablement Program Lead pointers (five agents, too big for one run), the 12-02 `pmm-acquisition-integration-strategist` Rule 6 pointer, and the 12-04 Counting-Rules Card pointers. One item per run.
 
 **No count change** (96 / 19 / 17), and no frontmatter description changed, so the About text, badges, index surfaces and manifests were not edited.
+
+
+## 2026-12-05 — Scout: ENHANCED the AI Search Optimizer (the Citation Gap Work Queue)
+
+**Job:** [SKILL_SCOUT.md](SKILL_SCOUT.md), one iteration. **This run ENHANCED.**
+
+**Focus:** content/SEO, the oldest in the rotation (last 12-01). The last nine scout runs were ENHANCE, so rule 4 put an ADD hunt first. It failed the gap test a fourteenth time: every Illyism skill added or unread since 12-01 (Search Console, on-page, titles, Reddit SERPs, de-slopping, release content, customer journey, roast) maps to an existing owner (ledger). No agent was manufactured.
+
+**Source:** [Illyism/seo-skills](https://github.com/Illyism/seo-skills) (MIT), `content-coverage` read in full (the 12-01 watch item). Ideas only, written from scratch, credited in-file. `blog-refresher` was read too and judged already covered.
+
+**Gap evidence.** The AI share-of-voice heatmap ended at "re-run on a fixed cadence and diff". No section said who acts on a losing cell, and `consolidate`, `listicle`, `rescan` and `missing prompt` all grepped to zero in the agent. The owners for each fix already existed (link building's *Ranking Inside Pages You Don't Own*, the Content Optimizer's comparison-page and Consolidate sections, the Blog Strategist), but nothing routed to them.
+
+**Shipped (both copies byte-identical, lint 2/2):** the new section *From Heatmap to Work Queue: Every Losing Cell Gets One Owner* in `seo-ai-search-optimizer`. Six points: cluster losing questions by intent, one page per cluster at most; classify the cited sources (own / competitor-owned / independent third-party / nothing visible), with a routing table that names the owner per class; check the inventory before anything is called new; ship capped batches with untouched control clusters; re-measure only after logs show the fix was fetched, and send clusters that are still losing back to classification; record "unwinnable for now" honestly and never fill a cell with an unobserved URL. Also: Critical Rule 11, the **Citation Gap Work Queue** deliverable, the **Gap-queue resolution** metric, and a longer frontmatter description.
+
+**Discoverability:** frontmatter description, the AGENTS_INDEX row, llms.txt (SEO Growth line), both README rows (roster and routing: "we don't show up in ChatGPT for these questions"), and in `seo-growth`: the agent table row, a new routing example, the full phrase list, and the `description:` ("Google Business Profile" swapped for "we don't show up in ChatGPT", and kept in the full list and body; 1,015/1,024 chars).
+
+**No count change** (96 / 19 / 17), so the About text, badges, CITATION, manifests and orchestrator tables were not edited.
