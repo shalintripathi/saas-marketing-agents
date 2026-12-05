@@ -7012,3 +7012,15 @@ No new figures or sources.
 **Discoverability:** frontmatter description, the AGENTS_INDEX row, llms.txt (Paid Media Ops line), the README routing row ("why don't LinkedIn and Reddit conversions match"), and in `paid-media-ops`: the agent table row, a new routing example, the full phrase list, and the `description:` ("are our campaigns competing with each other", which is kept in the full list, swapped for "why don't LinkedIn and Reddit conversions match"; 1,013/1,024 chars).
 
 **No count change** (96 / 19 / 17), so the About text, badges, CITATION, manifests and orchestrator tables were not edited.
+
+## 2026-12-05 — Reciprocal pointer: sponsored employee posts go through Advocacy Governance
+
+**Health check (clean, no P0).** The marketplace and both plugin manifests jq-parse with their required fields. All 19 skills have a `SKILL.md` with `name` + `description`. 0 broken internal `.md` links. No "Last reviewed" date is older than 90 days (oldest guide review 2026-11-22). 96 agent files across the 17 linted category dirs, matching README, index surfaces and the live GitHub About description (96 / 19).
+
+**Pulled from the backlog:** the oldest open single-agent P2 pointer, filed 2026-11-25 by the scout (P1 items are still blocked on issue #1 decisions and star/usage thresholds; the Anthropic community marketplace form is a third-party submission left for the human). Grep confirmed `Advocacy Governance` was absent from both copies of `paid-media-social-ads-specialist`.
+
+**Shipped (both copies byte-identical, lint 2/2):** one sentence at the end of *Disclosure travels with the post, not the label*: for an employee's post, the organic side of the rule is `social-linkedin-strategist`'s *Advocacy Governance* section; take the disclosure wording from its kit, and don't sponsor a post carrying a claim (customer, internal number, competitor, unannounced item) until its claim-check or counsel lane has cleared it.
+
+**Deferred:** the 11-23 Enablement Program Lead pointers (five agents, too big for one run), the 12-02 `pmm-acquisition-integration-strategist` Rule 6 pointer, and the 12-04 Counting-Rules Card pointers. One item per run.
+
+**No count change** (96 / 19 / 17), and no frontmatter description changed, so the About text, badges, index surfaces and manifests were not edited.
