@@ -7053,3 +7053,19 @@ No new figures or sources.
 **Deferred:** the 11-23 Enablement Program Lead pointers (five agents, too big for one run), the 12-04 Counting-Rules Card pointers and the 12-05 Heatmap-to-Work-Queue pointers. One item per run.
 
 **No count change** (96 / 19 / 17), and no frontmatter description changed, so the About text, badges, index surfaces and manifests were not edited.
+
+## 2026-12-06 — Scout: ENHANCED the Messaging Architect (Grading the Proof)
+
+**Job:** [SKILL_SCOUT.md](SKILL_SCOUT.md), one iteration. **This run ENHANCED.**
+
+**Focus:** PMM/sales/GTM, the oldest in the rotation (last 12-02). The last ten scout runs were ENHANCE, so rule 4 put an ADD hunt first. It failed the gap test: category design, customer advisory boards, beta programs, SKO, design partners, win-back, renewals, trust centers and marketplace listings all grep to existing owners (ledger). No agent was manufactured.
+
+**Source:** [mthsg/rocket](https://github.com/mthsg/rocket) (Apache-2.0). `reference/sources.md` and `reference/message.md` were read in full, the 12-02 watch item. Ideas only, written from scratch and credited in the file.
+
+**Gap evidence.** Rule 8 and the Proof Point Library filed proof by source but never said how strong an entry is or where it may appear. `evidence grade`, `missing verbatim`, `two sources` and `different kind` were all 0 in the agent. A cleared, named testimonial and a rep's paraphrase sat side by side with nothing to tell them apart.
+
+**Change.** A new section, *Grading the Proof: What Each Entry Is Allowed to Carry*, in both copies of `pmm-messaging-architect`. Each entry gets a statement label (fact, hypothesis or illustration) and a customer-voice grade (named and cleared, anonymised verbatim, paraphrase, missing verbatim). Two sources of different kinds are required before external use. Four reading rules cover public pages, figures from different dates, quotes of quotes and fruitless searches. Clearance is read from `pmm-customer-advocacy`'s consent record, not re-granted, and the grade is enforced on the Consistency Audit's *proof cited* axis. Rule 8, the Proof Point Library deliverable and a new *Proof Grade Integrity* metric were updated to match.
+
+**Discoverability.** README (Messaging Architect entry), `AGENTS_INDEX.md`, `llms.txt`, the `product-marketing-ops` agent table, its `description:` (now 1,011/1,024: added "is our proof strong enough"; dropped "plan a campaign" and "when to kill a campaign", both still in the full phrase list and covered by "demand-gen campaigns") and the *More phrases* list. Counts are unchanged (96 agents, 19 skills), so the About box, badges, manifests and CITATION.cff were not touched.
+
+**Verification.** `lint-agents.sh` 2/2 pass. The two copies are byte-identical. `check-skill-descriptions.sh` passes. Every cross-reference named in the section (Advocacy Rights & Consent Record, `analytics-customer-insights-researcher`, Message Consistency Audit, Capability Claim Register) exists.
