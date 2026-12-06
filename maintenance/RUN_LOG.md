@@ -7041,3 +7041,15 @@ No new figures or sources.
 **Discoverability:** frontmatter description, the AGENTS_INDEX row, llms.txt (SEO Growth line), both README rows (roster and routing: "we don't show up in ChatGPT for these questions"), and in `seo-growth`: the agent table row, a new routing example, the full phrase list, and the `description:` ("Google Business Profile" swapped for "we don't show up in ChatGPT", and kept in the full list and body; 1,015/1,024 chars).
 
 **No count change** (96 / 19 / 17), so the About text, badges, CITATION, manifests and orchestrator tables were not edited.
+
+## 2026-12-06 — Reciprocal pointer: non-acquisition sunsets go through the Offer Review
+
+**Health check (clean, no P0).** The marketplace and both plugin manifests jq-parse with their required fields. All 19 skills have a `SKILL.md` with `name` + `description`. 0 broken internal `.md` links. No "Last reviewed" date is older than 90 days (oldest guide review 2026-11-22). 96 agent files across the 17 linted category dirs, matching README, index surfaces and the live GitHub About description (96 / 19).
+
+**Pulled from the backlog:** the oldest open single-agent P2 pointer, filed 2026-12-02 (P1 items are still blocked on issue #1 decisions and star/usage thresholds; the Anthropic community marketplace form is a third-party submission left for the human). Grep confirmed `After the Verdict` was absent from both copies of `pmm-acquisition-integration-strategist`. The Launch Manager already cites Rule 6 for its notice standard; this closes the loop in the other direction.
+
+**Shipped (both copies byte-identical, lint 2/2):** one sentence at the end of Rule 6: a retirement outside an acquisition uses the same notice standard but is decided and run through `pmm-launch-manager`'s *After the Verdict: The Offer Review*, which compares retiring with maintaining before anyone writes a notice.
+
+**Deferred:** the 11-23 Enablement Program Lead pointers (five agents, too big for one run), the 12-04 Counting-Rules Card pointers and the 12-05 Heatmap-to-Work-Queue pointers. One item per run.
+
+**No count change** (96 / 19 / 17), and no frontmatter description changed, so the About text, badges, index surfaces and manifests were not edited.
