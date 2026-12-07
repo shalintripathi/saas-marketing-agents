@@ -7069,3 +7069,15 @@ No new figures or sources.
 **Discoverability.** README (Messaging Architect entry), `AGENTS_INDEX.md`, `llms.txt`, the `product-marketing-ops` agent table, its `description:` (now 1,011/1,024: added "is our proof strong enough"; dropped "plan a campaign" and "when to kill a campaign", both still in the full phrase list and covered by "demand-gen campaigns") and the *More phrases* list. Counts are unchanged (96 agents, 19 skills), so the About box, badges, manifests and CITATION.cff were not touched.
 
 **Verification.** `lint-agents.sh` 2/2 pass. The two copies are byte-identical. `check-skill-descriptions.sh` passes. Every cross-reference named in the section (Advocacy Rights & Consent Record, `analytics-customer-insights-researcher`, Message Consistency Audit, Capability Claim Register) exists.
+
+## 2026-12-07 — Reciprocal pointers: Reddit and ChatGPT Ads read the Counting-Rules Card
+
+**Health check (clean, no P0).** The marketplace and both plugin manifests jq-parse with their required fields. All 19 skills have a `SKILL.md` with `name` + `description`. 0 broken internal `.md` links. The oldest "Last reviewed" date is 2026-11-22, inside 90 days. 96 agent files across the 17 linted category dirs, matching README, index surfaces and the live GitHub About description (96 / 19). The "80 agents" and "81 agents" mentions in two agent footers are dated historical notes ("on 2026-09-14"), not stale public counts.
+
+**Pulled from the backlog:** the oldest open small P2 pointer item, filed 2026-12-04 (P1 items are still blocked on issue #1 decisions and star/usage thresholds; the Anthropic community marketplace form is a third-party submission left for the human). Grep confirmed `Counting-Rules Card` was absent from both target agents.
+
+**Shipped (both copies byte-identical, lint 4/4):** one sentence in `paid-media-social-ads-specialist` (*Measure it like every other platform*, Reddit): read Reddit's row on the Counting-Rules Card before comparing it with LinkedIn or X, and never change the account-wide setting to flatter one campaign. One sentence at the end of point 6 in `paid-media-ppc-strategist` (ChatGPT Ads *Conversion campaigns*): record the platform's windows, date basis and modeled share on the card like any other platform's.
+
+**Deferred:** the 11-23 Enablement Program Lead pointers (five agents, too big for one run), the 12-05 Heatmap-to-Work-Queue pointers and the 12-06 Grading-the-Proof pointers. One item per run.
+
+**No count change** (96 / 19 / 17), and no frontmatter description changed, so the About text, badges, index surfaces and manifests were not edited.
