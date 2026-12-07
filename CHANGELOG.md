@@ -6,6 +6,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+- **The customer health score is tested before any save play fires.** The Customer Marketing Lead gets a new section, *Proving the Health Model Before It Fires*. The model predicts one written target, reads each signal at a fixed lead time before the renewal decision so the outcome cannot leak in, and drops late symptoms. It keeps only signals that separate churned from renewed accounts, and it is back-tested on held-out renewals, reporting the churners it caught and the renewers it flagged by mistake. Without that test it ships labelled provisional. Missing data never counts as healthy, overrides are written down and reviewed, and a model card is recalibrated each renewal cycle and after any pricing change. Ideas from `customer-health-score-design` in [noahatcheckpoint/gtm-skills](https://github.com/noahatcheckpoint/gtm-skills) (MIT), rebuilt in our own words.
+
 ## [1.5.1] — 2026-12-07
 
 - **Reddit and ChatGPT Ads numbers now get checked against how each platform counts before they are compared.** The Social Ads Specialist's Reddit measurement section and point 6 of the PPC Strategist's ChatGPT Ads *Conversion campaigns* subsection now point to the Attribution Analyst's *Counting-Rules Card*. Reddit's account-wide attribution setting is read there and never changed to flatter one campaign, and ChatGPT Ads' windows, date basis and modeled share are recorded like any other platform's.

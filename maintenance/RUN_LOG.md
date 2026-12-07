@@ -7081,3 +7081,19 @@ No new figures or sources.
 **Deferred:** the 11-23 Enablement Program Lead pointers (five agents, too big for one run), the 12-05 Heatmap-to-Work-Queue pointers and the 12-06 Grading-the-Proof pointers. One item per run.
 
 **No count change** (96 / 19 / 17), and no frontmatter description changed, so the About text, badges, index surfaces and manifests were not edited.
+
+## 2026-12-07 — Skill scout (email / analytics / ops): ENHANCED — proving the health model in the Customer Marketing Lead
+
+**ADD or ENHANCE: ENHANCE.** The last eleven scout runs were ENHANCE, so the run hunted for an ADD first. It failed the gap test. The candidates were a customer-health-score / CS-ops analyst, a CRM data steward, a lifecycle-stage owner and lead-to-account matching, and each already has an owner (ledger). Twelve ENHANCEs in a row now. The only proven-unowned roles are still the owner's two scope questions (grade-the-function, employer brand).
+
+**Source.** `customer-health-score-design` in [noahatcheckpoint/gtm-skills](https://github.com/noahatcheckpoint/gtm-skills) (MIT, verified via the GitHub licence API 2026-12-07), read in full. Ideas only, credited in-file. No text, thresholds or figures were imported.
+
+**Gap.** `growth-customer-marketing-lead` Rule 2 requires a health model fitted to "signals that demonstrably preceded churn in your own data", and its rulebook records "the churn evidence each was fitted against". Nothing said how to prove either: `back-test`, `point-in-time` and `leakage` were all 0, and `held-out` appeared only in the GTM Data Strategist's provider bake-off.
+
+**Change.** A new section, *Proving the Health Model Before It Fires*, in both copies. It covers one target sentence, signals read at a written lead time before the decision with late symptoms excluded, a separation test per signal with an evidence record, a held-out back-test reporting hits and false alarms (or a *provisional* label), a missing-data rule that never reads green, logged overrides reviewed for direction, and recalibration each cycle and on pricing, packaging or workflow change, all kept in one owned model card. The Churn-Risk rulebook deliverable now includes the model card, and Success Metrics gain *Model card currency*.
+
+**Discoverability.** README (Customer Marketing Lead entry), `AGENTS_INDEX.md`, `llms.txt`, the `growth-ops` agent table, its `description:` (added "customer health scores" and "our health score is wrong"; dropped "exit survey", which stays in the full phrase list) and the *More phrases* list. Counts are unchanged (96 agents, 19 skills), so the About box, badges, manifests and CITATION.cff were not touched.
+
+**Discipline note.** The rotation was email / analytics / ops. The change lands in a growth agent because the health model is chartered there. The method itself (model validation) is analytics work.
+
+**Verification.** `lint-agents.sh` 2/2 pass. The two copies are byte-identical. `check-skill-descriptions.sh` passes. 0 broken internal `.md` links repo-wide. Every cross-reference named in the section (Save-Play Rulebook, Expansion Play Catalog, Success Metrics) exists in the agent.
