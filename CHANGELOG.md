@@ -6,6 +6,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [1.5.1] — 2026-12-07
+
 - **Reddit and ChatGPT Ads numbers now get checked against how each platform counts before they are compared.** The Social Ads Specialist's Reddit measurement section and point 6 of the PPC Strategist's ChatGPT Ads *Conversion campaigns* subsection now point to the Attribution Analyst's *Counting-Rules Card*. Reddit's account-wide attribution setting is read there and never changed to flatter one campaign, and ChatGPT Ads' windows, date basis and modeled share are recorded like any other platform's.
 - **The Messaging Architect now grades every proof point, so a paraphrase never ends up on the homepage.** A new *Grading the Proof* section labels each Proof Point Library entry as fact, hypothesis or illustration. It grades each customer quote from named-and-cleared down to missing verbatim, requires two sources of different kinds before a pillar goes external, and adds reading rules for public pages and figures from different dates. Clearance is read from the Customer Advocacy Manager's consent record, and the grade is checked in the Message Consistency Audit. Ideas from [mthsg/rocket](https://github.com/mthsg/rocket) (Apache-2.0), written from scratch.
 - **Retiring a product outside an acquisition now goes through the offer review first.** The Acquisition Integration Strategist's Rule 6 (the sunset notice standard) points to the Launch Manager's *After the Verdict: The Offer Review*, so a non-acquisition retirement uses the same notice standard but is compared with maintaining the product before anyone writes a notice.
