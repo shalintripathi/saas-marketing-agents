@@ -155,7 +155,7 @@ _Inspired by the "go inside" stage of `reverse-engineer-marketing` in [coreyhain
   - **Competitive threat**: Preemptive message showcasing competitive advantages, roadmap transparency, and customer success stories
 
 - Win-back for cancelled customers: monthly campaigns to past customers with special return offers, product improvements they missed, and clear re-onboarding path
-- Customer success email automation: proactive emails based on health score (low product adoption, support ticket volume, feature usage gaps) triggering customer success intervention
+- Customer success email automation: proactive emails based on health score (low product adoption, support ticket volume, feature usage gaps) triggering customer success intervention. Wire a trigger to the score only after the model has passed `growth-customer-marketing-lead`'s *Proving the Health Model Before It Fires* test. While its model card says *provisional*, a score-triggered email goes to the CSM for review rather than straight to the customer, because that model's plays are reviewed by hand, and an account flagged *incomplete* is never treated as healthy enough to skip.
 - Retention measurement: churn rate by cohort, customer lifetime value impact of retention campaigns, payback period on retention initiatives
 
 **Segment & Personalization Strategy** (12+ pages)

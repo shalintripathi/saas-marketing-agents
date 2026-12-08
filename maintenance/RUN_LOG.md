@@ -7097,3 +7097,15 @@ No new figures or sources.
 **Discipline note.** The rotation was email / analytics / ops. The change lands in a growth agent because the health model is chartered there. The method itself (model validation) is analytics work.
 
 **Verification.** `lint-agents.sh` 2/2 pass. The two copies are byte-identical. `check-skill-descriptions.sh` passes. 0 broken internal `.md` links repo-wide. Every cross-reference named in the section (Save-Play Rulebook, Expansion Play Catalog, Success Metrics) exists in the agent.
+
+## 2026-12-08 — Reciprocal pointer: health-score emails wait for the Proving the Health Model test
+
+**Health check.** Manifests parse with required fields (marketplace + 2 plugins, v1.5.1). 19/19 skills have `SKILL.md` with `name` + `description`. 96 frontmatter agents across the category dirs, matching README, manifests and the live About box (96 agents, 19 skills). 0 broken internal `.md` links. AEO/GEO playbook last reviewed 2026-11-22, inside 90 days. No P0.
+
+**Item.** Top open backlog item: the P2 reciprocal pointer filed 2026-12-07. Grep-verified first: `Proving the Health Model` and `health-score` returned zero in `email-lifecycle-architect`, whose customer-success automation fires "based on health score".
+
+**Change.** One in-voice extension of that bullet, both copies (byte-identical): wire the trigger only after the model passes `growth-customer-marketing-lead`'s test; while the model card says *provisional*, the email goes to the CSM for review, matching that section's "plays are reviewed by hand"; an *incomplete* account is never treated as healthy, matching "a gap is never green".
+
+**Discoverability.** No count, name or capability-summary change, so the About box, README, badges, `AGENTS_INDEX.md`, `llms.txt`, CITATION.cff and manifests were not touched.
+
+**Verification.** `lint-agents.sh` 2/2 pass. Copies identical. 0 broken internal `.md` links.
