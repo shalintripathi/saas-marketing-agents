@@ -7109,3 +7109,17 @@ No new figures or sources.
 **Discoverability.** No count, name or capability-summary change, so the About box, README, badges, `AGENTS_INDEX.md`, `llms.txt`, CITATION.cff and manifests were not touched.
 
 **Verification.** `lint-agents.sh` 2/2 pass. Copies identical. 0 broken internal `.md` links.
+
+## 2026-12-08 — Skill scout (paid / social): ENHANCED — the agent write gate in the Social Ads Specialist
+
+**ADD or ENHANCE: ENHANCE.** The last twelve scout runs were ENHANCE, so the run hunted for an ADD first. It failed the gap test. The candidates were a review-site program manager, a paid media program lead and a paid-media agent operator, and each already has an owner (ledger). Thirteen ENHANCEs in a row now. The only proven-unowned roles are still the owner's two scope questions (grade-the-function, employer brand).
+
+**Source.** [langchain-ai/paid-media-agent](https://github.com/langchain-ai/paid-media-agent) (Apache-2.0, verified via the GitHub licence API 2026-12-08). Its writes-and-approvals design, write-policy example and live-write runbook were read in full. Ideas only, credited in-file. No text or code was imported.
+
+**Gap.** Open-source agents now write to LinkedIn, Meta, Reddit and X ad accounts. `paid-media-ppc-strategist` has a spend-change gate for Google Ads, but `paid-media-social-ads-specialist`, which owns the four social platforms, had none. `kill switch`, `readback`, `MCP`, `write access`, `auto-apply` and `automated rule` were all 0 across the paid-media agents.
+
+**Change.** A new section in both copies, *Agents in the Ad Account: The Write Gate on LinkedIn, Meta, Reddit and X*. It reuses the PPC Strategist's three tiers unchanged and adds five things. Operations are admitted one at a time from an empty list, with a canary that is then reversed. Risk is read from the change itself (starts delivery, raises spend, publishes live, changes access, moves customer data, creates standing automation, bulk). One approval covers one exact change, the before value is read from the platform, and no one approves their own request. Every write ends verified, failed or unknown, with no automatic retry. One move stops every write. It also adds Critical Rule 15, an *Agent Write Gate Register* deliverable, a success metric and seams to the Marketing AI Operations Lead, the PPC Strategist, the Budget Optimizer and the Conversion Signal Engineer.
+
+**Discoverability.** README (Social Ads Specialist entry and the Paid Media Ops phrase row), `AGENTS_INDEX.md`, `llms.txt`, the agent's own `description:`, the `paid-media-ops` agent table and routing examples, its skill `description:` (added "let an AI agent change our ad accounts" and dropped "ChatGPT Ads conversion tracking", which stays in the *More phrases* list), and the *More phrases* list. Counts are unchanged (96 agents, 19 skills), so the About box, badges, manifests and CITATION.cff were not edited.
+
+**Verification.** `lint-agents.sh` 2/2 pass. The two copies are byte-identical. `check-skill-descriptions.sh` passes. 0 broken internal `.md` links repo-wide. Every section the new text points to (Ad Policy Pre-Flight via Rule 10, the Event Match Quality section) exists in the agent.
