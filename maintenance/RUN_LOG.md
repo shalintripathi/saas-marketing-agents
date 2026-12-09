@@ -7136,3 +7136,17 @@ No new figures or sources.
 
 **Verification.** `lint-agents.sh` 4/4 pass. Copies identical. 0 broken internal `.md` links.
 
+
+## 2026-12-09 — Skill scout (content / SEO): ENHANCED — keeping the claim inside its evidence in the Content Copywriter
+
+**ADD or ENHANCE: ENHANCE.** The last thirteen scout runs were ENHANCE, so the run hunted for an ADD first. It failed the gap test. The candidates were a website program manager (third kill), a content distribution lead and an original-research lead, and each already has an owner (ledger). Fourteen ENHANCEs in a row now. The only proven-unowned roles are still the owner's two scope questions (grade-the-function, employer brand).
+
+**Source.** `skills/copywriting/SKILL.md` in [coreyhaines31/marketingskills](https://github.com/coreyhaines31/marketingskills) 2.4.1 (MIT, verified via the GitHub licence API 2026-12-09), the diffs of commits `c649eb21` and `211e93cf` read in full. Ideas only, credited in-file. No text or examples imported.
+
+**Gap.** The copywriter's rules said never invent a fact, and the Messaging Architect's register says PARTIAL and LIMITS rows carry a condition the copy must state. Nothing covered how a true claim drifts into an unsupported one while it is being written. `condition`, `implication`, `declined`, `unlock`, `credential`, `absolute` and `Capability Claim Register` were all 0 in `content-copywriter`.
+
+**Change.** A new section, *Keeping the Claim Inside Its Evidence*, in both copies. Each claim-bearing line must be true read alone. A table covers four drift routes with B2B SaaS examples: the condition falls off, an inference is written as fact, a declined claim comes back softer, and authority nobody granted. The boundary is read from the Capability Claim Register and the proof grade, not re-judged. A declined line names its unlock evidence. Reviewer notes and alt text are held to the same standard. Comparisons and regulated claims go to `ops-legal-compliance`, and analyst mentions go to `comms-analyst-relations-manager`. Also Critical Rule 10, a Core Mission bullet, a *Claim Trace* deliverable, a *Claim trace coverage* metric and a longer frontmatter description.
+
+**Discoverability.** README (Copywriter entry in the Content Marketing row), `AGENTS_INDEX.md`, `llms.txt`, the `content-marketing` agent table, a new routing example, its `description:` (added "is this claim too strong"; dropped "online course", which stays in the full phrase list and is covered by "customer academy"; 1,019/1,024) and the *More phrases* list. Counts are unchanged (96 agents, 19 skills), so the About box, badges, manifests and CITATION.cff were not edited.
+
+**Verification.** `lint-agents.sh` 2/2 pass. The two copies are byte-identical. `check-skill-descriptions.sh` passes. Every agent the section names (`pmm-messaging-architect`, `ops-legal-compliance`, `comms-analyst-relations-manager`) exists, and the Capability Claim Register and *Grading the Proof* exist in the Messaging Architect.
