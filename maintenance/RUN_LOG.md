@@ -7123,3 +7123,16 @@ No new figures or sources.
 **Discoverability.** README (Social Ads Specialist entry and the Paid Media Ops phrase row), `AGENTS_INDEX.md`, `llms.txt`, the agent's own `description:`, the `paid-media-ops` agent table and routing examples, its skill `description:` (added "let an AI agent change our ad accounts" and dropped "ChatGPT Ads conversion tracking", which stays in the *More phrases* list), and the *More phrases* list. Counts are unchanged (96 agents, 19 skills), so the About box, badges, manifests and CITATION.cff were not edited.
 
 **Verification.** `lint-agents.sh` 2/2 pass. The two copies are byte-identical. `check-skill-descriptions.sh` passes. 0 broken internal `.md` links repo-wide. Every section the new text points to (Ad Policy Pre-Flight via Rule 10, the Event Match Quality section) exists in the agent.
+
+## 2026-12-09 — Reciprocal pointers: ad-account agents reach the write gate from Google Ads and the AI register
+
+**Health check.** Manifests parse with required fields (marketplace + 2 plugins, v1.5.1). 19/19 skills have `SKILL.md` with `name` + `description`. 96 frontmatter agents across the category dirs, matching README, manifests and the live About box (96 agents, 19 skills). 0 broken internal `.md` links. AEO/GEO playbook last reviewed 2026-11-22 and `integrations/README.md` 2026-10-10, both inside 90 days. No P0.
+
+**Item.** Top open backlog item: the P2 reciprocal pointers filed 2026-12-08. Grep-verified first: `Agents in the Ad Account` returned zero in `paid-media-ppc-strategist` and `analytics-marketing-ai-ops-lead`.
+
+**Change.** Both copies of each agent, byte-identical. `paid-media-ppc-strategist`: one paragraph after the spend-change gate naming the social twin and taking its additions for Google Ads, including the verified / failed / unknown receipt. The backlog asked whether Google Ads should take the receipt. It should, because the receipt is how the gate's existing rule 4 (no retry may double-apply) holds in practice. `analytics-marketing-ai-ops-lead`: a tail on Rule 7 (kill switch). An ad-account agent is a register row, the autonomy ladder decides whether it may write, the two paid-media gates decide how, and the stop those gates name is the row's kill switch.
+
+**Discoverability.** No count, name or capability-summary change, so the About box, README, badges, `AGENTS_INDEX.md`, `llms.txt`, CITATION.cff and manifests were not touched.
+
+**Verification.** `lint-agents.sh` 4/4 pass. Copies identical. 0 broken internal `.md` links.
+

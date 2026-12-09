@@ -72,6 +72,8 @@ Four rules hold across all tiers:
 
 This is the same posture the email automation engineer applies to sends — different currency, identical logic: the irreversible action is the one that needs the gate.
 
+When the writer is an agent, not a person in the UI, `paid-media-social-ads-specialist`'s *Agents in the Ad Account* section is this gate's twin on LinkedIn, Meta, Reddit and X, and its additions apply to Google Ads too: operations admitted one at a time from an empty list, risk flags read from the change itself, and a receipt for every write. That receipt is how rule 4 holds in practice. After the write, read the object back: it is **verified**, **failed** or **unknown**, and an unknown is settled by reading the account, never by retrying.
+
 ### The learning phase: when the number isn't real yet
 
 The gate above decides whether you may make a change. This decides when the *result* of that change is safe to read — and they are the same problem, because the edit you just authorized is usually the thing that makes the next two weeks of data unreadable.
