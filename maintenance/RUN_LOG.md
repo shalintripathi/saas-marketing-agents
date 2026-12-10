@@ -7150,3 +7150,15 @@ No new figures or sources.
 **Discoverability.** README (Copywriter entry in the Content Marketing row), `AGENTS_INDEX.md`, `llms.txt`, the `content-marketing` agent table, a new routing example, its `description:` (added "is this claim too strong"; dropped "online course", which stays in the full phrase list and is covered by "customer academy"; 1,019/1,024) and the *More phrases* list. Counts are unchanged (96 agents, 19 skills), so the About box, badges, manifests and CITATION.cff were not edited.
 
 **Verification.** `lint-agents.sh` 2/2 pass. The two copies are byte-identical. `check-skill-descriptions.sh` passes. Every agent the section names (`pmm-messaging-architect`, `ops-legal-compliance`, `comms-analyst-relations-manager`) exists, and the Capability Claim Register and *Grading the Proof* exist in the Messaging Architect.
+
+## 2026-12-10 — Reciprocal pointers: four agents around the ramp now name the Sales Enablement Program Lead
+
+**Health check.** Manifests parse with required fields (marketplace + 2 plugins). 19/19 skills have `SKILL.md` with `name` + `description`. 96 frontmatter agents across the category dirs, matching README, `AGENTS_INDEX.md`, `llms.txt`, manifests and the live About box (96 agents, 19 skills). 0 broken internal `.md` links. AEO/GEO playbook last reviewed 2026-11-22 and `integrations/README.md` 2026-10-10, both inside 90 days. No P0.
+
+**Item.** The oldest open unblocked backlog item: the P2 reciprocal pointers to the Enablement Program Lead (filed 2026-11-23). Grep-verified first: `Enablement Program Lead` / `enablement-program-lead` returned zero in the Discovery Coach, Enablement Content Creator, Pipeline Analyst and Field Marketing Strategist. `pmm-launch-manager` already names it (its readiness table's field-readiness row), so it was skipped on evidence.
+
+**Change.** Both copies of each agent, byte-identical. `sales-discovery-coach`: a bullet on the Single-Call Discovery Scorecard. It is the motion-gate standard, the gate decision stays with the Program Lead, and a rubric change is announced first. `sales-enablement-content-creator`: a tail on Rule 8. The ramp path's required assets are the Program Lead's call, the assets stay here, and certification drills move with the Objection Register's top rows. `sales-pipeline-analyst`: a *Selling capacity* bullet under Pipeline Adequacy Assessment, counting ramped-equivalent sellers from the Ramp Capacity Model. `events-field-marketing-strategist`: a tail on Rule 10 splitting kickoff logistics (here) from agenda, certification and follow-through (Program Lead). Each line mirrors the Program Lead's own Rule 13, Rule 5 or Rule 10.
+
+**Discoverability.** No count, name or capability-summary change, so the About box, README, badges, `AGENTS_INDEX.md`, `llms.txt`, CITATION.cff and manifests were not touched.
+
+**Verification.** `lint-agents.sh` 4/4 pass. All four pairs byte-identical. 0 broken internal `.md` links. Every artifact named (Role Ramp Plan, Certification Kit, Ramp Capacity Model, Reinforcement Calendar & Kickoff Plan) exists in the Program Lead's Deliverables.
