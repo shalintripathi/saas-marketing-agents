@@ -7162,3 +7162,29 @@ No new figures or sources.
 **Discoverability.** No count, name or capability-summary change, so the About box, README, badges, `AGENTS_INDEX.md`, `llms.txt`, CITATION.cff and manifests were not touched.
 
 **Verification.** `lint-agents.sh` 4/4 pass. All four pairs byte-identical. 0 broken internal `.md` links. Every artifact named (Role Ramp Plan, Certification Kit, Ramp Capacity Model, Reinforcement Calendar & Kickoff Plan) exists in the Program Lead's Deliverables.
+
+## 2026-12-10 — Skill scout (PMM / sales / GTM): ENHANCED — Naming What Ships in the Messaging Architect
+
+**ADD or ENHANCE: ENHANCE.** The last fourteen scout runs were ENHANCE, so the run hunted for an ADD first. It failed the gap test. Naming was a real zero-grep gap, but it is a message-house decision, not a role, and brand architecture, acquired brands and plan names already have owners (ledger). That makes fifteen ENHANCEs in a row. The only proven-unowned roles are still the owner's two scope questions (grade-the-function, employer brand).
+
+**Pulled from the backlog:** the 2026-10-17 watch item *product / feature naming*. It asked for a permissively licensed source with substance on a PMM run, and called for at most a section on `pmm-messaging-architect`.
+
+**Sources.** [glacierphonk/naming](https://github.com/glacierphonk/naming) and `skills/product-naming` in [mohitagw15856/pm-claude-skills](https://github.com/mohitagw15856/pm-claude-skills). Both are MIT, checked via the GitHub licence API on 2026-12-10. Ideas only, credited in-file. No rubric, weights, scores or examples were imported.
+
+**Gap.** `product naming`, `feature naming` and `naming architecture` returned 0 roster-wide. `trademark` appeared only as `ops-legal-compliance` usage guidance, with no naming method.
+
+**Change.** A new section, *Naming What Ships*, in both copies:
+- A name-or-label test with three questions.
+- A seven-line naming brief that includes the Capability Claim Register grade, because a name is a claim.
+- A disqualifying gate: implies more than the grade, collides with a competitor or a refused term, uses dated AI naming patterns, cannot be spelled, or carries a bad meaning in a target market's language (with the International GTM Strategist).
+- Rubric weights written down before anyone scores.
+- In-sentence tests, from release notes to alerts.
+- Clearance handed to `ops-legal-compliance`, never self-declared.
+- A rename surface list: UI, docs redirects (`seo-technical-auditor`), API identifiers (`devmkt-developer-audience-strategist`), contracts, listings and the brand-tracker break register.
+- Ownership boundaries pointing to the Positioning, Acquisition Integration and Pricing strategists.
+
+Also Critical Rule 12, a Core Mission bullet, a *Naming Brief & Decision Record* deliverable, a *Naming Decision Integrity* metric and a longer frontmatter description.
+
+**Discoverability.** README (the Messaging Architect entry in the Product Marketing row), `AGENTS_INDEX.md`, `llms.txt`, the `product-marketing-ops` agent table and a new routing example. The skill's `description:` gained "what should we name this feature" and dropped "table stakes in our category" (1,013/1,024). The dropped phrase stays in the *More phrases* list, which also gained five naming phrases. Counts are unchanged (96 agents, 19 skills), so the About box, badges, manifests and CITATION.cff were not edited.
+
+**Verification.** `lint-agents.sh` 2/2 pass, and the two copies are byte-identical. `check-skill-descriptions.sh` passes. Every agent and artifact the section names exists: the Brand Decision Record, the Pricing-Page Content Brief, the break register, the straggler sweep and the *Refuse* verdict.
