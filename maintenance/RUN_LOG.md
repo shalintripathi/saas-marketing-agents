@@ -7202,3 +7202,23 @@ Also Critical Rule 12, a Core Mission bullet, a *Naming Brief & Decision Record*
 **Verification.** `lint-agents.sh` 4/4 pass. Both pairs byte-identical. 0 broken internal `.md` links.
 
 **Deferred.** The 12-06, 12-09 and 12-10 reciprocal-pointer items stay open for later runs.
+
+
+## 2026-12-11 — Skill scout (email / analytics / ops): ENHANCED — counting the planning rates in the Demand Planner
+
+**ADD or ENHANCE: ENHANCE.** The last fifteen scout runs were ENHANCE, so the run hunted for an ADD first. It failed the gap test. Clean rooms and reverse ETL are plumbing inside existing roles, push notifications were killed 10-23, and SMS, MMM, CDP and in-app messaging all have owners (ledger). That makes sixteen ENHANCEs in a row. The only proven-unowned roles are still the owner's two scope questions (grade-the-function, employer brand).
+
+**Source.** `skills/revops/references/pipeline-math.md` in [coreyhaines31/marketingskills](https://github.com/coreyhaines31/marketingskills) 2.14.55, pushed 2026-12-10. MIT, checked via the GitHub licence API on 2026-12-11. Ideas only, credited in-file. No examples, figures, field tables or prose were imported.
+
+**Gap.** `period ratio`, `cohort rate` and `ever reached` were 0 roster-wide. The Demand Planner's Rule 2 required a dated own-funnel rate with its sample, but nothing said how the rate was counted, so two rates counted different ways could enter the register as the same input.
+
+**Change.** Both copies of `analytics-demand-planner`:
+- A new section, *Counting the Rates the Plan Runs On*: cohort, not period; five counting rules (matured cohorts only, ever-reached, one skipped-stage rule, one recorded window per stage, counts beside every rate with pooling below a floor the team sets); closed-lost and disqualified records kept in; the chain carried unrounded and run per segment; boundaries to `sales-pipeline-analyst` (coverage) and `analytics-marketing-ops-architect` (stage stamps, source field).
+- A *Rate Counting Card* deliverable inside the section.
+- One sentence added to Rule 2, a *Rates counted, not pasted* success metric, a longer frontmatter description and the credit in the footer. The footer's "no benchmark asserted" promise still holds: the section sets no percentile, sample size or rate.
+
+**Discoverability.** README (Demand Planner entry in the Analytics row), `AGENTS_INDEX.md`, `llms.txt` (Marketing Analytics line), the `marketing-analytics` agent table and phrase list. The skill's `description:` gained "why do our conversion rates disagree" and dropped "consent mode" (1,022/1,024), which stays in the *More phrases* list. Counts are unchanged (96 agents, 19 skills), so the About box, badges, manifests and CITATION.cff were not edited.
+
+**Verification.** `lint-agents.sh` 2/2 pass, and the two copies are byte-identical. `check-skill-descriptions.sh` passes. 0 broken internal `.md` links. Every agent and section the new text names exists (Ops Architect Rule 1 stage stamps, the Performance Analyst's *Maturity* section, the Pipeline Analyst).
+
+**Follow-up filed:** backlog P2 reciprocal pointers from `sales-pipeline-analyst` and `analytics-marketing-ops-architect`.
