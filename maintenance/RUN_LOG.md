@@ -7188,3 +7188,17 @@ Also Critical Rule 12, a Core Mission bullet, a *Naming Brief & Decision Record*
 **Discoverability.** README (the Messaging Architect entry in the Product Marketing row), `AGENTS_INDEX.md`, `llms.txt`, the `product-marketing-ops` agent table and a new routing example. The skill's `description:` gained "what should we name this feature" and dropped "table stakes in our category" (1,013/1,024). The dropped phrase stays in the *More phrases* list, which also gained five naming phrases. Counts are unchanged (96 agents, 19 skills), so the About box, badges, manifests and CITATION.cff were not edited.
 
 **Verification.** `lint-agents.sh` 2/2 pass, and the two copies are byte-identical. `check-skill-descriptions.sh` passes. Every agent and artifact the section names exists: the Brand Decision Record, the Pricing-Page Content Brief, the break register, the straggler sweep and the *Refuse* verdict.
+
+## 2026-12-11 — Reciprocal pointers: the link builder and the content optimizer now name the AI Search Optimizer's work queue
+
+**Health check.** Manifests parse with required fields (marketplace + 2 plugins). 19/19 skills have `SKILL.md` with `name` + `description`; `check-skill-descriptions.sh` passes. 96 frontmatter agents across the category dirs, matching README (badge included), `AGENTS_INDEX.md`, `llms.txt`, the plugin manifest and the live About box (96 agents, 19 skills). 0 broken internal `.md` links. AEO/GEO playbook last reviewed 2026-11-22 and `integrations/README.md` 2026-10-10, both inside 90 days. No P0.
+
+**Item.** The oldest open unblocked backlog item: the P2 reciprocal pointers filed 2026-12-05. The P1 items are blocked (native subagents on issue #1, awesome-lists on stars and usage) or human-only (the community-marketplace form). Grep-verified first: `Heatmap to Work Queue` appeared only in the AI Search Optimizer and in maintenance/CHANGELOG files, not in either target.
+
+**Change.** Both copies of each agent, byte-identical. `seo-link-building-strategist`: one sentence closing the inventory paragraph of *Ranking Inside Pages You Don't Own*. Clusters the optimizer routes for independent third-party citations join the coverage map, get the three-state grade and the correction or inclusion ask; the optimizer re-measures, and a correction counts only once the cited page has changed. `seo-content-optimizer`: one sentence on the *Consolidate* disposition. Clusters with nothing cited and existing partial pages arrive as rewrite or consolidate before a new URL is briefed, and are scored on the optimizer's re-measure. Each mirrors a row of the optimizer's routing table and its step 5.
+
+**Discoverability.** No count, name or capability-summary change, so the About box, README, badges, `AGENTS_INDEX.md`, `llms.txt`, CITATION.cff and manifests were not touched.
+
+**Verification.** `lint-agents.sh` 4/4 pass. Both pairs byte-identical. 0 broken internal `.md` links.
+
+**Deferred.** The 12-06, 12-09 and 12-10 reciprocal-pointer items stay open for later runs.
