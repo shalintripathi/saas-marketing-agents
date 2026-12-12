@@ -7236,3 +7236,22 @@ Also Critical Rule 12, a Core Mission bullet, a *Naming Brief & Decision Record*
 **Verification.** `lint-agents.sh` 4/4 pass. Both pairs byte-identical. 0 broken internal `.md` links.
 
 **Deferred.** The 12-09, 12-10 and 12-11 reciprocal-pointer items stay open for later runs.
+
+## 2026-12-12 — Skill scout (paid / social): ENHANCED — Performance Max for lead gen in the PPC Strategist
+
+**ADD or ENHANCE: ENHANCE.** The last sixteen scout runs were ENHANCE, so this run looked for an ADD first. None passed the gap test. AI-assistant ads, podcast and newsletter buys, executive social, social selling, social care and CTV all have owners or fall outside marketing (ledger). That makes seventeen ENHANCEs in a row. The only roles proven to have no owner are still the owner's two scope questions (grade-the-function, employer brand).
+
+**Source.** [coreyhaines31/marketingskills](https://github.com/coreyhaines31/marketingskills) PR #1152 and commit `737003d4`, both on watch since 12-07. MIT, checked through the GitHub licence API on 2026-12-12. Ideas only, credited in-file. Every platform fact was re-read on Google's own pages (Google Ads Help and the Developer Blog, 2026-12-12) and cited in the section footer.
+
+**Gap.** The PPC Strategist named Performance Max only in passing. It had no rule for the goal PMax optimizes toward, nothing on brand exclusions outside AI Max, nothing on image extraction or asset automation, and no instruction to read results by channel.
+
+**Change.** Both copies of `paid-media-ppc-strategist`:
+- Rule 15: no PMax lead-gen launch on a form-fill goal, plus the four fences.
+- A new section, *Performance Max for lead gen: what it optimizes toward is the whole decision*. It covers the goal first (a CRM-qualified stage from the Conversion Signal Engineer's ladder, Google's 15-conversion and 7-day guidance, and form verification). Then the fences: brand exclusion, Final URL expansion under Rule 13, the image-extraction setting from 4 December 2026, and assets counted as concepts. It ends with reading results by channel and judging them in the CRM.
+- A *PMax Lead-Gen Decision Record* deliverable, a *PMax fenced before it spends* success metric, and a longer frontmatter description.
+
+**Discoverability.** README (Paid Media Ops trigger phrases), `AGENTS_INDEX.md`, `llms.txt`, and in the `paid-media-ops` skill a new routing line and the *More phrases* list. The skill's `description:` gained "Performance Max for lead gen" and dropped "boost an employee's post" (now 1,022 of 1,024 characters; the dropped phrase stays in the body list). Counts are unchanged (96 agents, 19 skills), so the About box, badges, CITATION.cff and manifests were not touched.
+
+**Verification.** `lint-agents.sh` 2/2 pass, and the two copies are byte-identical. `check-skill-descriptions.sh` passes. 0 broken internal `.md` links. Every agent, rule and section the new text names exists (Rules 8, 9, 10 and 13, the Conversion Signal Engineer signal ladder, Creative Strategist Rule 10, the Proof Point Library).
+
+**Follow-up filed:** a P2 backlog item to add reciprocal pointers from `paid-media-conversion-signal-engineer` and `paid-media-creative-strategist`.
