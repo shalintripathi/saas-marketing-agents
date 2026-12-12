@@ -7222,3 +7222,17 @@ Also Critical Rule 12, a Core Mission bullet, a *Naming Brief & Decision Record*
 **Verification.** `lint-agents.sh` 2/2 pass, and the two copies are byte-identical. `check-skill-descriptions.sh` passes. 0 broken internal `.md` links. Every agent and section the new text names exists (Ops Architect Rule 1 stage stamps, the Performance Analyst's *Maturity* section, the Pipeline Analyst).
 
 **Follow-up filed:** backlog P2 reciprocal pointers from `sales-pipeline-analyst` and `analytics-marketing-ops-architect`.
+
+## 2026-12-12 — Reciprocal pointers: Customer Advocacy and the Case Study Producer now name *Grading the Proof*
+
+**Health check.** Manifests parse with required fields (marketplace + 2 plugins). 19/19 skills have `SKILL.md` with `name` + `description`; `check-skill-descriptions.sh` passes. 96 frontmatter agents across the category dirs, matching the live About box (96 agents, 19 skills). 0 broken internal `.md` links. AEO/GEO playbook last reviewed 2026-11-22 and `integrations/README.md` 2026-10-10, both inside 90 days. No P0.
+
+**Item.** The oldest open unblocked backlog item: the P2 reciprocal pointers filed 2026-12-06. The P1 items remain blocked (native subagents on issue #1, awesome-lists on stars and usage) or human-only (the community-marketplace form). Grep-verified first: `Grading the Proof` appeared only in the Messaging Architect and the Content Copywriter, not in either target.
+
+**Change.** Both copies of each agent, byte-identical. `pmm-customer-advocacy`: one passage closing the three-records seam paragraph of the consent-record section. The Messaging Architect's voice grade reads this record, *named and cleared* holds only on the surfaces it clears, an anonymised verbatim runs externally only where the stored decision allows, and the library cites the grant without re-granting it. `content-case-study-producer`: one deliverable bullet after the approval documentation. Approved quotes and metrics hand off to the proof library, the archived recording and transcript are what make a quote a real verbatim, and a quote with no recording stays internal. Each mirrors grade 1 and grade 2 of *Grading the Proof*.
+
+**Discoverability.** No count, name or capability-summary change, so the About box, README, badges, `AGENTS_INDEX.md`, `llms.txt`, CITATION.cff and manifests were not touched.
+
+**Verification.** `lint-agents.sh` 4/4 pass. Both pairs byte-identical. 0 broken internal `.md` links.
+
+**Deferred.** The 12-09, 12-10 and 12-11 reciprocal-pointer items stay open for later runs.
