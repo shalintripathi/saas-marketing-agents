@@ -7255,3 +7255,19 @@ Also Critical Rule 12, a Core Mission bullet, a *Naming Brief & Decision Record*
 **Verification.** `lint-agents.sh` 2/2 pass, and the two copies are byte-identical. `check-skill-descriptions.sh` passes. 0 broken internal `.md` links. Every agent, rule and section the new text names exists (Rules 8, 9, 10 and 13, the Conversion Signal Engineer signal ladder, Creative Strategist Rule 10, the Proof Point Library).
 
 **Follow-up filed:** a P2 backlog item to add reciprocal pointers from `paid-media-conversion-signal-engineer` and `paid-media-creative-strategist`.
+
+## 2026-12-13 — Reciprocal pointers: the Messaging Architect and the Email Copywriter now name *Keeping the Claim Inside Its Evidence*
+
+**Health check.** Manifests parse with required fields (marketplace + 2 plugins). 19/19 skills have `SKILL.md` with `name` + `description`; `check-skill-descriptions.sh` passes. 96 frontmatter agents across the category dirs, matching the live About box (96 agents, 19 skills). 0 broken internal `.md` links. AEO/GEO playbook last reviewed 2026-11-22 and `integrations/README.md` 2026-10-10, both inside 90 days. No P0.
+
+**Backlog correction.** The `kyrolabs/awesome-agents` + `sindresorhus/awesome` item had passed its 40-star gate (50 stars), so it was checked first. The kyrolabs PR (#979) was already submitted on 2026-11-17 and closed unmerged the next day with no comment. `sindresorhus/awesome` takes only curated lists and refuses fully AI-generated PRs. Nothing was submitted; the item is closed and the stale star count in the section note is corrected.
+
+**Item.** The oldest open unblocked item: the P2 reciprocal pointers filed 2026-12-09. Grep-verified first: the section name appeared only in the Content Copywriter, not in either target.
+
+**Change.** Both copies of each agent, byte-identical. `pmm-messaging-architect`: one passage in *Verifying the Claim*, after the routing paragraph. The register sets the boundary and the copywriter's Claim Trace holds it line by line, so conditions are written short enough to survive an edit, and the trace is read when the copy comes back. `email-copywriter`: new Rule 12, applying the four drift routes to subject lines, preview text and CTAs, with no exemption for test variants.
+
+**Discoverability.** No count, name or capability-summary change, so the About box, README, badges, `AGENTS_INDEX.md`, `llms.txt`, CITATION.cff and manifests were not touched.
+
+**Verification.** `lint-agents.sh` 4/4 pass. Both pairs byte-identical. 0 broken internal `.md` links.
+
+**Deferred.** The 12-10, 12-11 and 12-12 reciprocal-pointer items stay open for later runs.
