@@ -7271,3 +7271,19 @@ Also Critical Rule 12, a Core Mission bullet, a *Naming Brief & Decision Record*
 **Verification.** `lint-agents.sh` 4/4 pass. Both pairs byte-identical. 0 broken internal `.md` links.
 
 **Deferred.** The 12-10, 12-11 and 12-12 reciprocal-pointer items stay open for later runs.
+
+### 2026-12-13 — Skill Scout: **ENHANCE** — a survey stat has to say whose opinion it is before it becomes a headline (automated)
+
+**Run type: ENHANCE.** The last seventeen scout runs were ENHANCE, so an ADD hunt came first. It found no unowned content/SEO role (kills in the ledger). **Focus: content / SEO**, the oldest in the rotation (last 12-09).
+
+**Gap.** `content-whitepaper-architect` owns original research and had only ever had its Success Metrics revised. Rule 1 treated "100+ companies" as a credential and listed the customer base as publishable data with no permission or aggregation check. Rule 2 asked for a response rate, which an open-link survey does not have. Rule 3's model headline was an unsourced percentage with an unsourced dollar figure. Rule 8 invited segment cuts with no minimum base.
+
+**Change.** Both copies, byte-identical. Rules 1, 2, 3 and 8 rewritten; Rule 9 (customer data needs permission) and Rule 10 (boundary against five agents) added. New section *Publishing Numbers That Survive a Fact-Check*, new *Research Disclosure Sheet* deliverable with a claim log, new *Claim support* metric.
+
+**Sources.** samber/developer-relations-skills and built-for-devs/quiver (both MIT, ideas only, credited in-file); AAPOR disclosure items and Amplitude's methodology statement (cited, read 2026-12-13).
+
+**Discoverability.** Agent description, `AGENTS_INDEX.md`, README roster and trigger rows, `llms.txt`, and the content-marketing skill (agent table, routing lines, phrase list; `benchmark report` swapped in for `too many content requests`, which stays in the body list). Counts unchanged at 96 / 19, so the About box, badges, CITATION.cff and manifests were not touched.
+
+**Verification.** `lint-agents.sh` 2/2 pass; both copies byte-identical; all skill descriptions within 1,024 characters. The internal link walk found one older broken link, the v1.3.0 changelog entry pointing at the Campaign Board file that has since moved to its own plugin. Fixed in a separate commit; the walk then returned 0 broken.
+
+**Deferred.** Reciprocal pointers and a word-count mismatch, both filed in the backlog.
