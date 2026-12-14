@@ -7301,3 +7301,21 @@ Also Critical Rule 12, a Core Mission bullet, a *Naming Brief & Decision Record*
 **Verification.** `lint-agents.sh` 8/8 pass. All four pairs byte-identical. 0 broken internal `.md` links.
 
 **Deferred.** The 12-11, 12-12 and 12-13 reciprocal-pointer items and the 12-13 whitepaper length mismatch stay open for later runs.
+
+## 2026-12-14 — Scout: ADDED the Industry Marketing Strategist (agent #97)
+
+**Run type: ADD**, the first since 11-23, after eighteen ENHANCE runs. **Focus: PMM / sales / GTM**, the oldest in the rotation (last 12-10).
+
+**Gap.** The 12-13 ledger noted that `industry marketing` and `vertical marketing` grep to 0 but did not follow it up. The roster could write an industry entry point, tag a reference by industry or target one with ads. No agent decided which industries to enter, how deep to go, what had to be true first, or when to stop.
+
+**Durable role, real demand.** Industry (or vertical) marketing manager is an established B2B software job. One posting was read in full (Tulip: owns the vertical's narrative, campaigns, content and pipeline targets), and similar titles appeared in search results. It is accountable to pipeline, so it raises none of the remit question that holds employer brand.
+
+**Change.** New `product-marketing/pmm-industry-marketing-strategist.md`, with a copy in the `product-marketing-ops` skill: 12 rules, a four-rung Depth Ladder, five deliverables, seven metrics and one boundary paragraph naming the agents it must not overlap. No benchmark is asserted.
+
+**Sources.** gtmagents/gtm-agents (Apache-2.0), Forrester (2026-04-16) and MarTech (2024-06-03). Ideas only, credited in-file. BCG's survey figures were left out because they could not be read directly.
+
+**Discoverability (96 → 97; Product Marketing 13 → 14; skills and disciplines unchanged).** README (badge, prose, anchor, team row, trigger phrases), `AGENTS_INDEX.md`, `llms.txt`, `CITATION.cff`, `ROADMAP.md`, both manifests, the plugin README, the suite router, the CATALYST tables, the strategy docs, `integrations/`, `loops/`, and the GitHub About text. The `product-marketing-ops` description gained "industry and vertical marketing" and "which industry should we target", and dropped "merge the two marketing databases" and "sell to government"; both stay in the body phrase list.
+
+**Verification.** `lint-agents.sh` passes on both copies, which are byte-identical. 97 agent files, 97 index rows, no stale 96 outside history. All skill descriptions are within 1,024 characters, manifests parse, and there are 0 broken internal `.md` links.
+
+**Deferred.** Reciprocal pointers from five neighbouring agents, filed in the backlog. Installed copies get the new agent at the next version bump.
