@@ -7287,3 +7287,17 @@ Also Critical Rule 12, a Core Mission bullet, a *Naming Brief & Decision Record*
 **Verification.** `lint-agents.sh` 2/2 pass; both copies byte-identical; all skill descriptions within 1,024 characters. The internal link walk found one older broken link, the v1.3.0 changelog entry pointing at the Campaign Board file that has since moved to its own plugin. Fixed in a separate commit; the walk then returned 0 broken.
 
 **Deferred.** Reciprocal pointers and a word-count mismatch, both filed in the backlog.
+
+## 2026-12-14 — Reciprocal pointers: Legal, Launch, Technical SEO and Positioning now pick up *Naming What Ships*
+
+**Health check.** Manifests parse with required fields (marketplace + 2 plugins). 19/19 skills have `SKILL.md` with `name` + `description`; `check-skill-descriptions.sh` passes. 96 agents across 17 category dirs, matching the live About box (96 agents, 17 disciplines, 19 skills). 0 broken internal `.md` links. AEO/GEO playbook last reviewed 2026-11-22 and `integrations/README.md` 2026-10-10, both inside 90 days. No P0.
+
+**Item.** The oldest open unblocked item: the P2 reciprocal pointers filed 2026-12-10. The P1 items remain blocked or human-only. Grep-verified first: `Naming What Ships` appeared only in the Messaging Architect, not in any of the four targets.
+
+**Change.** Both copies of each agent, byte-identical. `ops-legal-compliance` Rule 6: a dated clearance verdict per name and market, unsearched recorded as uncleared, and the contracts a rename touches. `pmm-launch-manager` Rule 3: naming runs before announcement copy, clearance is a dated dependency, and the name is a working title until it returns. `seo-technical-auditor` migration section: a rename is a small URL-structure move, starting with whether the URL must change. `pmm-positioning-strategist` *Portfolio before message*: the architecture call is written as a naming convention. No figures or new external claims were added.
+
+**Discoverability.** No count, name or capability-summary change, so the About box, README, badges, `AGENTS_INDEX.md`, `llms.txt`, CITATION.cff and manifests were not touched.
+
+**Verification.** `lint-agents.sh` 8/8 pass. All four pairs byte-identical. 0 broken internal `.md` links.
+
+**Deferred.** The 12-11, 12-12 and 12-13 reciprocal-pointer items and the 12-13 whitepaper length mismatch stay open for later runs.
