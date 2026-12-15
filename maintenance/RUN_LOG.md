@@ -7319,3 +7319,17 @@ Also Critical Rule 12, a Core Mission bullet, a *Naming Brief & Decision Record*
 **Verification.** `lint-agents.sh` passes on both copies, which are byte-identical. 97 agent files, 97 index rows, no stale 96 outside history. All skill descriptions are within 1,024 characters, manifests parse, and there are 0 broken internal `.md` links.
 
 **Deferred.** Reciprocal pointers from five neighbouring agents, filed in the backlog. Installed copies get the new agent at the next version bump.
+
+## 2026-12-15 — Maintenance: Rate Counting Card pointers (backlog P2, filed 12-11)
+
+**Health check.** 97 agent files, 19 skills, matching README, manifests and the live GitHub About text. Manifests parse with required fields, every skill has a `SKILL.md` with `name` and `description`, all descriptions are within 1,024 characters, `lint-agents.sh` passes on all 97 agents, 0 broken internal `.md` links, and no "Last reviewed" date is more than 90 days old. No P0.
+
+**Item.** The open P1 items are still blocked (stars and community-usage thresholds, a human-only form), so this run took the oldest unblocked P2. `Rate Counting Card` was grep-verified absent from both targets first.
+
+**Change.** `sales-pipeline-analyst` (Target vs. Pipeline Calculation): the win rate and stage rates come from the Demand Planner's Rate Counting Card, cohort-counted with counts shown, never re-derived as a period ratio. `analytics-marketing-ops-architect` Rule 1: the stage-entered stamps are what the planner's cohort counting reads, so a skipped stage is recorded explicitly rather than left blank. Both copies of each, byte-identical. No figures or new external claims.
+
+**Discoverability.** No count, name or capability-summary change, so the About box, README, badges, `AGENTS_INDEX.md`, `llms.txt`, CITATION.cff and manifests were not touched.
+
+**Verification.** `lint-agents.sh` 4/4 pass; both pairs byte-identical; 0 broken internal `.md` links.
+
+**Deferred.** The 12-12, 12-13 and 12-14 reciprocal-pointer items and the 12-13 whitepaper length mismatch stay open.
