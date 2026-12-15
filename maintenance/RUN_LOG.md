@@ -7333,3 +7333,19 @@ Also Critical Rule 12, a Core Mission bullet, a *Naming Brief & Decision Record*
 **Verification.** `lint-agents.sh` 4/4 pass; both pairs byte-identical; 0 broken internal `.md` links.
 
 **Deferred.** The 12-12, 12-13 and 12-14 reciprocal-pointer items and the 12-13 whitepaper length mismatch stay open.
+
+## 2026-12-15 — Skill scout (email / analytics / ops): ENHANCED — reading the SMTP reply in the Deliverability Specialist
+
+**Run type: ENHANCE.** The previous scout run (12-14) was an ADD, so rule 4 allowed an enhance, and the backlog held a queued email item: the 12-03 watch on badass-courses/email-skills. **Focus: email / analytics / ops**, the oldest in the rotation (last 12-11).
+
+**Gap.** `email-deliverability-specialist` (12.8k words) had no reading of the reply line at all (`acceptance`, `silent block`, `greylist`, `5.7` all grep to 0). Three defects came from that. Rule 4 removed every hard bounce, including 5xx reputation, policy and authentication blocks, which say something about the sender, not the address. The monitoring deliverable set a >98% delivery target and a 3% bounce alert that its own Success Metrics note disowns. Two dashboards leaned on Gmail domain/IP reputation scores, which Google is retiring.
+
+**Change.** Both copies, byte-identical. Rule 4 rewritten. New section *Reading What the Receiver Said: Acceptance, Placement and the Reply Line* covering the acceptance/placement split, a seven-class reply table with owners, provider-by-MX grouping, unknown-as-a-result, one change per reading window, no swapping out of an incident, cited-or-derived thresholds, three verdict levels with a human decision before any pause or suppression, and a boundary paragraph. Deliverables: bounce classification split into dead-address vs sender-side refusals; dashboard, alerts and campaign metrics re-based; a fixed-order *Deliverability Read*; the Gmail FBL and Postmaster lines corrected. Success Metrics: Delivery Consistency relabelled as acceptance, a new *Read Completeness*, Reputation Trend re-based off retired scores. Frontmatter and Core Mission updated.
+
+**Sources.** badass-courses/email-skills `deliverability-telemetry` (MIT, read in full), crediting 808enzo/chappie (MIT). Ideas only, credited in-file; every default number in the source was left out. Google's Postmaster deprecation page and sender guidelines (both read 2026-12-15) for the reputation-dashboard retirement and the 0.10% / 0.30% complaint lines. RFC 3463 and RFC 7372 named for status codes.
+
+**Discoverability.** Agent description, `AGENTS_INDEX.md` row, README roster and trigger rows, `llms.txt`, and the `email-marketing-ops` skill (agent table, a routing line, body phrase list). In the description, `what does this bounce mean` replaced `bounce rate`, which stays in the body list; 1,018 / 1,024 characters. Counts unchanged at 97 / 19, so the About box, badges, CITATION.cff and manifests were not touched.
+
+**Verification.** `lint-agents.sh` 2/2 pass; both copies byte-identical; all skill descriptions within 1,024 characters; 0 broken internal `.md` links.
+
+**Deferred.** Reciprocal pointers from the Automation Engineer and the Program Lead (P2, backlog); `presend-and-list-hygiene` stays on watch; coreyhaines31's click-to-cancel fix noted for a later run.
