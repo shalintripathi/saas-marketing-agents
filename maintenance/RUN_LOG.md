@@ -7349,3 +7349,17 @@ Also Critical Rule 12, a Core Mission bullet, a *Naming Brief & Decision Record*
 **Verification.** `lint-agents.sh` 2/2 pass; both copies byte-identical; all skill descriptions within 1,024 characters; 0 broken internal `.md` links.
 
 **Deferred.** Reciprocal pointers from the Automation Engineer and the Program Lead (P2, backlog); `presend-and-list-hygiene` stays on watch; coreyhaines31's click-to-cancel fix noted for a later run.
+
+## 2026-12-16 — Maintenance: Deliverability Read pointers (backlog P2, filed 12-15)
+
+**Health check.** 97 agent files, 19 skills, matching README, manifests and the live GitHub About text. Manifests parse with required fields, every skill has a `SKILL.md` with `name` and `description`, `lint-agents.sh` passes on all 97 agents, 0 broken internal `.md` links, and no "Last reviewed" date is more than 90 days old. No P0.
+
+**Item.** The open P1 items are still blocked (stars and community-usage thresholds, a human-only form), so this run took the newest-filed concrete P2: the reciprocal pointers from yesterday's scout ENHANCE. `Reading What the Receiver Said` and `Deliverability Read` were grep-verified absent from both targets first.
+
+**Change.** `email-automation-engineer`, pre-send checklist: item 2 listed every hard bounce as a suppression, which contradicted the Deliverability Specialist's corrected Rule 4. It now suppresses dead-address bounces only, and says a sender-side refusal never triggers automated suppression. Item 8 (kill switch): a pause proposed by the Deliverability Read reaches the switch only after the stream owner decides. `email-program-lead` Rule 13: a *needs a decision* Read goes to the stream's owner in the register, and the decision is logged. Both copies of each, byte-identical. No figures or new external claims.
+
+**Discoverability.** No count, name or capability-summary change, so the About box, README, badges, `AGENTS_INDEX.md`, `llms.txt`, CITATION.cff and manifests were not touched.
+
+**Verification.** `lint-agents.sh` 4/4 pass; both pairs byte-identical; 0 broken internal `.md` links.
+
+**Deferred.** The `presend-and-list-hygiene` watch (12-03) and the older reciprocal-pointer items stay open.
