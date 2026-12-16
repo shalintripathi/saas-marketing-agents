@@ -7363,3 +7363,19 @@ Also Critical Rule 12, a Core Mission bullet, a *Naming Brief & Decision Record*
 **Verification.** `lint-agents.sh` 4/4 pass; both pairs byte-identical; 0 broken internal `.md` links.
 
 **Deferred.** The `presend-and-list-hygiene` watch (12-03) and the older reciprocal-pointer items stay open.
+
+## 2026-12-16 — Skill scout (paid / social): ENHANCED — platform cliffs in the PPC Strategist
+
+**Run type: ENHANCE.** The last two scout runs were an ADD (12-14) and an ENHANCE (12-15), so rule 4 did not force an ADD. A paid/social ADD hunt found no unowned role (ledger). **Focus: paid / social**, the oldest in the rotation (last 12-12).
+
+**Gap.** `paid-media-ppc-strategist` had nothing on dated Google changes (`DSA`, `Dynamic Search Ads`, `sunset` and `cliff` were all 0 across paid-media). Meanwhile Google is retiring Dynamic Search Ads (creation ends January 2027, automigration February 2027 onto AI Max with all three features on), call-only ads stop serving in February 2027, and Display control in Demand Gen moved to the ad group in the week of 1 December 2026, which paused Display-only ad groups in opted-out campaigns.
+
+**Change.** Both copies, byte-identical. New subsection *Platform cliffs: the dated changes Google makes to your account for you*, placed before the policy gate: the register method (one row per change, sources and read dates, earliest date wins, conflicts recorded, re-read date, migration through the spend-change gate) and three current rows. New Rule 16, a *Platform Change Register* deliverable, a success metric, and a description clause.
+
+**Sources.** The idea came from AgriciDaniel/claude-ads (Paid Ads 3.0, MIT) and is credited in-file. No text was reused. Every platform fact was re-read at Google's five primary pages on 2026-12-16; their conflicts on the DSA creation date and upgrade target are stated, not resolved.
+
+**Discoverability.** Agent description, `AGENTS_INDEX.md` row, README roster and trigger rows, `llms.txt`, and the `paid-media-ops` skill (agent table, a routing line, body phrase list). In the skill description, `Dynamic Search Ads going away` replaced `value-based bidding` and `conversions stopped`, which both stay in the body list; within the 1,024-character cap per `check-skill-descriptions.sh`. Counts unchanged at 97 / 19, so the About box, badges, CITATION.cff and manifests were not touched.
+
+**Deferred.** A Platform Change Register for the social platforms plus a pointer from the Conversion Signal Engineer (P2, backlog); a re-read of the DSA sources by 2027-01-11 before Google's 15 January reminder.
+
+**Verification.** `lint-agents.sh` 2/2 pass; both copies byte-identical; `check-skill-descriptions.sh` passes; 0 broken internal `.md` links.
