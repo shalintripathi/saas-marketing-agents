@@ -7379,3 +7379,19 @@ Also Critical Rule 12, a Core Mission bullet, a *Naming Brief & Decision Record*
 **Deferred.** A Platform Change Register for the social platforms plus a pointer from the Conversion Signal Engineer (P2, backlog); a re-read of the DSA sources by 2027-01-11 before Google's 15 January reminder.
 
 **Verification.** `lint-agents.sh` 2/2 pass; both copies byte-identical; `check-skill-descriptions.sh` passes; 0 broken internal `.md` links.
+
+## 2026-12-17 — Maintenance: Platform Change Register for the social platforms (backlog P2, filed 12-16)
+
+**Health check.** 97 agent files and 19 skills, matching the README, manifests and the live GitHub About text. Both manifests parse with their required fields. Every skill has a `SKILL.md` with `name` and `description`. `lint-agents.sh` passes on all 97 agents, there are 0 broken internal `.md` links, and the playbook was last reviewed 2026-11-22, so nothing is stale. No P0.
+
+**Item.** The open P1s are still blocked (the stars and community-usage gates, and a human-only form), so this run took the newest concrete P2. First I grep-verified that `Platform Change Register` was absent from both targets.
+
+**Change.** Both copies of `paid-media-social-ads-specialist`, byte-identical. New subsection *Dated platform changes*, placed at the end of the policy section. It uses the PPC Strategist's register method by reference and accepts only platform-owned sources as rows. It has one row: LinkedIn's EU political-intent declaration, enforced from 15 December 2026. That row covers the audit of every campaign-creating tool, the declaration belonging to the advertiser, and a 400 counting as a failed write under Rule 15. The section also lists unverified Reddit candidates, and adds Rule 16, a deliverable, a success metric and a description clause. Both copies of `paid-media-conversion-signal-engineer` gained a failure-pattern bullet that routes a dated change touching a conversion action here (Rule 9).
+
+**Sources.** LinkedIn Marketing API recent changes, Create and manage campaigns, Manage boosts (learn.microsoft.com) and LinkedIn Help a8013156, all read 2026-12-17. The Reddit claims could not be read at any Reddit-owned page, so they are not asserted. The ppc.land report was used as a lead only.
+
+**Discoverability.** Updated the `AGENTS_INDEX.md` row, the README roster, `llms.txt`, and the `paid-media-ops` skill (agent table and one routing line). The skill description is unchanged. Counts are unchanged at 97 / 19, so the About box, badges, CITATION.cff and manifests were not touched.
+
+**Verification.** `lint-agents.sh` 4/4 pass; both pairs byte-identical; `check-skill-descriptions.sh` passes; 0 broken internal `.md` links.
+
+**Deferred.** The Reddit residual (new backlog item, before 2027-02-08) and the 2027-01-11 DSA re-read.
