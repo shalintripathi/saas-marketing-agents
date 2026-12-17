@@ -7395,3 +7395,19 @@ Also Critical Rule 12, a Core Mission bullet, a *Naming Brief & Decision Record*
 **Verification.** `lint-agents.sh` 4/4 pass; both pairs byte-identical; `check-skill-descriptions.sh` passes; 0 broken internal `.md` links.
 
 **Deferred.** The Reddit residual (new backlog item, before 2027-02-08) and the 2027-01-11 DSA re-read.
+
+## 2026-12-17 — Skill scout (content / SEO): ENHANCED — the AI Visibility Panel Sheet in the AI Search Optimizer
+
+**Run type: ENHANCE.** The last two scout runs (12-15, 12-16) were ENHANCE, so rule 4 put an ADD hunt first. **Focus: content / SEO**, the oldest in the rotation (last 12-13). The hunt worked through the recorded zeros first, as the 12-14 note asks (`content migration`, `internal comm`), then fresh candidates (free tools, UX writing, glossary, ghostwriting, newsletter). Every one has an owner, sits with the employer-brand scope question, or is section-sized (ledger). No agent was manufactured.
+
+**Gap.** `seo-ai-search-optimizer` reads every AI-visibility number off its *AI Share-of-Voice Heatmap*, but the heatmap had no method for the panel behind it. Nothing said where the questions come from or kept brand-named questions out (the example rows themselves named a competitor). The panel was never versioned, so changing a question silently broke the trend. Each cell held one reading, when named, cited and position route to different owners. App, API and agent answers were mixed, and the noise rule was "sample 3–5 times" with no way to tell a change from noise. The section also opened with an unsourced "~11% overlap" figure.
+
+**Change.** Both copies, byte-identical. Section §3 is rewritten as *AI Share-of-Voice Heatmap: build the panel before you read it*, in six steps: buyer-language wordings by intent (problem, shortlist, choosing, comparing, conversational) with no brand in a topic question; a versioned core set plus a separate exploratory set and basket; named / cited / position kept apart, with each split routed; the surface as part of the cell, plus a terms-of-service check before automating consumer-app queries; a noise band measured by running the unchanged panel twice and re-measured after dated model changes; and untracked brands sent to `pmm-competitive-intelligence`. The example rows no longer name a vendor, and the unsourced 11% line was dropped from this section. Also new: Rule 12, an *AI Visibility Panel Sheet* deliverable, a *Panel integrity* metric and a description clause.
+
+**Sources.** AlexjComeau/marmalade `ai-visibility-tracking` (MIT, read 2026-12-17). Ideas only, credited in-file, with no prices, tooling or quotas taken. No figures or external claims were added.
+
+**Discoverability.** Agent description, `AGENTS_INDEX.md` row, README roster and SEO trigger row ("which questions should we track in ChatGPT?"), `llms.txt`, and the `seo-growth` skill: agent table, a routing line and the body phrase list. In the description, `track AI visibility` replaced `best software roundup`, which stays in the body list. Counts are unchanged at 97 / 19, so the About box, badges, CITATION.cff and manifests were not touched.
+
+**Verification.** `lint-agents.sh` 2/2 pass; both copies byte-identical; `check-skill-descriptions.sh` passes; 0 broken internal `.md` links (1,148 checked).
+
+**Deferred.** The "~11% domain overlap" figure is still unsourced in the 2026 Field Guide line of this agent and in the AEO/GEO playbook (P2, backlog). claude-seo #519 (audit crawler blocked by bot protection) is on watch for the Technical Auditor.
