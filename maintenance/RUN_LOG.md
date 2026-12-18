@@ -7428,3 +7428,21 @@ Also Critical Rule 12, a Core Mission bullet, a *Naming Brief & Decision Record*
 
 **Deferred.** `examples/acme-uptime` still carries the figure, because that example is presented as an unedited run. It is filed as a human decision. The Reddit residual (before 2027-02-08) and the 2027-01-11 DSA re-read stay open.
 
+
+## 2026-12-18 — Scout: ADDED the Startup Program Manager (agent #98)
+
+**Run type: ADD.** The last three scout runs (12-15, 12-16, 12-17) were ENHANCE, so rule 4 put an ADD first. **Focus: PMM / sales / GTM**, the oldest in the rotation (last 12-14).
+
+**Gap.** Fresh hypotheses were grep-tested (RFP, interactive demo, rebrand, brand health, open core, buyer enablement, scaled CS), and all but one had an owner (ledger). `startup program`, `Y Combinator`, `VC firm` and `perk` were 0 roster-wide. No agent owned selling *to* startups through a credits program: who qualifies, what the credits cost, what happens when they end, or which VCs and accelerators to work with. The Founder-Led GTM Strategist covers the opposite case, where the vendor is the startup.
+
+**Durable role, real demand.** Microsoft, Cloudflare and Google Cloud publish full program terms (tiers, eligibility, expiry, graduation), which were read directly. Dedicated startup-program roles appeared in search results at DigitalOcean, Vercel and Crunchbase. Those postings could not be opened, so nothing is cited from them. The one open-source skill nearby (kostja94, MIT) builds only the program's landing page.
+
+**Change.** New `growth/growth-startup-program-manager.md` (🎓), copied into the `growth-ops` skill: 12 rules, six deliverables, seven metrics and one boundary paragraph naming pricing, founder-led GTM, both partnership agents, PLG, lifecycle email, customer marketing, finance, ops and events. It covers one written purpose, verifiable eligibility, the cannibalization check, credits as a liability within an envelope, graduation designed at enrollment, partners ranked by paying graduates, activation inside the window, a written sales-assist rule, abuse controls and a cohort comparison. No benchmark is asserted. It sits in `growth/`, not `product-marketing/`, because it is an acquisition program measured on activation and graduation. The disciplines are unchanged.
+
+**Sources.** Microsoft Learn (updated 2026-10-22), the Cloudflare blog (2024-09-26, modified 2026-07-15), the Google Cloud benefits page and kostja94/marketing-skills (MIT, GitHub API). All are ideas only and credited in the file.
+
+**Discoverability (97 → 98; Growth 3 → 4; skills and disciplines unchanged).** README (badge, prose, anchor, team row, Growth Ops trigger phrases), `AGENTS_INDEX.md` (row, count, date), `llms.txt`, `CITATION.cff`, `ROADMAP.md`, both manifests, the plugin README, the suite router (count, Growth row, totals table, routing example), the CATALYST tables, the strategy docs, `integrations/`, `loops/`, `SKILL_SCOUT.md`, and the GitHub About text (347 characters). In the `growth-ops` description, "startup program" and "credits for startups" were added. "aha moment", "onboarding", "cross-sell", "save offer", "involuntary churn" and "demo drop-off" were dropped to stay within 1,024 characters, and all of them stay in the body phrase list. The skill gained a table row, a routing block and a boundary sentence.
+
+**Verification.** `lint-agents.sh` passes on both copies, which are byte-identical. 98 agent files and 98 index rows, with no stale 97 outside history. All skill descriptions are within 1,024 characters, both manifests parse, there are 0 broken internal `.md` links, and the live GitHub About text reads 98.
+
+**Deferred.** Reciprocal pointers from five neighbours are filed in the backlog (P2). Installed copies get the new agent at the next version bump.

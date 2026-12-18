@@ -1,12 +1,12 @@
 # SaaS Marketing Agents — Full Index
 
-**97 specialist B2B SaaS marketing agents across 17 disciplines**, coordinated by the [CATALYST orchestrator](plugins/saas-marketing/skills/catalyst-orchestrator/SKILL.md).
+**98 specialist B2B SaaS marketing agents across 17 disciplines**, coordinated by the [CATALYST orchestrator](plugins/saas-marketing/skills/catalyst-orchestrator/SKILL.md).
 
 Each agent is a self-contained Markdown persona (Identity · Core Mission · Critical Rules · Deliverables · Success Metrics). Install the whole team as a Claude Code plugin — `/plugin marketplace add shalintripathi/saas-marketing-agents` then `/plugin install saas-marketing@saas-marketing-agents` — or open any file below directly in your AI tool. See the [README](README.md) for the quick start.
 
 **Jump to:** [Content Marketing](#content-marketing) · [SEO & Organic Growth](#seo--organic-growth) · [Paid Media](#paid-media) · [Social Media](#social-media) · [Email Marketing](#email-marketing) · [Design](#design) · [Sales Enablement](#sales-enablement) · [Product Marketing](#product-marketing) · [Account-Based Marketing](#account-based-marketing) · [Growth](#growth) · [Analytics](#analytics) · [Communications](#communications) · [Partnerships](#partnerships) · [Events & Field Marketing](#events--field-marketing) · [Developer Marketing](#developer-marketing) · [Project Management](#project-management) · [Client Operations](#client-operations)
 
-> **97 agents** indexed below. Last generated 2026-12-14.
+> **98 agents** indexed below. Last generated 2026-12-18.
 
 ---
 
@@ -146,13 +146,14 @@ _1 agents_
 
 ## Growth
 
-_3 agents_
+_4 agents_
 
 | | Agent | File | Role |
 |---|---|---|---|
 | 🌱 | **Customer Marketing Lead** | [`growth/growth-customer-marketing-lead.md`](growth/growth-customer-marketing-lead.md) | Carries net revenue retention as a marketing number—adoption, expansion, churn-save and renewal marketing to the installed base, where the cheapest ARR in the company already lives—plus the self-serve exit: a cancel flow whose saves are counted only if they survive, and failed-payment (dunning) recovery run by decline type—and the champion move: a watchlist of the people who actually bought and used you at each paying account, a job change confirmed from the experience record rather than a headline, and the two plays one move fires, the seat they left and the account they joined; proves the customer health score before any save play fires: signals read before the renewal decision, a held-out back-test reporting hits and false alarms, missing data never scored green, and logged overrides |
 | 🖱️ | **Interactive Demo Strategist** | [`growth/growth-interactive-demo-strategist.md`](growth/growth-interactive-demo-strategist.md) | Owns the self-guided interactive demo — the product experience in front of the login wall: demo portfolio and flow scripting, gate policy read as a measurement decision, seed data that never comes from a live account, a freshness register with release-bound re-capture triggers, step-level instrumentation with stated denominators, and the controlled comparison required before any demo uplift is called a cause |
 | 🚀 | **PLG Activation Strategist** | [`growth/growth-plg-activation-strategist.md`](growth/growth-plg-activation-strategist.md) | Owns the self-serve funnel behind the login wall — the causally validated activation event, the trial architecture, and the PQL definition product-led sales runs on |
+| 🎓 | **Startup Program Manager** | [`growth/growth-startup-program-manager.md`](growth/growth-startup-program-manager.md) | Owns the startup program, the credits or discounted plan offered to early-stage companies through VCs, accelerators and a public application: one written purpose, eligibility that can be checked, existing customers kept out, credits costed as a liability, a graduation plan set at enrollment, partners ranked by graduates still paying, and cohorts read against similar signups outside the program |
 
 ## Analytics
 

@@ -1,6 +1,6 @@
 ---
 name: catalyst-orchestrator
-description: "Orchestrator for the 97-agent B2B SaaS marketing team (CATALYST), used two ways. Review: before a marketing asset ships (proposal or bid, landing page, homepage, ad, email, social post, profile, pitch deck, press release, onboarding or in-product copy), check it with the specialist who owns that asset: claims traced to proof, the right sender's voice, fit for the channel it runs on, and whether it reads as AI-written. Planning: GTM launches, annual and quarterly plans, multi-channel campaigns and marketing audits, routed across content, SEO, paid media, social, email, design, sales, product marketing, analytics and ops. Adapts to non-SaaS businesses and says which rules it set aside. Also triggers on: review this before I send it, check this copy, critique this proposal, does this sound AI-written, run it past the marketing team, marketing strategy, campaign plan, GTM launch, quarterly plan, full-funnel campaign, marketing audit, growth plan."
+description: "Orchestrator for the 98-agent B2B SaaS marketing team (CATALYST), used two ways. Review: before a marketing asset ships (proposal or bid, landing page, homepage, ad, email, social post, profile, pitch deck, press release, onboarding or in-product copy), check it with the specialist who owns that asset: claims traced to proof, the right sender's voice, fit for the channel it runs on, and whether it reads as AI-written. Planning: GTM launches, annual and quarterly plans, multi-channel campaigns and marketing audits, routed across content, SEO, paid media, social, email, design, sales, product marketing, analytics and ops. Adapts to non-SaaS businesses and says which rules it set aside. Also triggers on: review this before I send it, check this copy, critique this proposal, does this sound AI-written, run it past the marketing team, marketing strategy, campaign plan, GTM launch, quarterly plan, full-funnel campaign, marketing audit, growth plan."
 ---
 
 # CATALYST Orchestrator: Master Marketing Framework
@@ -25,14 +25,14 @@ Brand context is what turns generic B2B SaaS output into output that sounds like
 
 ## What This Is
 
-CATALYST (Coordinated Agents for Targeted, Analytics-Led, Year-round SaaS Transformation) is the master orchestration framework for enterprise-scale B2B SaaS marketing. It coordinates 97 specialized agents across 17 disciplines executing campaigns from strategy through optimization. CATALYST is designed for organizations that need simultaneous execution across multiple disciplines—not sequential waterfall, but parallel execution with intelligent coordination, quality gates, and escalation procedures.
+CATALYST (Coordinated Agents for Targeted, Analytics-Led, Year-round SaaS Transformation) is the master orchestration framework for enterprise-scale B2B SaaS marketing. It coordinates 98 specialized agents across 17 disciplines executing campaigns from strategy through optimization. CATALYST is designed for organizations that need simultaneous execution across multiple disciplines—not sequential waterfall, but parallel execution with intelligent coordination, quality gates, and escalation procedures.
 
 CATALYST operates in four modes:
 
 1. **CATALYST-Review**: Check one asset before it ships (2-4 agents, minutes). See [Review mode](#review-mode-check-one-asset-before-it-ships) below.
 2. **CATALYST-Micro**: Rapid 1-5 day execution (5-10 agents) for tactical campaigns or immediate needs
 3. **CATALYST-Sprint**: Focused 2-4 week campaigns (20-30 agents) for quarterly planning or major product launches
-4. **CATALYST-Full**: Complete annual planning (97 agents, 12+ weeks) for comprehensive GTM launches and year-round marketing strategy
+4. **CATALYST-Full**: Complete annual planning (98 agents, 12+ weeks) for comprehensive GTM launches and year-round marketing strategy
 
 Micro, Sprint and Full flow through six phase gates ensuring strategic clarity before build-out and data-driven optimization post-launch. Review skips the phases.
 
@@ -127,7 +127,7 @@ Copy that reads as machine-written loses trust before the reader weighs the argu
 
 ## The Team / How It Works
 
-### 17 Disciplines & 97 Specialist Agents
+### 17 Disciplines & 98 Specialist Agents
 
 | Discipline | Agents | Specialty |
 |----------|--------|-----------|
@@ -140,7 +140,7 @@ Copy that reads as machine-written loses trust before the reader weighs the argu
 | **Sales Enablement** | 9 agents | New-hire ramp and certification, outbound, discovery coaching, deal strategy, battle cards, proposals, pipeline analysis, technical presales (demos, POCs, security questionnaires), the website AI chat agent / inbound AI SDR |
 | **Product Marketing** | 14 agents | Integrated campaign design and the channel plan (campaign brief, offer ladder, channel jobs, kill/scale rules, stop list), acquisition integration (sign-to-close guardrails, acquired-customer comms, brand decision, database merge, sunsets), founder-led GTM (design partners, founder-led sales, product-market-fit evidence, first hire), positioning, messaging, launches, competitive intel, customer advocacy, pricing & packaging, agent readiness, international market entry and localization, industry marketing (which verticals to target, how deep to go, a readiness gate, when to stop), brand marketing and demand creation (brand-vs-performance split, category entry points, brand measurement), public-sector marketing (FedRAMP/GovRAMP claims, gift rules for officials, quiet periods, contract vehicles) |
 | **Account-Based Marketing** | 1 agent | Target account list and 1:1/1:few/1:many tiering, capacity-sized coverage, signals-to-actions, per-tier orchestration contract, account coverage and penetration |
-| **Growth** | 3 agents | PLG activation (signup → first invoice, PQLs, in-product upgrade moments), the self-guided interactive demo in front of the login wall (gate policy, demo freshness, step-level analytics), customer marketing (expansion, churn-save, NRR, champion tracking) |
+| **Growth** | 4 agents | PLG activation (signup → first invoice, PQLs, in-product upgrade moments), the self-guided interactive demo in front of the login wall (gate policy, demo freshness, step-level analytics), the startup program (eligibility, credit liability, graduation, VC and accelerator partners), customer marketing (expansion, churn-save, NRR, champion tracking) |
 | **Marketing Analytics** | 9 agents | Performance analysis, attribution modeling, demand planning (funnel model, sales-cycle lag, capacity ceilings, scenario band), CRO, customer insights, marketing ops architecture, martech stack and platform-migration strategy, marketing AI governance |
 | **Communications** | 2 agents | PR and earned media, announcements, crisis comms; analyst relations (Magic Quadrant, Wave, MarketScape) |
 | **Partnerships** | 2 agents | Co-marketing with alliances and channel, integration launches, cloud-marketplace GTM, affiliate and partner-referral programs — plus channel program architecture: readiness gate, motion selection, partner economics, margin/SPIF design, recruitment and certification ramp, rules of engagement and channel conflict |
@@ -149,7 +149,7 @@ Copy that reads as machine-written loses trust before the reader weighs the argu
 | **Marketing Project Management** | 4 agents | Campaign coordination, timeline management, resource allocation, stakeholder communication |
 | **Client Operations** | 4 agents | Client reporting, QA, financial tracking, legal compliance |
 
-**Total: 17 Disciplines × 97 Specialist Agents**
+**Total: 17 Disciplines × 98 Specialist Agents**
 
 ### Routing: load the specialist, never paraphrase it
 
@@ -395,7 +395,7 @@ Choose the CATALYST mode based on your initiative scope. For a single asset that
 #### **CATALYST-Full**: Annual Planning & Major GTM Launches
 - **Use when**: Annual marketing planning, major product launch, market entry, comprehensive strategy refresh
 - **Timeline**: 12+ weeks end-to-end
-- **Agents**: All 97 agents across all 17 disciplines
+- **Agents**: All 98 agents across all 17 disciplines
 - **Scope**: Full funnel (awareness, consideration, decision, adoption)
 - **Budget**: Enterprise-scale multi-channel campaigns
 - **Expected Output**: Comprehensive annual strategy, full content calendar, multi-channel campaigns, reporting infrastructure
@@ -523,7 +523,7 @@ Even within CATALYST, you can invoke individual category skills for focused work
 
 ### CATALYST-Full: Enterprise Campaign
 
-**Timeline**: 12+ weeks | **Team**: All 97 agents | **Scope**: Full GTM strategy
+**Timeline**: 12+ weeks | **Team**: All 98 agents | **Scope**: Full GTM strategy
 
 - **Week 1-3**: Phase 0 Discovery (10 customer interviews, 5 competitor analyses, technical audits)
 - **Week 4-6**: Phase 1 Strategy (positioning, messaging, audience segmentation, channel strategy, KPIs)
