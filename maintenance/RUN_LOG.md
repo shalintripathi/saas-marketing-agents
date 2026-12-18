@@ -7411,3 +7411,20 @@ Also Critical Rule 12, a Core Mission bullet, a *Naming Brief & Decision Record*
 **Verification.** `lint-agents.sh` 2/2 pass; both copies byte-identical; `check-skill-descriptions.sh` passes; 0 broken internal `.md` links (1,148 checked).
 
 **Deferred.** The "~11% domain overlap" figure is still unsourced in the 2026 Field Guide line of this agent and in the AEO/GEO playbook (P2, backlog). claude-seo #519 (audit crawler blocked by bot protection) is on watch for the Technical Auditor.
+
+## 2026-12-18 — Maintenance: the untraceable ~11% overlap figure (backlog P2, filed 12-17)
+
+**Health check.** 97 agents (107 Markdown files in the category folders, minus 10 strategy docs) and 19 skills, matching the README, manifests and the live GitHub About text. Both manifests parse with their required fields, every skill has a `SKILL.md` with `name` and `description`, there are 0 broken internal `.md` links, and no guide has a "Last reviewed" date older than 90 days. No P0.
+
+**Item.** The open P1s are still blocked (the stars and community-usage gates, and a human-only form). The Reddit residual was retried and is still unconfirmed: the built-in browser may not open ads-api.reddit.com, the business.reddithelp.com search returns no answer, and web search finds no Reddit-owned page. So no rows were added. This run took the next concrete P2: the unsourced "~11% domain overlap between ChatGPT and Perplexity" figure.
+
+**Finding.** The "~680M citations" wording matches Profound's *AI Platform Citation Patterns* (5 Jun 2025, updated Aug 2025), read in the browser on 2026-12-18. It reports per-engine source shares (ChatGPT: Wikipedia 7.8% of all citations; Perplexity: Reddit 6.6%; Google AI Overviews: Reddit 2.2%, YouTube 1.9%, Quora 1.5%, LinkedIn 1.3%) but no overlap figure. The nearest "11" on the page is Reddit's 11.3% share of ChatGPT's top 10, which is a different measure. A search also surfaced Ahrefs' 11% figure, but that measures AI citations against Google/Bing's top 10, not engine-to-engine overlap.
+
+**Change.** `guides/aeo-geo-playbook.md` §1 now cites the Profound shares, labelled as vendor research, and says the overlap figure was removed as untraceable. Its Sources entry gains publish and read dates, and `Last reviewed` moves to 2026-12-18. Both copies of `seo-ai-search-optimizer` (byte-identical) carry the same correction in the *Per-engine* line of the 2026 Field Guide.
+
+**Discoverability.** No count, name or capability changed, so the About box, badges, index, llms.txt, CITATION.cff and manifests were not touched.
+
+**Verification.** `lint-agents.sh` 2/2 pass; both copies identical; `check-skill-descriptions.sh` passes; 0 broken internal `.md` links. The figure is gone from every guide and agent.
+
+**Deferred.** `examples/acme-uptime` still carries the figure, because that example is presented as an unedited run. It is filed as a human decision. The Reddit residual (before 2027-02-08) and the 2027-01-11 DSA re-read stay open.
+
