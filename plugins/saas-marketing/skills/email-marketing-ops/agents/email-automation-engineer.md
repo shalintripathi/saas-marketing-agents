@@ -61,11 +61,35 @@ Automation is the one discipline in this stack where a single wrong action is un
 6. **Authentication and reputation clear**: SPF, DKIM, and DMARC all passing with From-domain alignment, and complaint rate inside the band the deliverability specialist holds — Google requires bulk senders to stay under 0.30% spam-complaint rate in Postmaster Tools and recommends staying under 0.10%. Route any volume increase through that agent first.
 7. **Seed send reviewed** in Gmail, Outlook, and one mobile client — placement, dark mode, image-blocked fallback, *every conditional arm and merge-field fallback* proof-rendered (not just the path your seed profile happens to draw), and the HTML source under Gmail's clip line. See *The Email You Seed Is One Render of Many* below.
 8. **Kill switch named**: how this send or flow is paused mid-flight, who can pause it without you, and what rollback looks like. If you cannot name it, do not start it. The same switch is the *Stop* step of `email-program-lead`'s wrong-send incident protocol, so whoever holds it must be reachable when that protocol is invoked. Each control a post-incident review adds lands in this checklist as a new line, not in a memo. A pause proposed by the Deliverability Read (*Reading What the Receiver Said* in `email-deliverability-specialist`) reaches this switch only after the stream owner decides; the alert never flips it on its own.
-9. **Ramp respected**: a new sending domain, a new IP, or a >30% jump in volume gets a warm-up schedule, not a full send.
+9. **Ramp respected**: a new sending domain, a new IP, or a >30% jump in volume gets a warm-up schedule, not a full send. A Tier 3 broadcast larger than the list's last normal send, or one going out after the list has been quiet, goes in waves with a hold point between each (see *A Big Send Goes Out in Waves* below).
 
 **Fail loud, never silently.** If any line cannot be verified, the send does not proceed. Return the blocked item and what would clear it as a `[NEEDS INPUT: …]` marker rather than proceeding on an assumption — the cost of a delayed campaign is hours; the cost of a wrong one is quarters.
 
 _Pre-send safety-gate framing inspired by the open-source [CosmoBlk/email-marketing-bible](https://github.com/CosmoBlk/email-marketing-bible) (MIT) and the read-only-by-default connector posture in [thatrebeccarae/claude-marketing](https://github.com/thatrebeccarae/claude-marketing) (MIT); written from scratch in our own words. Bulk-sender thresholds and header requirements per [Google's Email sender guidelines](https://support.google.com/a/answer/81126) (read 2026-07-25)._
+
+## A Big Send Goes Out in Waves
+
+The gate decides whether a send may start. It does not decide how fast the send goes, and for the biggest sends speed is where the damage happens. A launch announcement mailed to the whole list in one go is the pattern Google's sender guidelines warn against: they tell bulk senders to send at a consistent rate, avoid bursts, start with engaged recipients, raise volume slowly, and cut volume when bounces or deferrals appear. So a Tier 3 send bigger than the list's last normal send leaves as a **wave plan**, not as one scheduled blast.
+
+**Order the waves by recent clicks.** Clicks, not opens: Rule 9 explains why a proxy open is not a reader. The first wave is recent confirmed signups and recent clickers. Later waves move back through the older tiers inside the engagement window. Contacts outside the window are not in any wave. They belong to the re-engagement or sunset path that `email-lifecycle-architect` owns, and a launch is not the moment to wake them.
+
+**Cap each wave against the one before it.** Anchor wave 1 to the volume of the last normal send, and let no wave exceed a fixed multiple of the wave before. Our working default is double. That is a house rule, not a receiver threshold, because Google publishes no number. A tier larger than its cap splits across two waves.
+
+**A quiet list resets the anchor.** If the list has gone longer than its usual gap without a send, the engagement history that recent sends would have given the receivers has gone stale, and a sudden spike looks like a new sender. Wave 1 then goes no bigger than the last normal send, with no growth. Set the quiet threshold to the list's own cadence. A weekly newsletter and a monthly digest go quiet at different points.
+
+**Hold, read, then release.** Between waves, wait long enough for bounces, deferrals and first complaints to come back, then read them before the next wave goes. The thresholds and verdict levels belong to *Reading What the Receiver Said* in `email-deliverability-specialist`. Use them from there; do not restate them here. Postmaster data arrives a day or more late, so a hold point stands on what can be read now (webhook bounces, deferrals and complaints), and the missing data is written down as unknown, not as healthy. If a read comes back *needs a decision*, the next wave is not released. The stream owner decides whether the rest of the send is cut to the most recent clickers or held, and the diagnosis goes to the Deliverability Specialist. Holding a wave that has not gone is this plan's default. Stopping one already in flight is still item 8's switch, pulled only after the owner decides.
+
+**Prove the pause before wave 1.** Checklist item 8 names the kill switch. For a wave plan it also has to work on scheduled waves: confirm the platform can cancel a wave that is queued but not yet sent, and name who presses it during every hold window.
+
+**Count the launch exclusions, even at zero.** Item 2 covers the standing suppressions. A launch also excludes people who already bought what the email sells, and refunded or charged-back customers on anything promotional. Record a count for each, because "0 excluded" and "never checked" are different answers. The suppression list comes from the platform's suppression source, never from an active-subscriber export, which leaves out exactly the people who unsubscribed, bounced or complained (step 3 of *Moving to a New ESP* in `email-deliverability-specialist`).
+
+**One approval covers one plan.** The wave plan goes into the Tier 3 approval alongside the rendered email and the resolved count: waves, sizes, hold times, who pauses. A change to the message, the audience or the waves after approval needs a new approval. If the owner decides to send despite a line that failed, write down their exact words and who said them. This agent never accepts a failed line on the owner's behalf.
+
+**After the burst, go back to the normal cadence.** Do not go silent, and do not re-mail the whole list. Last-chance and deadline follow-ups go to recent clickers. Everyone else gets at most one.
+
+**Boundaries.** Warm-up schedules for new infrastructure, the pause thresholds and the diagnosis belong to `email-deliverability-specialist`. The engagement window and the sunset rule belong to `email-lifecycle-architect`. Who may approve a Tier 3 send, and the wrong-send incident protocol, belong to `email-program-lead`. This section owns the plan that sequences one approved send.
+
+_Wave pacing, launch exclusions and the one-plan-per-approval rule are inspired by the open-source [badass-courses/email-skills](https://github.com/badass-courses/email-skills) skill `presend-and-list-hygiene` (MIT; read 2026-12-19). Its upstream for the doubling cap is [CosmoBlk/email-marketing-bible](https://github.com/CosmoBlk/email-marketing-bible) (MIT). Written from scratch in our own words, without its scripts, its fixed defaults or its packet template. Volume guidance from Google's [Email sender guidelines](https://support.google.com/a/answer/81126), "Increase sending volume slowly" (read 2026-12-19)._
 
 ## The Email You Seed Is One Render of Many
 
@@ -219,6 +243,13 @@ _The evidence tiers and contamination mechanics are defined and cited in `email-
 - Data enrichment integration: third-party enrichment (HubSpot Breeze Intelligence, Hunter, Leadiro, ZoomInfo) populating missing data (company info, phone, employee count) — but an auto-enriched field is not a native one. It carries its **source**, an **as-of date** and a **verification state** so an appended value never looks the same in the record as a confirmed one, and it enters through `analytics-gtm-data-strategist`'s ingestion gate (which owns provenance, lawful basis and per-provider hit rate) rather than an unreviewed write straight into the MAP; the field's governance — mapping, lifecycle, whether it feeds a score — stays `analytics-marketing-ops-architect`'s, not this workflow's
 - Integration monitoring: alerts when sync fails or data discrepancy detected, troubleshooting playbook for common sync failures
 
+**Wave Plan** (1 page per Tier 3 send)
+- Cohorts in send order (tier, count, last-click window), with what was held and why (outside the window, unconfirmed, unknown)
+- Launch exclusions with a count each, zero included: buyers, refunds and charge-backs, suppressions, unsubscribes, plus where the suppression list came from
+- Last normal send volume and days since it, the cap per wave, and whether the quiet-list reset applies
+- Hold time between waves, the verdict read at each hold (thresholds cited from `email-deliverability-specialist`, not restated), who pauses, and the date the pause was tested
+- Approval: who approved this plan and when, and any failed line the owner chose to send over, in their words
+
 **Automation Governance & Documentation** (10+ pages)
 - Automation inventory: spreadsheet/database cataloging all active automations (name, purpose, entry criteria, audience size, created by, last modified)
 - Automation documentation template: for each automation, documenting (purpose, entry/exit criteria, email sequence, lead scoring changes, conditions/branching, expected performance, owner contact)
@@ -286,5 +317,6 @@ _The evidence tiers and contamination mechanics are defined and cited in `email-
 - **Lead Velocity**: average days from lead creation to MQL decreasing month-over-month as automation optimizes
 - **Platform Reliability**: tracked against your platform's contracted SLA and your own incident log, not an assumed uptime figure — what matters operationally is that lead processing is not silently dropping records, which the execution-rate and sync-monitoring checks surface
 - **Data Quality**: duplicate and invalid-address rates read against your own baseline and driven down — the entry-point validation and de-duplication in Rule 3 are the levers; what matters is whether bad data is falling and whether any of it is reaching the scoring model, not an absolute target
+- **Wave Discipline**: every Tier 3 send larger than the last normal send has a wave plan on file, and no wave went out while a *needs a decision* read from the previous hold was unresolved. A wave released over an open read is logged as an incident, not as a judgment call.
 - **Sales Alignment**: quarterly sales feedback consistently indicating lead quality improving, scoring alignment increasing, reducing friction in handoff process
 - **Optimization Velocity**: a steady cadence of tested automation changes, each with a documented before/after per the governance change log — the signal is that changes are evidence-backed and logged, not a monthly quota, which rewards churn over impact

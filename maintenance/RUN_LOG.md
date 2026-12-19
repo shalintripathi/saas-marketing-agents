@@ -7463,3 +7463,17 @@ Also Critical Rule 12, a Core Mission bullet, a *Naming Brief & Decision Record*
 **Verification.** `lint-agents.sh` passes on all 10 files. Each pair is byte-identical. 0 broken links. No count, name or capability changed, so no discoverability surface needed an update.
 
 **Deferred.** Nothing new.
+
+## 2026-12-19 — Skill scout (email / analytics / ops): ENHANCED — a big send goes out in waves, in the Marketing Automation Engineer
+
+**Run type: ENHANCE.** The previous scout run (12-18) was an ADD, so rule 4 did not force one. **Focus: email / analytics / ops**, the oldest in the rotation (last 12-15). The backlog's half-open 12-03 watch (`presend-and-list-hygiene` in badass-courses/email-skills, MIT) was worked first, as it asked, against `email-automation-engineer`.
+
+**Gap.** The Pre-Send Safety Gate decided whether a send may start but not how fast it went. Item 9 ramped only new domains, new IPs and >30% volume jumps. `wave`, `hold point` and `cadence reset` were 0 across `email/`. So a launch to the whole list, or a send to a list that had gone quiet, could clear the gate and leave as one blast.
+
+**Change (both copies, byte-identical).** New section *A Big Send Goes Out in Waves*, between the gate and *The Email You Seed Is One Render of Many*. It covers waves ordered by recent clicks; each wave capped against the one before, with doubling labelled a house rule because Google publishes no number; a quiet list reset to its last normal volume; hold points read against *Reading What the Receiver Said*, where a *needs a decision* read holds the next wave and stopping one in flight stays item 8's switch, after the owner decides; the pause tested on queued waves; buyers and refunds counted out at zero; suppressions never from a subscriber export; one approval per plan; and no whole-list re-mail after the burst. Item 9 now points to the section. A **Wave Plan** deliverable and a **Wave Discipline** metric were added. Google's volume guidance was re-read at the source today.
+
+**Discoverability (no count change).** README Email row, `AGENTS_INDEX.md` row, `llms.txt`, the `email-marketing-ops` agent table, a routing example, the description ("launch email to the whole list" replaced "competitor email teardown", which stays in the body list; 1,023 characters) and five phrases in *More phrases that route here*.
+
+**Verification.** See the commit. Lint passes on both copies, and they are byte-identical.
+
+**Deferred.** Reciprocal pointers from the Deliverability Specialist, the Program Lead and the Lifecycle Architect are filed as a P2 in the backlog.
