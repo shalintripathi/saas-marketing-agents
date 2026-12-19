@@ -7446,3 +7446,20 @@ Also Critical Rule 12, a Core Mission bullet, a *Naming Brief & Decision Record*
 **Verification.** `lint-agents.sh` passes on both copies, which are byte-identical. 98 agent files and 98 index rows, with no stale 97 outside history. All skill descriptions are within 1,024 characters, both manifests parse, there are 0 broken internal `.md` links, and the live GitHub About text reads 98.
 
 **Deferred.** Reciprocal pointers from five neighbours are filed in the backlog (P2). Installed copies get the new agent at the next version bump.
+
+## 2026-12-19 — Maintenance: reciprocal pointers to the Startup Program Manager (backlog P2, filed 12-18)
+
+**Health check.** 0 broken internal `.md` links. Both manifests parse with `name`, `description` and `version`. All 19 skills have a `SKILL.md` with `name` and `description`. No live guide has a "Last reviewed" date more than 90 days old (the only old dates are in history files). Counts match everywhere: 98 agents and 19 skills in the README, manifests, plugin README and the live GitHub About text. No P0.
+
+**Why this item.** The open P1 items are blocked or not yet due. The Reddit residual still has no Reddit-owned source. The DSA re-read is dated 2027-01-11. The marketplace submission uses an in-app form. The email watch waits for an email scout run. This P2 was scoped as one maintenance run, and without it the new agent could only be found from its own file.
+
+**Change.** `growth-startup-program-manager` and `startup program` were confirmed absent in all five targets first. One in-voice line was added to each, in both copies (10 files):
+- `pmm-pricing-packaging-strategist`, Rule 8: startup credits are the same concession class; the program brings evidence and pricing decides the benefit's shape and the post-graduation price.
+- `pmm-founder-led-gtm-strategist`, *Boundaries*: advising a startup is this agent's job; selling to startups is the program manager's.
+- `partner-channel-program-architect`, Rule 12: unpaid VC and accelerator perk partners are not channel partners until they are paid for referrals or resell.
+- `growth-plg-activation-strategist`, Rule 10: program accounts are in PLG scope until their first invoice; activation event agreed together; sales-assist signals use the existing PQL path.
+- `growth-customer-marketing-lead`, Rule 5: a graduate crosses into customer marketing at its first invoice after the credits end, tagged by program cohort so it does not flatter the base's retention. This is worded to match the source agent's Rule 11 ("look better than average signups"), not as a stronger retention claim.
+
+**Verification.** `lint-agents.sh` passes on all 10 files. Each pair is byte-identical. 0 broken links. No count, name or capability changed, so no discoverability surface needed an update.
+
+**Deferred.** Nothing new.
