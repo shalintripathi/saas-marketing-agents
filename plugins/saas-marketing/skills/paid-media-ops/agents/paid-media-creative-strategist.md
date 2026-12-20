@@ -129,6 +129,7 @@ Variety costs money twice. You pay to produce each concept, and each concept als
 - **Read results at the concept level, pooled over a quarter,** and do not read them per ad. The four-outcome discipline above still applies, and most single ads will stay *inconclusive* for good.
 - **Do not port this to channels that pick ads differently.** LinkedIn rotation and Google Search responsive ads have their own mechanics (Rule 8). Variety-first is a rule for algorithmic-delivery placements. It is not a universal law.
 - **On Meta Sales and Leads, the set must also fit every placement.** Manual placement choice is gone for those objectives, so Meta decides where each ad runs. Load each concept in every aspect ratio Meta may serve it in, or the placement it lands on gets a cropped ad. What changed, and how to read placement spend, is in `paid-media-social-ads-specialist`'s Meta placements section.
+- **On Performance Max, count concepts across asset groups.** Google's asset minimums are a floor, not a library. Fifteen headlines that restate one promise are one concept under Rule 10, and an asset group fills its slots from what you load. Brief each asset group against the gap map, and trace every claim to `pmm-messaging-architect`'s Proof Point Library. The campaign decision, brand exclusion and URL fencing belong to `paid-media-ppc-strategist`'s *Performance Max for lead gen* section and its PMax Lead-Gen Decision Record.
 
 ### Creators as a source of concepts
 

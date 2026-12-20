@@ -7477,3 +7477,18 @@ Also Critical Rule 12, a Core Mission bullet, a *Naming Brief & Decision Record*
 **Verification.** See the commit. Lint passes on both copies, and they are byte-identical.
 
 **Deferred.** Reciprocal pointers from the Deliverability Specialist, the Program Lead and the Lifecycle Architect are filed as a P2 in the backlog.
+
+## 2026-12-20 — Maintenance: reciprocal pointers to *Performance Max for lead gen* (backlog P2, filed 12-12)
+
+**Health check.** 0 broken internal `.md` links. Both manifests parse with `name`, `description` and `version`. All 19 skills have a `SKILL.md` with `name` and `description`. The AEO/GEO Playbook was last reviewed 2026-12-18. Counts match everywhere: 98 agents and 19 skills, including the live GitHub About text. No P0.
+
+**Why this item.** It is the oldest open P2 that one run can finish. The open P1 items are still blocked or not yet due, for the same reasons the 12-19 run recorded.
+
+**Change.** `PMax Lead-Gen Decision Record` was first confirmed absent from both targets. One in-voice bullet was added to each, in both copies (4 files):
+- `paid-media-conversion-signal-engineer`, *Failure Patterns*: "Performance Max on a form fill". The goal comes from the signal ladder, raw form submits are never the fallback, leads are verified before upload, and the launch decision belongs to the PPC Strategist's section and record.
+- `paid-media-creative-strategist`, *B2B limits on how much variety you can afford*: count concepts across asset groups, because Google's asset minimums are a floor and fifteen headlines restating one promise are one concept under Rule 10. Each brief cites the gap map, and claims trace to `pmm-messaging-architect`'s Proof Point Library.
+No new platform fact is asserted. Both lines restate what the PPC Strategist's section already cites from Google, read 2026-12-12.
+
+**Verification.** `lint-agents.sh` passes on all 4 files. Each pair is byte-identical. 0 broken links. No count, name or capability changed, so no discoverability surface needed an update.
+
+**Deferred.** Nothing new.
