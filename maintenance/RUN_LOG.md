@@ -7492,3 +7492,20 @@ No new platform fact is asserted. Both lines restate what the PPC Strategist's s
 **Verification.** `lint-agents.sh` passes on all 4 files. Each pair is byte-identical. 0 broken links. No count, name or capability changed, so no discoverability surface needed an update.
 
 **Deferred.** Nothing new.
+
+## 2026-12-20 — Skill scout (paid / social): ENHANCED — LinkedIn's campaign → ad set relabel on the Social Ads Specialist's Platform Change Register
+
+**Run type: ENHANCE.** The last two scout runs were an ADD (12-18) and an ENHANCE (12-19), so rule 4 did not force an ADD. A fresh ADD hunt ran first and found no unowned role (ledger). **Focus: paid / social**, the oldest in the rotation (last 12-16).
+
+**Gap.** Campaign Manager now labels its levels campaign → ad set → ad (formerly campaign group → campaign → ad), and LinkedIn's Help Center writes in the new names. The Marketing API still sets tracking parameters on `sponsoredCampaign` with `CAMPAIGN_GROUP_*` and `CAMPAIGN_*` values, so the API's `CAMPAIGN_NAME` is the interface's ad set. `campaign group` returned 0 across `paid-media/`. Nothing warned that a `utm_campaign` template, an export-to-API join, or an approval saying "the campaign" can now refer to the wrong level.
+
+**Change (both copies, byte-identical).** `paid-media-social-ads-specialist`, *Dated platform changes*: a second register row (no cutover date, because it is already live). It covers the three failure points, a level crosswalk in the naming convention, levels named by API object and ID in tool specs, reports and Rule 15 approvals, a click-through check of what `utm_campaign` actually lands, and routing of the UTM taxonomy to `analytics-marketing-ops-architect`. Interface macros with ad-set names are explicitly not asserted. The register date moved to 20 December 2026, with a source note and a description clause.
+
+**Sources.** The gap was spotted in PaidSync/paidsync-linkedin-ads-skills (MIT, created 12-19), which is credited in-file; no text was taken. Every fact was read on 2026-12-20 at LinkedIn Help (a425248, a420844, 86288, 101666) and Microsoft Learn *Dynamic UTM Tracking* (updated 2026-08-17). Third-party reports were used as leads only.
+
+**Discoverability (no count change).** `AGENTS_INDEX.md` row, README Paid Media roster, `llms.txt`, and the `paid-media-ops` skill (agent table, a new routing example, three phrases in *More phrases that route here*). The skill description is at the cap and unchanged. Counts are unchanged at 98 / 19, so the About box, badges, CITATION.cff and manifests were not touched.
+
+**Verification.** `lint-agents.sh` 2/2 pass; both copies byte-identical; `check-skill-descriptions.sh` passes; see the commit for the link check.
+
+**Deferred.** A reciprocal pointer in `analytics-marketing-ops-architect`'s UTM section (P2, backlog). The five unread PaidSync skills are a watch.
+
