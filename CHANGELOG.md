@@ -6,6 +6,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [1.5.3] — 2026-12-21
+
 - **A launch sent in waves is now handled the same way across the email team.** The Deliverability Specialist reads each wave's hold point and a *needs a decision* verdict holds the next wave; the Program Lead approves the wave plan along with the email and the recipient count, and asks for a new approval if anything changes after; the Lifecycle Architect keeps contacts outside the engagement window out of every wave and on the sunset path. All three now point to *A Big Send Goes Out in Waves* in the Automation Engineer.
 
 - **LinkedIn's campaign → ad set relabel is now on the Social Ads Specialist's Platform Change Register.** Campaign Manager now calls the old campaign group a campaign and the old campaign an ad set, but the Marketing API's `CAMPAIGN_NAME` tracking value still names the ad set. The Social Ads Specialist ([`paid-media/paid-media-social-ads-specialist.md`](paid-media/paid-media-social-ads-specialist.md), also in the `paid-media-ops` skill) now has a row covering where this quietly breaks UTMs, export-to-API reports and approvals. The fix is a level crosswalk, levels named by API object and ID, and a click-through check of what `utm_campaign` actually lands. Sourced from LinkedIn Help and Microsoft Learn, read 2026-12-20.
