@@ -6,6 +6,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+- **The AI Search Optimizer now sets "cite me, don't train me" in the 2027 syntax.** It covers the shared `__usage_ai-training` robots.txt token that Google and Microsoft will honour (and that an explicit Google-Extended rule overrides), Bing's page-level `ai-training` and `ai-grounding` values, and the 1 March 2027 date after which Bing stops reading `NoArchive`/`NoCache` as an AI opt-out, with a dated audit step for each. Sourced to IETF, Google and Microsoft, read 2026-12-21.
+
 ## [1.5.3] — 2026-12-21
 
 - **A launch sent in waves is now handled the same way across the email team.** The Deliverability Specialist reads each wave's hold point and a *needs a decision* verdict holds the next wave; the Program Lead approves the wave plan along with the email and the recipient count, and asks for a new approval if anything changes after; the Lifecycle Architect keeps contacts outside the engagement window out of every wave and on the sunset path. All three now point to *A Big Send Goes Out in Waves* in the Automation Engineer.

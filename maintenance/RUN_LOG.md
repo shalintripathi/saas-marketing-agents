@@ -7523,3 +7523,19 @@ No new platform fact is asserted. Both lines restate what the PPC Strategist's s
 **Discoverability.** No count, name or capability change, so no surface needed updating. About description unchanged.
 
 **Deferred.** The 2026-12-20 LinkedIn `CAMPAIGN_NAME` pointer in `analytics-marketing-ops-architect` (P2) is next in line.
+
+## 2026-12-21 — Skill scout (content / SEO): ENHANCED — the 2027 training and grounding preferences in the AI Search Optimizer
+
+**Run type: ENHANCE.** 12-19 and 12-20 were both ENHANCE, so rule 4 put an ADD first. The ADD hunt in **content / SEO** (the oldest in the rotation, last 12-17) found no unowned durable role (ledger), so no agent was manufactured and the best enhancement shipped instead, following the 12-17 precedent.
+
+**Gap.** Step 6 of *Access Before Citation* (the usage layer) was last read 2026-09-29. It knew Content-Signal and AIPREF, but `__usage_ai-training`, `ai-grounding`, `NoArchive` and draft-09 returned 0 roster-wide. Three dated changes were missing. (1) A shared robots.txt training token, `__usage_ai-training` (individual draft, rev. 01, 16 Nov 2026), which Google intends to honour in early 2027 (an explicit Google-Extended rule wins) and Microsoft from 1 Feb 2027. (2) Bing's page-level `ai-training` / `ai-grounding` values, with no site-wide grounding form, and the 1 Mar 2027 date after which `NoArchive`/`NoCache` stop counting as an AI opt-out. (3) AIPREF vocab draft-09 (14 Dec 2026), which takes user-chosen input out of `ai-use`.
+
+**Change (both copies, byte-identical).** `seo-ai-search-optimizer` step 6: a draft-09 sentence, two new paragraphs (the shared token and Microsoft's split), two dated audit steps (before 1 Feb and before 1 Mar 2027) and a source note. The 09-29 source note is kept.
+
+**Sources.** Surfaced by the jdevalk/specification.website changelog (MIT), credited in-file; no text taken. Every fact was read 2026-12-21 at IETF datatracker (both drafts), Google's Search Central post and crawler doc, and Microsoft Bing's 30 Oct post. The spec's 07-31 "attach draft expired" note was found stale (rev. 05 active) and was not adopted.
+
+**Discoverability (no count change).** `AGENTS_INDEX.md` row, README SEO roster, `llms.txt`, and the `seo-growth` skill (agent table, description: "block AI training but stay in AI answers" swapped in, with "should we block AI crawlers" and "pSEO" moved to *More phrases that route here*, plus five new phrases there). Counts unchanged at 98 / 19.
+
+**Verification.** `lint-agents.sh` 2/2 pass; copies byte-identical; `check-skill-descriptions.sh` passes; link check in the commit.
+
+**Deferred.** A pointer from `seo-technical-auditor` (Bingbot meta and `X-Robots-Tag` templates) to step 6 (P2, backlog). A dated reminder to re-read the token status before 1 Feb 2027.
