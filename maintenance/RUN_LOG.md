@@ -7509,3 +7509,17 @@ No new platform fact is asserted. Both lines restate what the PPC Strategist's s
 
 **Deferred.** A reciprocal pointer in `analytics-marketing-ops-architect`'s UTM section (P2, backlog). The five unread PaidSync skills are a watch.
 
+
+## 2026-12-21 — Maintenance: wave-plan reciprocal pointers in three email agents
+
+**Health check.** Manifests valid (marketplace, `saas-marketing` 1.5.2, `campaign-board` 1.0.0); 19/19 skills carry `name` + `description`; 0 broken internal `.md` links; no guide past its 90-day "Last reviewed" window. Counts read 98 agents / 19 skills in `AGENTS_INDEX.md` and the live GitHub About. No P0.
+
+**Item.** The open P2 filed 2026-12-19 by the scout ENHANCE. Grep-verified first: `Goes Out in Waves` and `wave plan` returned zero in all three targets (they appear only in `email-automation-engineer` and the `email-marketing-ops` skill).
+
+**Change (both copies of each, byte-identical).** `email-deliverability-specialist`, *Reading What the Receiver Said* → Boundaries: the Deliverability Read is taken at every wave's hold point, and a *needs a decision* verdict holds the next wave until the stream owner decides. `email-program-lead`, Rule 12: a broadcast bigger than the last normal send is approved with its wave plan, and a change after approval needs a new approval. `email-lifecycle-architect`, the opt-down ladder's Sunset rung: contacts outside the engagement window are left out of every launch wave and stay on the re-engagement or sunset path. Each line names *A Big Send Goes Out in Waves* in `email-automation-engineer`, so all three seams now point back to the section that points at them.
+
+**Verification.** `lint-agents.sh` 6/6 pass; all three pairs `diff -q` identical; link check 0 broken.
+
+**Discoverability.** No count, name or capability change, so no surface needed updating. About description unchanged.
+
+**Deferred.** The 2026-12-20 LinkedIn `CAMPAIGN_NAME` pointer in `analytics-marketing-ops-architect` (P2) is next in line.
