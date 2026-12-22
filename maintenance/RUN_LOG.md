@@ -7553,3 +7553,15 @@ No new platform fact is asserted. Both lines restate what the PPC Strategist's s
 **Discoverability.** No count, name or capability change, so no surface needed updating. About description unchanged.
 
 **Deferred.** The 2026-12-21 `seo-technical-auditor` → AI Search Optimizer step 6 pointer (P2) is next in line.
+
+### 2026-12-22 — Skill Scout: **ENHANCE** — the Outbound Strategist writes cold email for an inbox that summarizes it first (automated)
+
+**Rotation.** PMM / sales / GTM (last 12-18). The last three scout runs were ENHANCE, so an ADD hunt ran first. It was killed: every re-tested role has an owner, `value engineering` was already killed on 11-03, and speed-to-lead is section-sized (ledger). This run **ENHANCED**. No agent was added, and the counts stay 98 agents / 19 skills.
+
+**Source.** coreyhaines31/marketingskills 2.14.65 (MIT, PR #1244, 2026-12-22), ideas only. Every figure was re-read at its source: Sales.co Data Room, Smartlead State of Cold Email, and Google Workspace Updates (2025-05-29). Apple's Mail-summary wording came from the indexed text of its support page, which did not render.
+
+**Change (both copies, byte-identical).** `sales-outbound-strategist` gets a new section, *The First Reader May Be a Summary*, with five rules: the first sentence carries the email; a published signal is named in sentence one in the prospect's words, and decoration fails the removal test; a long thread invites a summary, so the default is two or three emails (Sales.co: 74.0% + 20.2% of human replies); Email 1 stays short (Smartlead: under 50 words, 1.47%); and tests are split by recipient provider (Workspace 1.143% vs M365 0.262%). Vendor figures are labelled vendor-reported. Rule 6 now points to the section. Gmail's cards are scoped to longer threads, which corrects the source's broader claim.
+
+**Discoverability.** The `sales-enablement` description swapped a duplicate `outbound` for `cold email length` (1,019/1,024). The full phrase list gained five natural phrases. The README, `AGENTS_INDEX.md` and `llms.txt` Outbound entries now name AI-summary-ready cold email. No count change, so the About description is unchanged.
+
+**Verification.** `lint-agents.sh` 2/2 pass; copies `cmp` identical; skill descriptions all within 1,024; link check 0 broken.
