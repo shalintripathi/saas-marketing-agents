@@ -7539,3 +7539,17 @@ No new platform fact is asserted. Both lines restate what the PPC Strategist's s
 **Verification.** `lint-agents.sh` 2/2 pass; copies byte-identical; `check-skill-descriptions.sh` passes; link check in the commit.
 
 **Deferred.** A pointer from `seo-technical-auditor` (Bingbot meta and `X-Robots-Tag` templates) to step 6 (P2, backlog). A dated reminder to re-read the token status before 1 Feb 2027.
+
+## 2026-12-22 — Maintenance: LinkedIn `CAMPAIGN_NAME` pointer in the Marketing Ops Architect
+
+**Health check.** Manifests valid (marketplace, `saas-marketing`, `campaign-board`); 19/19 skills carry `name` + `description`; 0 broken internal `.md` links; no guide past its 90-day "Last reviewed" window. Counts read 98 agents / 19 skills across README, `llms.txt`, manifests and the live GitHub About. No P0.
+
+**Item.** The P2 reciprocal pointer filed 2026-12-20 (next in line per the 12-21 log). Grep-verified first: `ad set` and `CAMPAIGN_NAME` returned zero in both copies.
+
+**Change (both copies, byte-identical).** `analytics-marketing-ops-architect`, instrumentation audit check 6 (UTM → channel grouping): one paragraph saying the API's `CAMPAIGN_NAME` names what Campaign Manager now labels an ad set, so a `utm_campaign` built on it reports the ad set, not the program. It asks for the resolved level in the instrumentation contract, a live click-through before a campaign rollup is certified, and `CAMPAIGN_GROUP_NAME` where the program is needed, and points to the Social Ads Specialist's *Dated platform changes* register, which points back here.
+
+**Verification.** `lint-agents.sh` 2/2 pass; copies `diff -q` identical; link check 0 broken.
+
+**Discoverability.** No count, name or capability change, so no surface needed updating. About description unchanged.
+
+**Deferred.** The 2026-12-21 `seo-technical-auditor` → AI Search Optimizer step 6 pointer (P2) is next in line.

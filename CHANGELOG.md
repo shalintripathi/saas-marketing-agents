@@ -6,6 +6,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+- **The Marketing Ops Architect now catches LinkedIn's `CAMPAIGN_NAME` reporting the ad set, not the program.** UTM check 6 says the API value still names the level Campaign Manager now calls an ad set, so a `utm_campaign` built on it rolls up the wrong level. It asks for the resolved level in the instrumentation contract and a live click-through before a campaign rollup is certified, and points to the Social Ads Specialist's crosswalk.
+
 - **The AI Search Optimizer now sets "cite me, don't train me" in the 2027 syntax.** It covers the shared `__usage_ai-training` robots.txt token that Google and Microsoft will honour (and that an explicit Google-Extended rule overrides), Bing's page-level `ai-training` and `ai-grounding` values, and the 1 March 2027 date after which Bing stops reading `NoArchive`/`NoCache` as an AI opt-out, with a dated audit step for each. Sourced to IETF, Google and Microsoft, read 2026-12-21.
 
 ## [1.5.3] — 2026-12-21
