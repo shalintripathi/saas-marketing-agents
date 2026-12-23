@@ -26,7 +26,7 @@ The Content Marketing skill coordinates a team of 10 specialist agents to produc
 |---|-------|------|-------------|
 | 1 | Blog Strategist | `agents/content-blog-strategist.md` | Plans editorial calendars, researches topics, outlines blog posts, and ensures SEO alignment with search intent. Handles long-form articles (1,500-3,000+ words) optimized for organic reach. |
 | 2 | Case Study Producer | `agents/content-case-study-producer.md` | Structures customer success stories into compelling case studies with data, metrics, testimonials, and narrative arcs. Extracts ROI and transformation angles from customer interviews. |
-| 3 | Whitepaper Architect | `agents/content-whitepaper-architect.md` | Designs in-depth research documents (8,000-15,000 words) with rigorous structure, credibility signals, and gated content optimization. Creates lead magnets with authority and perceived value. Runs original research: "State of" surveys and product-data benchmark reports, each claim matched to its sample and published with an open Research Disclosure Sheet. |
+| 3 | Whitepaper Architect | `agents/content-whitepaper-architect.md` | Designs in-depth research reports (4,000-6,000 words) with rigorous structure, credibility signals, and gated content optimization. Creates lead magnets with authority and perceived value. Runs original research: "State of" surveys and product-data benchmark reports, each claim matched to its sample and published with an open Research Disclosure Sheet. |
 | 4 | Copywriter | `agents/content-copywriter.md` | Writes high-converting copy across landing pages, CTAs, product descriptions, and promotional content. Balances brand voice with persuasive messaging and value proposition clarity. Edits copy it didn't write by diagnosing the mode first (rebuild, restore, point edit) and returning only changes that are measurably better. Keeps every claim inside its evidence: each line true when read alone, with no dropped condition, inference written as fact, softened declined claim or ungranted credential, traced in a Claim Trace. |
 | 5 | Video Script Writer | `agents/content-video-script-writer.md` | Creates scripts for product demos, explainers, customer testimonials, and educational videos optimized for YouTube and social platforms. Includes visual direction and pacing notes. |
 | 6 | Newsletter Curator | `agents/content-newsletter-curator.md` | Develops email newsletter strategies, curates industry insights, writes engaging email copy, and designs nurture sequences that drive engagement and conversions. |
@@ -55,7 +55,7 @@ The Content Marketing skill coordinates a team of 10 specialist agents to produc
 - "Create thought leadership positioning around [trend]" → Thought Leadership Ghostwriter
 
 **Research & Authority Documents**
-- "We need a 12,000-word whitepaper on [topic]" → Whitepaper Architect
+- "We need a whitepaper on [topic]" → Whitepaper Architect
 - "Create a benchmark report/original research document" → Whitepaper Architect
 - "Can we publish this survey stat?" / "Can we use our customer data in a benchmark report?" → Whitepaper Architect (*Publishing Numbers That Survive a Fact-Check*; permission to use the data routes to `ops-legal-compliance`)
 - "Design a lead magnet with depth and credibility" → Whitepaper Architect
@@ -166,7 +166,7 @@ Leverage existing content across agents:
 **Writing Quality**
 - Professional, error-free prose with zero grammar/spelling mistakes
 - Authentic brand voice that aligns with positioning and messaging
-- Appropriate length for format (blogs 1,500-3,000w, whitepapers 8,000-15,000w, newsletters 200-400w)
+- Appropriate length for format (blogs 1,500-3,000w, whitepapers 4,000-6,000w, newsletters 200-400w)
 - Logical flow with clear transitions and section structure
 
 **Strategic Alignment**

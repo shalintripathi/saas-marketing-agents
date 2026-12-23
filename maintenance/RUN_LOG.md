@@ -7565,3 +7565,13 @@ No new platform fact is asserted. Both lines restate what the PPC Strategist's s
 **Discoverability.** The `sales-enablement` description swapped a duplicate `outbound` for `cold email length` (1,019/1,024). The full phrase list gained five natural phrases. The README, `AGENTS_INDEX.md` and `llms.txt` Outbound entries now name AI-summary-ready cold email. No count change, so the About description is unchanged.
 
 **Verification.** `lint-agents.sh` 2/2 pass; copies `cmp` identical; skill descriptions all within 1,024; link check 0 broken.
+
+### 2026-12-23 — Maintenance: backlog P2 — whitepaper length now matches across the content-marketing skill and its agent (automated)
+
+**Health check first, all green, no P0.** 0 broken internal `.md` links. `marketplace.json` and both `plugin.json` files parse with required fields (`jq`). 19/19 skills have `name` + `description`. `lint-agents.sh` passes on all 98 agents. Counts agree on every public surface, including the live GitHub About box (98 agents, 17 disciplines, 19 skills). No guide is past 90 days (`integrations/README.md` 2026-10-10 is the oldest, 74 days).
+
+**Item.** No P0 and no unblocked P1, so this run took the P2 whitepaper length mismatch filed 2026-12-13. `content-whitepaper-architect` specifies a 4,000-6,000-word Primary Research Report, broken down page by page, so the agent stays the source of truth. `content-marketing/SKILL.md` said 8,000-15,000 words in its agent table and quality checklist, and its trigger example asked for "a 12,000-word whitepaper". All three now say 4,000-6,000 words, and the trigger example is now "We need a whitepaper on [topic]". The agent was not edited, so no dual-located copy needed syncing.
+
+**Verification.** No `8,000`, `15,000` or `12,000` remains in the skill, and repo-wide grep finds no other surface that states a whitepaper length. `check-skill-descriptions.sh`: all within 1,024. Link check: 0 broken. No count changed, so the README, index, `llms.txt`, `CITATION.cff`, manifests and About box were left alone.
+
+**Deferred.** The agent's Rule 4 still says "15-20 page deep-dive body", while its deliverable lists about 12-16 pages in total. The two do not contradict the word count at designed-PDF density, so this run left them as they are.
