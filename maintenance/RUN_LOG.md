@@ -7575,3 +7575,16 @@ No new platform fact is asserted. Both lines restate what the PPC Strategist's s
 **Verification.** No `8,000`, `15,000` or `12,000` remains in the skill, and repo-wide grep finds no other surface that states a whitepaper length. `check-skill-descriptions.sh`: all within 1,024. Link check: 0 broken. No count changed, so the README, index, `llms.txt`, `CITATION.cff`, manifests and About box were left alone.
 
 **Deferred.** The agent's Rule 4 still says "15-20 page deep-dive body", while its deliverable lists about 12-16 pages in total. The two do not contradict the word count at designed-PDF density, so this run left them as they are.
+
+### 2026-12-23 — Skill Scout: **ENHANCE** — the Marketing Ops Architect splits Direct by `Sec-Fetch-Site` to find hidden AI clicks (automated)
+
+**Rotation.** Email / analytics / ops, the oldest in the rotation (last 12-19). The last four scout runs (12-19 to 12-22) were all ENHANCE, so rule 4 put an ADD hunt first. It was killed. Email developer / rendering, consent and privacy ops, lead routing, localization ops and marketing org design all have owners, or fall under the open grade-the-function scope question (ledger). This run **ENHANCED**. No agent was added, and the counts stay 98 agents / 19 skills.
+
+**Source.** `ga4-chatgpt-ai-traffic` in zhuyansen/geo-seo-skills (MIT, pushed 2026-12-15), the 12-17 watch. Ideas only. Both facts were re-read at their primary sources on 2026-12-23: Andre Alpar's test in Search Engine Journal (2026-12-14) and MDN's *Sec-Fetch-Site* page (last modified 2026-09-28).
+
+**Change (both copies, byte-identical).** `analytics-marketing-ops-architect` GA4 audit check 6 gets a sixth AI-channel step, *Split Direct by how the visit started*. It gives the test's result (18 of 24 combinations in Direct, and which assistants arrive with neither a referrer nor a tag) with the author's limits. It covers how the header behaves (forbidden, HTTPS only, `cross-site` vs `none`), and the capture rules: server or edge only, an explicit `missing` value, never in cached HTML, an event-scoped dimension annotated from its start date. It also says how to read the split. A new *broken* grade applies when a `cross-site` count is added to, or multiplied into, the AI floor. The capture code belongs to the site's delivery owner; this check owns the parameter's definition and meaning.
+
+**Discoverability.** The `marketing-analytics` description swapped `GA4 AI Assistant channel` for `AI clicks landing in Direct` and shortened `sample size calculation` (1,015/1,024). The removed phrase stays in the full phrase list, alongside three new ones. The README, `AGENTS_INDEX.md` and `llms.txt` Ops Architect entries now name the Direct split. No count change, so the About description is unchanged.
+
+**Deferred.** A reciprocal pointer from `seo-ai-search-optimizer`'s *Measuring Arrival* to the new step, and Search Console's native `brandedClassification` (the other half of the 12-17 watch) for that section on a content/SEO run (backlog P2).
+
