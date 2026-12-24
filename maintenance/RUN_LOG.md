@@ -7602,3 +7602,18 @@ No new platform fact is asserted. Both lines restate what the PPC Strategist's s
 **Discoverability.** No count, name or capability change, so no surface needed updating. About description unchanged.
 
 **Deferred.** The 2026-12-23 `seo-ai-search-optimizer` → `Sec-Fetch-Site` Direct-split pointer (P2) is next in line.
+
+
+## 2026-12-24 — Skill scout (paid / social): ENHANCED — native lead forms judged by the lead the CRM keeps, in the Social Ads Specialist
+
+**Run type: ENHANCE.** The last five scout runs (12-19 to 12-23) were all ENHANCE, so rule 4 put an ADD hunt first. **Focus: paid / social**, the oldest in the rotation (last 12-20). The hunt grepped 27 channel and role candidates roster-wide. Only `Bluesky` and `Mastodon` are zero, and they are channels: a section for `social-twitter-strategist` at most, still waiting on B2B demand evidence (the 10-19 watch). Everything else has an owner (ledger). No agent was manufactured. Counts stay 98 agents / 19 skills.
+
+**Source.** The backlog's 12-20 watch: the five unread skills in PaidSync/paidsync-linkedin-ads-skills (MIT, vendor). `linkedin-lead-gen-forms` and `linkedin-conversion-tracking-check` were read in full. Gap grep-verified first: `hidden field` and `custom question` were 0 roster-wide, `cost per qualified` was 0 in paid-media, and native forms had only Rule 7 ("3-4 fields max") and a deliverable line. Ideas only. Every platform fact was re-read at LinkedIn's Help Center (79852, 73944, 79636) on 2026-12-24.
+
+**Change (both copies, byte-identical).** `paid-media-social-ads-specialist` gets a new section, *Native Lead Forms: Judge the Form by the Lead the CRM Keeps*, placed before *Approval Is Not Permission*. It covers: Leads vs website Conversions; a five-step audit that starts at the CRM (arrival, cost per qualified lead with the last two weeks provisional, completion rate read in both directions, targeting behind the form, after submit); form design as LinkedIn documents it (twelve fields counting the defaults, three required custom questions with the first answer pre-selected, work-email validation as a trade, hidden fields, consent checkboxes, a test lead after edits); and the hand-off of qualified stages to `paid-media-conversion-signal-engineer`. Rule 7 now points to it. **Not asserted:** the lead-retention window. LinkedIn's own statements disagree (a 2017 post says 90 days; later reports say 365), so the section says to read the current page. Meta's Instant Form controls and download window are not stated either, because Meta's help pages still do not render to automated reads.
+
+**Verification.** `lint-agents.sh` 2/2 pass; copies identical (md5).
+
+**Discoverability.** The `paid-media-ops` description swapped `our paid leads are junk` for `LinkedIn lead form leads are junk` (1,023/1,024). The generic phrase stays in the full phrase list, which gains eleven lead-form phrases. The README, `AGENTS_INDEX.md`, `llms.txt` and the skill's agent table now name the lead-form audit. No count change, so the About description is unchanged.
+
+**Deferred.** PaidSync's `account-audit`, `campaign-build` and `results-recap` stay unread (watch). Meta's Instant Forms page should be re-read in a real browser.
