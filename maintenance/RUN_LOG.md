@@ -7588,3 +7588,17 @@ No new platform fact is asserted. Both lines restate what the PPC Strategist's s
 
 **Deferred.** A reciprocal pointer from `seo-ai-search-optimizer`'s *Measuring Arrival* to the new step, and Search Console's native `brandedClassification` (the other half of the 12-17 watch) for that section on a content/SEO run (backlog P2).
 
+
+## 2026-12-24 — Maintenance: AI-preference pointer in the Technical SEO Auditor (automated)
+
+**Health check.** Manifests valid (marketplace, `saas-marketing` 1.5.3, `campaign-board`); 19/19 skills carry `name` + `description`, all within 1,024 chars; 0 broken internal `.md` links; no guide past its 90-day "Last reviewed" window. All 98 agents pass `lint-agents.sh`. Counts read 98 agents / 19 skills across README, `llms.txt`, `AGENTS_INDEX.md`, `CITATION.cff`, manifests and the live GitHub About. No P0.
+
+**Item.** The 2026-12-21 P2 reciprocal pointer (next in line per the 12-22 log). The open P1 Reddit residual was skipped: it has failed twice because Reddit's pages can't be fetched, and nothing has changed since. The Google DSA re-read is not due until 2027-01-11. Grep-verified first: `__usage_ai-training`, `ai-grounding`, `ai-training`, `NoArchive` and `NoCache` returned zero in both auditor copies.
+
+**Change (both copies, byte-identical).** `seo-technical-auditor`, *Indexed Is a Decision* §3, after the gated-PDF `X-Robots-Tag` paragraph: one paragraph saying Bingbot reads `ai-training`/`ai-grounding` as a `robots` meta value or `X-Robots-Tag` header, and stops reading `NoArchive`/`NoCache` as a Copilot opt-out after 1 March 2027. It names `seo-ai-search-optimizer` *Access Before Citation* §6 as where the values are chosen; the auditor checks templates ship them and lists pages still on the old tags. The facts restate that section (sources read there 2026-12-21); nothing new is asserted.
+
+**Verification.** `lint-agents.sh` 2/2 pass; copies `cmp` identical; link check 0 broken.
+
+**Discoverability.** No count, name or capability change, so no surface needed updating. About description unchanged.
+
+**Deferred.** The 2026-12-23 `seo-ai-search-optimizer` → `Sec-Fetch-Site` Direct-split pointer (P2) is next in line.

@@ -6,6 +6,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+- **The Technical SEO Auditor now knows the AI-preference values its headers carry.** The `X-Robots-Tag` section says that from 2027 Bingbot reads `ai-training` and `ai-grounding` values in the same meta tag and header, and that `NoArchive`/`NoCache` stop working as a Copilot opt-out after 1 March 2027. The auditor checks that templates ship the values the AI Search Optimizer chose, and lists pages still relying on the old tags. It does not choose the values itself.
+
 - **The Marketing Ops Architect now looks for the AI clicks GA4 files as Direct.** GA4 audit check 6 has a new step that splits Direct sessions by the `Sec-Fetch-Site` request header. The server or edge captures the header and passes it as an event parameter. A `cross-site` Direct visit landing where AI Assistant traffic lands is the best available clue to an assistant click that arrived with no referrer. The step cites a controlled test in which GA4 filed 18 of 24 assistant-and-path combinations as Direct (Search Engine Journal, 2026-12-14), and it says the split is a clue, never a count to add or multiply. Ideas from zhuyansen/geo-seo-skills (MIT).
 
 - **The content-marketing skill now quotes whitepaper length the way the Whitepaper Architect builds it.** The skill's agent table, trigger example and quality checklist promised 8,000-15,000-word whitepapers, while the agent it routes to specifies a 4,000-6,000-word gated report. All three now say 4,000-6,000 words, so a brief sized from the skill matches the report the agent produces.

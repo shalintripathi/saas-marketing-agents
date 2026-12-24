@@ -114,6 +114,8 @@ So belt-and-braces is backwards here: adding a `Disallow` on top of a `noindex` 
 
 The header form matters more in B2B SaaS than it looks, because the assets you least want indexed are frequently not HTML. A gated whitepaper, a case-study PDF, or a pricing deck sitting on a CDN path has no `<head>` to put a meta tag in; `X-Robots-Tag` is the only mechanism. An indexed gated PDF is not just an SEO defect—it is the form being bypassed, and it will show up as a demand-gen problem long before anyone looks at it as a crawling one.
 
+The same headers carry a second job from 2027. Bingbot reads `ai-training` and `ai-grounding` preferences as a `robots` meta value or an `X-Robots-Tag` header, and after 1 March 2027 it stops reading `NoArchive`/`NoCache` as a way to stay out of Copilot answers. Which value each page class gets is a licensing and citation decision, and `seo-ai-search-optimizer` makes it in *Access Before Citation* §6. This audit does not choose the values. It checks that templates and headers ship what was decided there, and it lists every page still using `NoArchive`/`NoCache` for that job.
+
 ### 4. Declare the intended-exclusion map before you audit
 
 Decide *in advance* which page classes are supposed to be out of the index, and record how each is enforced. Without this the audit has no way to distinguish a working control from an accident, and it will resurface the same intentional exclusions as findings every cycle.
