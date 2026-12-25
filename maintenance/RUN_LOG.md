@@ -7617,3 +7617,17 @@ No new platform fact is asserted. Both lines restate what the PPC Strategist's s
 **Discoverability.** The `paid-media-ops` description swapped `our paid leads are junk` for `LinkedIn lead form leads are junk` (1,023/1,024). The generic phrase stays in the full phrase list, which gains eleven lead-form phrases. The README, `AGENTS_INDEX.md`, `llms.txt` and the skill's agent table now name the lead-form audit. No count change, so the About description is unchanged.
 
 **Deferred.** PaidSync's `account-audit`, `campaign-build` and `results-recap` stay unread (watch). Meta's Instant Forms page should be re-read in a real browser.
+
+### 2026-12-25 — Maintenance: backlog P2 — the AI Search Optimizer now points to the `Sec-Fetch-Site` Direct split (automated)
+
+**Health check (clean, no P0).** 0 broken internal `.md` links. `marketplace.json` and both `plugin.json` parse with required fields. 19/19 skills have `name` + `description`. The only guide with a "Last reviewed" date (`guides/aeo-geo-playbook.md`, 2026-12-18) is fresh. Counts match everywhere: 98 agents (category files with frontmatter `name`), 19 skills, 17 disciplines, the same as the README badge and the live GitHub About description. No stale 90–97 agent or 10–18 skill count found outside the logs.
+
+**P1 tried first: the Reddit residual (still blocked).** The built-in browser now renders business.reddithelp.com, which the 12-17 and 12-18 runs could not do. *About the Reddit Pixel* and help-center searches for `pixel automatically created` and `lead gen form API` say nothing about Pixels no longer being auto-created for new ad accounts from 2027-02-08, or about lead-form creation via the Ads API being retired. ads-api.reddit.com is blocked to automated browsing, so not retried. Web search cannot target reddit.com domains. Both claims stay under "Seen but not on the register".
+
+**Shipped instead: the P2 reciprocal pointer filed by the 12-23 scout ENHANCE.** Grep-verified first: `Sec-Fetch-Site` and `Split Direct` were 0 in both copies of `seo-ai-search-optimizer`. One paragraph added to *Measuring Arrival* §1, after "ruled out the instrument". It names the header's `cross-site`/`none` split and routes its construction to check 6 of `analytics-marketing-ops-architect`'s GA4 audit. It also says a `cross-site` Direct count is a clue, not part of the floor, and is never added to it, which matches that check's own *broken* grade.
+
+**Verification.** `lint-agents.sh` 2/2 pass; both copies identical (`diff`). Ops Architect copies unchanged.
+
+**Discoverability.** No count, name or capability change, so the About text, badges, manifests, `AGENTS_INDEX.md` and `llms.txt` were not edited. CHANGELOG `[Unreleased]`.
+
+**Deferred.** The Reddit residual (deadline 2027-02-08) needs a human with Ads Manager access or a Reddit-owned page that states the change. The DSA re-read stays dated 2027-01-11.
