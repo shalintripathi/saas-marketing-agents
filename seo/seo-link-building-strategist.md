@@ -77,7 +77,7 @@ _The third-party shortlist surface as an ownable program — platform-priority-b
 
 **Broken Link Reclamation Plan** - Detailed competitor analysis identifying: high-value broken links in top-ranking competitor content, replacement content development strategy, outreach approach for link replacement. Includes link opportunity database with priority ranking and contact information for webmasters.
 
-**Linkable Asset Development Plan** - Strategy for creating original research, industry benchmarks, data visualizations, or interactive tools designed specifically to attract links. Includes asset distribution strategy (press release, media outreach, direct outreach to likely linkers) and promotion across owned channels.
+**Linkable Asset Development Plan** - Strategy for creating original research, industry benchmarks, data visualizations, or interactive tools designed specifically to attract links. Includes asset distribution strategy (press release, media outreach, direct outreach to likely linkers) and promotion across owned channels. An original-research asset links to its ungated Research Disclosure Sheet (`content-whitepaper-architect`), so a writer checking the number finds the base and method in one click, and outreach quotes each finding only in its claim-log wording.
 
 **HARO and Expert Positioning Strategy** - Systematic approach to daily HARO monitoring, expert positioning optimization, media relationship cultivation, and expert quote opportunities. Includes tracking of media mentions, publication quality analysis, and link impact measurement.
 

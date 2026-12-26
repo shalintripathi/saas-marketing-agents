@@ -7648,3 +7648,17 @@ No new platform fact is asserted. Both lines restate what the PPC Strategist's s
 
 **Deferred.** The claude-seo PR #519 bot-protection watch (`bot protection` still 0 in `seo/`) stays open for a later content/SEO run. jdevalk/specification.website's 12-22 WebMCP `Tool.execute()` change is logged as watch.
 
+
+## 2026-12-26 — Maintenance: Research Disclosure Sheet pointers in PR, link building and legal (automated)
+
+**Health check.** Manifests valid (marketplace, `saas-marketing`, `campaign-board`); 19/19 skills carry `name` + `description`; 0 broken internal `.md` links; no guide past its 90-day "Last reviewed" window. Counts read 98 agents / 19 skills in README and the live GitHub About. The only other agent counts found (`WORKFLOW_GUIDE.md` "8-10 agents" per workflow, the dated "80 agents on 2026-09-14" in `sales-conversational-agent-strategist`) are not roster totals. No P0.
+
+**Item.** The oldest open P2 reciprocal pointer (filed 2026-12-13). P1 items are all blocked or gated: native subagents waits on the decisions in issue #1, the awesome-list submissions wait on their star/usage rules, the Anthropic marketplace submission is an in-app form for the owner, the Reddit residual still has no Reddit-owned page, and the DSA re-read is dated 2027-01-11. Grep-verified first: `Research Disclosure Sheet`, `Survive a Fact-Check` and `whitepaper-architect` returned zero in all three targets.
+
+**Change (both copies of each, byte-identical).** `comms-pr-strategist`, *Announcement Playbook by News Type*: a research report's release and pitches quote each finding in its claim-log wording with the base and link the sheet; a sharper headline goes back to the log first. `seo-link-building-strategist`, *Linkable Asset Development Plan*: research assets link to the ungated sheet, and outreach quotes findings only in claim-log wording. `ops-legal-compliance`, *Advertising Claims Substantiation Process*: for a product-data study (Whitepaper Architect Rule 9), the permission check (contract and privacy terms, opt-outs removed, no identifying cut) runs before the study starts and is recorded in the audit trail (Rule 8). Nothing new is asserted beyond what the Whitepaper Architect's section already says.
+
+**Verification.** `lint-agents.sh` 6/6 pass; the three pairs are `cmp` identical; link check 0 broken.
+
+**Discoverability.** No count, name or capability change, so no surface needed updating. About description unchanged.
+
+**Deferred.** The 2026-12-14 P2 reciprocal pointers from `pmm-industry-marketing-strategist` to five agents are next in line.
