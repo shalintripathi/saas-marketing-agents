@@ -7662,3 +7662,20 @@ No new platform fact is asserted. Both lines restate what the PPC Strategist's s
 **Discoverability.** No count, name or capability change, so no surface needed updating. About description unchanged.
 
 **Deferred.** The 2026-12-14 P2 reciprocal pointers from `pmm-industry-marketing-strategist` to five agents are next in line.
+
+
+## 2026-12-26 — Skill scout (PMM / sales / GTM): ENHANCED — the Field Feedback Loop in the Enablement Content Creator (automated)
+
+**Discipline.** PMM / sales / GTM, the oldest in the rotation (last 12-22). The four previous scout runs were ENHANCE, so rule 4 put an ADD hunt first. It found no unowned role (ledger). This run **ENHANCED**. Count check: 98 agents in the 18 discipline directories and 19 skills, matching README and the About description.
+
+**Source.** [noahatcheckpoint/gtm-skills](https://github.com/noahatcheckpoint/gtm-skills) `sales-to-marketing-feedback-loop` (MIT, added 2026-12-25), read in full. Ideas only, credited in-file. Its `messaging-drift-audit` (the 12-22 watch) is **have**: the Messaging Architect's consistency audit and field pull-through are deeper.
+
+**Gap.** `sales-enablement-content-creator` Rule 5 was one sentence and its deliverable was a monthly survey. `sales-to-marketing`, `rep form` and `report back` were 0 or near 0 across the agents. Lead-quality feedback existed only as the Ops Architect's quarterly scoring review.
+
+**Change (both copies, byte-identical).** A new section, *The Field Feedback Loop: Short Intake, Routed Upstream, Reported Back*, placed after the Objection Register. It gives a three-field rep form inside the CRM or call tool, and a routing table that sends each field to its existing owner rather than keeping a second record: lead fit to the Ops Architect's decline reason codes and Rule 8, buyer words to the Customer Language Bank under its sales-call echo warning, objections to the register, missing assets to *Feedback Implementation* after a library check. It adds the hunch-vs-pattern test with a legal-risk exception, act / investigate / park, the report-back note, a change log judged by observed results, and the scope line against the handoff SLA and win/loss. Rule 5 and the *Sales Feedback Loop* deliverable now point to it.
+
+**Discoverability.** The `sales-enablement` description swapped `mutual action plan` and `new rep ramp` for `sales says our leads are bad` (1,015/1,024). Both old phrases stay in the full list, which gained five feedback-loop phrases. The skill's agent table, README, `AGENTS_INDEX.md` and `llms.txt` name the Field Feedback Loop. No count change, so the About description is unchanged.
+
+**Verification.** `lint-agents.sh` passes on both copies; `cmp` identical; internal links checked.
+
+**Deferred.** noahatcheckpoint `quarterly-messaging-test-sprint` against *Validating the Message* on a later PMM run.
