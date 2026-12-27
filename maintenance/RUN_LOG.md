@@ -7679,3 +7679,18 @@ No new platform fact is asserted. Both lines restate what the PPC Strategist's s
 **Verification.** `lint-agents.sh` passes on both copies; `cmp` identical; internal links checked.
 
 **Deferred.** noahatcheckpoint `quarterly-messaging-test-sprint` against *Validating the Message* on a later PMM run.
+
+
+## 2026-12-27 — Maintenance: Industry Marketing Strategist reciprocal pointers (automated)
+
+**Health check.** Manifests valid (marketplace, `saas-marketing`, `campaign-board`); 19/19 skills carry `name` + `description`; 0 broken internal `.md` links; the oldest "Last reviewed" date is 2026-10-10, inside the 90-day window until 2027-01-08. Counts: 98 agent files across the 17 discipline directories (strategy's three non-agent docs excluded) and 19 skills, matching README, `AGENTS_INDEX.md`, `llms.txt`, `CITATION.cff`, both manifests and the live GitHub About. No P0.
+
+**Item.** The oldest open P2, the reciprocal pointers filed by the 2026-12-14 scout ADD. P1 items remain blocked or gated, as on 12-26. Grep first: `industry-marketing-strategist` returned 0 in all ten target files.
+
+**Change (both copies of each, byte-identical).** `pmm-messaging-architect`, *One segment axis per map*: industry rows come from the Industry Marketing Strategist, and the map routes a vertical to a pillar without deciding which verticals exist. `pmm-positioning-strategist`, *Refresh on a date and on drift*: names the Industry Marketing Strategist as a downstream reader that ranks industries from the Proven ICP Record. `pmm-public-sector-strategist`, boundaries list: it owns commercial verticals and leaves government to this agent. `abm-account-based-strategist`, Rule 10: a tier drawn from a vertical is reviewed when that vertical moves down a rung. `seo-programmatic-strategist`, Rule 2: an industry page set needs a passed readiness gate per industry before generation. Every line restates the handoff the Industry Marketing Strategist already describes (its Rules 2 and 9, its Boundaries paragraph and its Gate integrity metric). Nothing new is asserted.
+
+**Verification.** `lint-agents.sh` 5/5 pass; the five pairs are `cmp` identical; link check 0 broken.
+
+**Discoverability.** No count, name or capability change, so no surface needed updating. About description unchanged.
+
+**Deferred.** The claude-seo PR #519 bot-protection watch and the noahatcheckpoint `quarterly-messaging-test-sprint` stay with their discipline runs. The Google DSA re-read is dated 2027-01-11.

@@ -88,6 +88,7 @@ So your work is mostly about being accurate and getting the timing right. You de
     - `pmm-customer-advocacy` owns references and their approval record.
     - `pmm-messaging-architect` owns the message house. Public sector gets a segment entry point, not a separate message house.
     - `pmm-international-gtm-strategist` decides which countries to enter at all.
+    - `pmm-industry-marketing-strategist` decides which commercial industries become named verticals. Government is the one vertical it leaves to you.
     - `abm-account-based-strategist` owns the account list and applies your freeze list.
     - `comms-pr-strategist` owns award announcements once their terms are cleared.
     - `ops-legal-compliance` makes every legal and ethics determination.
