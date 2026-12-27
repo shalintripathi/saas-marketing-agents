@@ -7694,3 +7694,20 @@ No new platform fact is asserted. Both lines restate what the PPC Strategist's s
 **Discoverability.** No count, name or capability change, so no surface needed updating. About description unchanged.
 
 **Deferred.** The claude-seo PR #519 bot-protection watch and the noahatcheckpoint `quarterly-messaging-test-sprint` stay with their discipline runs. The Google DSA re-read is dated 2027-01-11.
+
+
+## 2026-12-27 — Skill scout (email / analytics / ops): ENHANCED — the field dictionary an agent reads before it answers from the CRM, in the Marketing AI Operations Lead (automated)
+
+**Discipline.** Email / analytics / ops, the oldest in the rotation (last 12-23). The eight previous scout runs were ENHANCE, so rule 4 put an ADD hunt first. It found no unowned role: the warehouse / analytics-engineer persona was killed a fifth time (ledger). This run **ENHANCED**. Count check: 98 agents and 19 skills, unchanged.
+
+**Source.** [pronovahq/field-dictionary-kit](https://github.com/pronovahq/field-dictionary-kit) (MIT, verified via the GitHub licence API on 2026-12-27). Its README, skill and sample dictionary were read in full. Ideas only, credited in-file.
+
+**Gap.** None of the analytics agents mentioned a connector. The Marketing AI Ops Lead governed AI uses but not what an agent reading the CRM takes each field to mean. The Ops Architect's Field and Object Data Dictionary was written for human readers.
+
+**Change (both copies, byte-identical).** A new section in `analytics-marketing-ai-ops-lead`, *When an Agent Reads Your Records: the Connector Brings Data, Not Meaning*, placed before Deliverables. Each register row that reads through a connector names the Ops Architect's dictionary (no second dictionary) and every place it sits. Agent-ready entries carry the internal name, the team's meaning, allowed values as stored, the source of truth and who may change the field, and stage tables are defined by buyer evidence. The section sets run rules for empty, unlisted and draft values, requires answers to name the entries used and the records flagged by ID, puts field tests in the Rule 5 eval pack (a dictionary edit triggers a re-run), lets agents propose but never edit (through the Ops Architect's Rule 7), and adds a quarterly drift check matched on internal names. Write tools stay behind approval, and outside-origin CRM text is still untrusted content. The description, AI Use Register, Workflow Eval Pack, a new *Meaning in reach* metric and the credits note were updated to match.
+
+**Discoverability.** `marketing-analytics` description: `why do newer cohorts retain better` was swapped for `the agent misread our CRM fields` (1,013/1,024). The old phrase stays in the full list, which gained five connector and field-dictionary phrases. The skill's agent table, README, `AGENTS_INDEX.md` and `llms.txt` name the connector rule. No count change, so the About description is unchanged.
+
+**Verification.** `lint-agents.sh` passes on both copies; `cmp` identical; internal links checked.
+
+**Deferred.** P2: a reciprocal pointer in the Ops Architect's *Field and Object Data Dictionary* deliverable (backlog). Watch: davidcelekli/davidc-revops, and noahatcheckpoint's `customer-expansion-opportunity-map` and `quarterly-messaging-test-sprint`.
