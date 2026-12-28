@@ -6,6 +6,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+- **Meta lead forms now get the same CRM-first treatment as LinkedIn's.** The Social Ads Specialist's *Native Lead Forms* section has a Meta subsection, read from Meta's own Business Help Centre on 2026-12-28. It covers choosing *Higher intent* over the default *More volume* form, and the catch that higher-intent forms only show in mobile feeds. It also covers range and conditional questions that filter, tracking parameters as Meta's hidden fields, and the 90-day lead download window. The last part is the *Maximise number of qualified leads* goal: it needs a Conversions API for CRM feed, it is how Meta learns from the leads sales keeps, and Meta's lower-cost claim is treated as a hypothesis to test.
+
 ## [1.5.4] — 2026-12-28
 
 - **The Marketing Ops Architect's field dictionary is now written for the AI agents that read it, too.** Its *Field and Object Data Dictionary* deliverable now asks each entry for the internal name the connector returns, the allowed values as stored, the source of truth when two systems disagree, and whether agents may read or only propose changes, plus a stage table with entry and exit evidence. It points to the Marketing AI Operations Lead's *When an Agent Reads Your Records*, so the seam is now stated on both sides and there is still one dictionary, not a second one for AI ([`analytics/analytics-marketing-ops-architect.md`](analytics/analytics-marketing-ops-architect.md), both copies; no count change, still **98 agents / 19 skills**).

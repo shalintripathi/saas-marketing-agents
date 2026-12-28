@@ -7726,3 +7726,17 @@ No new platform fact is asserted. Both lines restate what the PPC Strategist's s
 **Discoverability.** No count, name or capability change, so no surface needed updating. About description unchanged.
 
 **Deferred.** The Google DSA re-read (2027-01-11) and the `integrations/README.md` review (due by 2027-01-08) are the next dated items.
+
+## 2026-12-28 — Skill scout (paid / social): ENHANCED — Meta Instant Forms and the qualified-leads goal, in the Social Ads Specialist (automated)
+
+**Run type: ENHANCE.** The last nine scout runs were all ENHANCE, so rule 4 put an ADD hunt first. **Focus: paid / social**, the oldest in the rotation (last 12-24). The hunt re-grepped 40 terms roster-wide. Every zero was killed before, is off-ICP, is a channel, or is the owner's employer-brand scope question (ledger). No agent was manufactured. Count check: 98 agents in 17 discipline directories, 19 skills, unchanged.
+
+**Sources.** (1) The backlog watch on PaidSync's three unread skills (MIT): all read and judged **have**, so the watch is closed. (2) langchain-ai/paid-media-agent's wiki (Apache-2.0): **have**. (3) The 12-24 backlog item to re-read Meta's Instant Forms pages in a real browser. The built-in browser now renders Meta's Business Help Centre, and six pages were read on 2026-12-28. `conversion leads` and `qualified leads` were 0 roster-wide before this run.
+
+**Change (both copies, byte-identical).** `paid-media-social-ads-specialist` *Native Lead Forms* replaces its "Meta's pages did not render" paragraph with a subsection, *Meta Instant Forms: the same trade, different controls*. It covers: the form types (higher intent adds a follow-up notice and a review screen and is mobile-feed only); 15 questions, with ranges and conditional answers; tracking parameters as hidden fields, including Meta's CRM-compatibility warning; the 90-day download window; and the ad-set performance goals. *Maximise number of qualified leads* needs a Conversions API for CRM integration. Meta's "may see a lower cost per quality lead" is framed as a hypothesis for the CRM audit, and value optimisation's published floors are named as out of reach for most B2B accounts. *The quality loop closes upstream* now names the Meta and LinkedIn mechanisms and keeps the ladder with `paid-media-conversion-signal-engineer`. The credit note records the Meta read date.
+
+**Verification.** `lint-agents.sh` 2/2 pass. Copies identical (`cmp`). The skill description is 1,023/1,024 characters.
+
+**Discoverability.** The `paid-media-ops` description swapped `Meta placement controls` (still in the full phrase list) for `Meta qualified leads goal`. The phrase list gained seven Meta lead-form phrases, and the skill's agent table row names the form type and goal. README, `AGENTS_INDEX.md` and `llms.txt` name the Meta additions. No count change, so the About description, badges and manifests are unchanged.
+
+**Deferred.** Meta's *What's new in placement settings* (filed 11-14) is now readable in the built-in browser; noted in the backlog for a later paid/social run.
