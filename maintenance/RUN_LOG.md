@@ -7711,3 +7711,18 @@ No new platform fact is asserted. Both lines restate what the PPC Strategist's s
 **Verification.** `lint-agents.sh` passes on both copies; `cmp` identical; internal links checked.
 
 **Deferred.** P2: a reciprocal pointer in the Ops Architect's *Field and Object Data Dictionary* deliverable (backlog). Watch: davidcelekli/davidc-revops, and noahatcheckpoint's `customer-expansion-opportunity-map` and `quarterly-messaging-test-sprint`.
+
+
+## 2026-12-28 — Maintenance: Ops Architect field dictionary points to the AI Ops Lead (automated)
+
+**Health check.** Manifests valid (marketplace, `saas-marketing`, `campaign-board`); 19/19 skills carry `name` + `description`; 0 broken internal `.md` links; `lint-agents.sh` passes on all 98 agent files. The oldest "Last reviewed" date is 2026-10-10 (`integrations/README.md`), inside the 90-day window until 2027-01-08. Counts: 98 agent files with frontmatter across the 17 discipline dirs (`strategy/` holds orchestrator docs, not agents), 19 skills; the live GitHub About description says 98 agents / 19 skills and matches. No P0.
+
+**Item.** P1 items are still blocked or not yet due (native subagents #1 waits on decisions; awesome-list submissions gated on stars and usage; Reddit residual unconfirmable by automated browsing; Google DSA re-read dated 2027-01-11). So this run took the P2 the 2026-12-27 scout filed: the reciprocal pointer from the Ops Architect's dictionary.
+
+**Change (both copies, byte-identical).** `analytics-marketing-ops-architect`, *Field and Object Data Dictionary* deliverable: the dictionary is also what connected AI agents read. Each entry now gives the label and the internal name the connector returns, the allowed values as stored, the source of truth, and read-only or propose-only for agents. Stages get their own table with entry and exit evidence. It points to `analytics-marketing-ai-ops-lead`'s *When an Agent Reads Your Records* and routes agent-proposed edits through Rule #7 change control.
+
+**Verification.** `lint-agents.sh` passes on both copies; `cmp` identical; internal link check 0 broken.
+
+**Discoverability.** No count, name or capability change, so no surface needed updating. About description unchanged.
+
+**Deferred.** The Google DSA re-read (2027-01-11) and the `integrations/README.md` review (due by 2027-01-08) are the next dated items.
