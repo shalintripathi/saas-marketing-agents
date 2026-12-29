@@ -7756,3 +7756,17 @@ No new platform fact is asserted. Both lines restate what the PPC Strategist's s
 **Discoverability.** No count or capability change. The README and About still say "Cursor", which is what the product still calls itself in its own title and branding, so no surface changed. Revisit if Cursor drops the name.
 
 **Deferred.** P2 filed: `install.sh`'s `detect_windsurf()` checks only `~/.windsurf`, so it may miss a fresh Devin Desktop install. Needs on-disk evidence before changing.
+
+## 2026-12-29 — Skill scout (content / SEO): ENHANCED — rebuilds that keep what the old page earned, in the Content Optimizer (automated)
+
+**Rotation.** Content / SEO was the oldest focus (last 12-25). The last eight scout runs were ENHANCE, so this run looked for an ADD first. The 12-25 content/SEO ADD hunt is four days old, and today's probes and sweeps found no unowned content/SEO role. Open-source GTM is the one gap found. It is a dev-marketing question with one collection behind it, so it is logged as a watch and no agent was manufactured. **This run ENHANCED.**
+
+**Source.** [ericosiu/ai-marketing-skills](https://github.com/ericosiu/ai-marketing-skills) `page-gap-rebuild` (MIT, verified 2026-12-29), read in full. Ideas only.
+
+**Change (both copies, byte-identical).** `seo-content-optimizer` gains a section, *When the Refresh Becomes a Rebuild, Keep What the Old Page Earned*, with four steps. (1) Freeze an Earned-Block Inventory before the brief: first-party data, sourced tables, screenshots, practitioner quotes, primary citations and contextual internal links. (2) Look for a third gap type, coverage that exists but is wrong. Dated AI answers become extra coverage columns, every changing fact is checked against the primary source with an "as of" date, and stale facts about your own company go to `seo-ai-search-optimizer`. (3) Run a regression check against the inventory: each block is kept, replaced (by what) or cut (why), contextual links never fall, and every number has a source. (4) Score old and new with the same judge on a rubric fixed first. That score is a quality gate, and the ranking result is a `seo-program-lead` SEO Change Readout. The section adds a new deliverable (*Rebuild Brief & Regression Check*) and a process-check success metric. The source's reported score gain is not repeated because it is unverified.
+
+**Verification.** `lint-agents.sh` 2/2 pass. Copies identical (`cmp`). The `seo-growth` description is 1,018/1,024 characters.
+
+**Discoverability.** The `seo-growth` description swapped `is Googlebot hitting errors` (still in the full phrase list) for `rewrite without losing rankings`, and shortened `server log analysis` to `log analysis`. The phrase list, agent table row and routing examples gained the rebuild phrases. README, `AGENTS_INDEX.md`, `llms.txt` and the agent's own description name the capability. Counts are unchanged (98 agents, 19 skills), so the badges and About description are untouched.
+
+**Deferred.** P2 filed: reciprocal pointers from `content-copywriter` (writes the rebuild prose) and `seo-ai-search-optimizer` (takes stale facts about your own company).
