@@ -7740,3 +7740,19 @@ No new platform fact is asserted. Both lines restate what the PPC Strategist's s
 **Discoverability.** The `paid-media-ops` description swapped `Meta placement controls` (still in the full phrase list) for `Meta qualified leads goal`. The phrase list gained seven Meta lead-form phrases, and the skill's agent table row names the form type and goal. README, `AGENTS_INDEX.md` and `llms.txt` name the Meta additions. No count change, so the About description, badges and manifests are unchanged.
 
 **Deferred.** Meta's *What's new in placement settings* (filed 11-14) is now readable in the built-in browser; noted in the backlog for a later paid/social run.
+
+## 2026-12-29 — Maintenance: integrations guide re-reviewed; Devin Desktop global rules path fixed (automated)
+
+**Health check (clean, no P0).** Manifests valid (`marketplace.json`, `saas-marketing` and `campaign-board` `plugin.json`, jq); 19/19 skills carry `name` + `description`; 0 broken internal `.md` links. Counts: 98 agent files with frontmatter across the 17 discipline dirs (`strategy/` holds 10 guides, not agents) and 19 skills, matching README, manifests and the live GitHub About description. The oldest "Last reviewed" date was `integrations/README.md` (2026-10-10), due by 2027-01-08.
+
+**Item.** The P1 items are still blocked or not yet due: native subagents #1 waits on decisions, the awesome-lists are gated on stars and usage, the Reddit residual can't be confirmed, and the Google DSA re-read is dated 2027-01-11. So this run did the next dated item: the `integrations/README.md` review, done ahead of its due date.
+
+**Vendor docs re-read 2026-12-29.** GitHub Copilot custom agents (`.github/agents/NAME.agent.md`; `description` is the only required field; `tools` is a field): unchanged. VS Code (`~/.copilot/agents`; `.claude/agents` detected): unchanged. Aider (`/read-only`, `/add`, `/drop`, `/ask`, `/code`, `/architect`; the `opus` and `sonnet` aliases): unchanged. Claude Code (`/plugin marketplace add`, `/plugin install name@marketplace`, `~/.claude/agents/`): unchanged.
+- **Changed, Devin Desktop (Windsurf):** home-directory rules are now `~/.devin/global_rules.md` and `~/.devin/rules/*.md`. The page no longer mentions `~/.codeium/windsurf/memories/global_rules.md`. Both `.devin/rules` and `.windsurf/rules` load, with one file per rule in `.devin/rules` recommended. Legacy `.windsurfrules` is imported by default, so the install script's output still works.
+- **Changed, Cursor:** the homepage banner says *Cursor is now Grok Build*. `cursor.com/docs/context/rules` 308-redirects to `docs.grok.com/build/agents-window/rules`, which still documents `.cursor/rules`, the `.mdc` requirement in the Agents Window, the `description` / `globs` / `alwaysApply` fields and User Rules in Customize → Rules. It also says the terminal UI reads plain `.md` files.
+
+**Change.** `integrations/README.md`: corrected the Devin Desktop global-rules path and rules-loading wording; added a Cursor/Grok Build note with the new docs URL; updated Sources; bumped "Last reviewed" to 2026-12-29.
+
+**Discoverability.** No count or capability change. The README and About still say "Cursor", which is what the product still calls itself in its own title and branding, so no surface changed. Revisit if Cursor drops the name.
+
+**Deferred.** P2 filed: `install.sh`'s `detect_windsurf()` checks only `~/.windsurf`, so it may miss a fresh Devin Desktop install. Needs on-disk evidence before changing.

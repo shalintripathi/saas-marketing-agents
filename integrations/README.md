@@ -42,7 +42,7 @@ Agents also work as native subagent files: `scripts/install.sh --tool claude` co
 
 ## Cursor
 
-**Setup**: [Install Cursor](https://www.cursor.com)
+**Setup**: [Install Cursor](https://www.cursor.com) (its site now says *Cursor is now Grok Build*, and `cursor.com/docs` redirects to `docs.grok.com`; the rule paths below are unchanged)
 
 **Usage** — install the agents as project rules:
 
@@ -50,7 +50,7 @@ Agents also work as native subagent files: `scripts/install.sh --tool claude` co
 scripts/install.sh --tool cursor content/content-blog-strategist.md
 ```
 
-Run it from the project you want the agents in: the script writes to `./.cursor/rules/` in the current directory. Cursor project rules live in `.cursor/rules` as `.mdc` files; **plain `.md` files in that folder are ignored**, which is why the script rewrites the extension. Cursor has no documented home-folder rules directory — *User Rules* that apply across every project are set in **Customize → Rules**, not as files — and a `~/.cursor/rules` folder is not reliably loaded, so the script no longer writes there. Because each agent's frontmatter carries a `description` but no `alwaysApply` or `globs`, the rules install as *Apply Intelligently* — Cursor pulls one in when the request matches its description. You can also `@`-mention a rule to apply it manually.
+Run it from the project you want the agents in: the script writes to `./.cursor/rules/` in the current directory. Cursor project rules live in `.cursor/rules` as `.mdc` files; **plain `.md` files in that folder are ignored**, which is why the script rewrites the extension. Cursor has no documented home-folder rules directory — *User Rules* that apply across every project are set in **Customize → Rules**, not as files — and a `~/.cursor/rules` folder is not reliably loaded, so the script no longer writes there. Because each agent's frontmatter carries a `description` but no `alwaysApply` or `globs`, the rules install as *Apply Intelligently* — Cursor pulls one in when the request matches its description. You can also `@`-mention a rule to apply it manually. (The `.mdc` requirement is for the editor's Agents Window; the docs say the terminal UI also reads plain `.md` files from `.cursor/rules/`.)
 
 For a one-off, skip the install and `@`-reference the file directly in Cursor Chat:
 
@@ -128,7 +128,7 @@ Use `/read-only`, not `/add`, for agent personas — `/add` puts a file in the e
 
 ## Windsurf
 
-**Setup**: [Install Windsurf](https://windsurf.com) (its docs now present it as **Devin Desktop**; the rule paths below are unchanged)
+**Setup**: [Install Windsurf](https://windsurf.com) (its docs now present it as **Devin Desktop**, with Windsurf as the legacy name)
 
 **Usage** — install the agents as workspace rules:
 
@@ -136,14 +136,14 @@ Use `/read-only`, not `/add`, for agent personas — `/add` puts a file in the e
 scripts/install.sh --tool windsurf content/content-blog-strategist.md
 ```
 
-Windsurf reads rules from `.devin/rules/*.md` (preferred) or `.windsurf/rules/*.md` (fallback) in your workspace, searching subdirectories and parents up to the git root. The legacy single-file `.windsurfrules` at the workspace root is still read — that's what the install script writes, so it works today, but a rule file per agent under `.devin/rules/` is the current convention and keeps personas separately selectable:
+Devin Desktop loads rule files from both `.devin/rules/*.md` and `.windsurf/rules/*.md` in your workspace, searching subdirectories and parents up to the git root; the docs recommend one rule per file in `.devin/rules/`. The legacy single-file `.windsurfrules` at the workspace root is still imported by default — that's what the install script writes, so it works today, but a rule file per agent under `.devin/rules/` is the current convention and keeps personas separately selectable:
 
 ```bash
 mkdir -p .devin/rules
 cp content/content-blog-strategist.md .devin/rules/
 ```
 
-Global rules that apply across every workspace go in `~/.codeium/windsurf/memories/global_rules.md`.
+Rules that apply across every workspace go in your home directory: `~/.devin/global_rules.md` (one always-on file) or one file per rule in `~/.devin/rules/`. The older `~/.codeium/windsurf/memories/global_rules.md` path is no longer in the docs, so move anything you keep there.
 
 **Best for**: Agentic workflows, complex multi-agent campaigns, Cascade orchestration
 
@@ -281,12 +281,12 @@ Agent files in this repo run ~680–2,900 words each (median ~1,270), so loading
 
 ## Sources
 
-_Last reviewed: 2026-10-10._ Tool conventions change often; these are the vendor docs each section was checked against. If something here stops matching your tool, the doc below is the authority — please open an issue.
+_Last reviewed: 2026-12-29._ Tool conventions change often; these are the vendor docs each section was checked against. If something here stops matching your tool, the doc below is the authority — please open an issue.
 
-- Cursor — [Rules](https://cursor.com/docs/context/rules) (`.cursor/rules`, `.mdc` required, rule-type frontmatter; User Rules set in Customize → Rules, no home-folder path documented). On `~/.cursor/rules` not loading: [forum report, staff reply 2025-12-30](https://forum.cursor.com/t/rules-in-home-folder-cursor-rules-are-not-applied/147236) and [feature request, 2026-07-18](https://forum.cursor.com/t/file-backed-agent-editable-user-rules-parity-with-project-cursor-rules/166055)
+- Cursor / Grok Build — [Rules](https://docs.grok.com/build/agents-window/rules) (`cursor.com/docs/context/rules` now 308-redirects here; `.cursor/rules`, `.mdc` required in the Agents Window, rule-type frontmatter `description` / `globs` / `alwaysApply`; User Rules set in Customize → Rules, no home-folder path documented; `AGENTS.md` supported). The rename: [cursor.com](https://cursor.com) banner, re-read 2026-12-29. On `~/.cursor/rules` not loading: [forum report, staff reply 2025-12-30](https://forum.cursor.com/t/rules-in-home-folder-cursor-rules-are-not-applied/147236) and [feature request, 2026-07-18](https://forum.cursor.com/t/file-backed-agent-editable-user-rules-parity-with-project-cursor-rules/166055)
 - GitHub Copilot — [Creating custom agents](https://docs.github.com/en/copilot/how-tos/copilot-on-github/customize-copilot/customize-cloud-agent/create-custom-agents) (`.github/agents/NAME.agent.md`), [Custom agents configuration](https://docs.github.com/en/copilot/reference/custom-agents-configuration) (`description` required), [VS Code custom agents](https://code.visualstudio.com/docs/copilot/customization/custom-agents) (`~/.copilot/agents`, `.claude/agents` detection)
 - Aider — [In-chat commands](https://aider.chat/docs/usage/commands.html) (`/read-only`, `/add`, `/drop`, `/ask`, `/architect`), [model aliases](https://aider.chat/docs/config/model-aliases.html) (`opus`, `sonnet`)
-- Windsurf / Devin Desktop — [Cascade memories & rules](https://docs.devin.ai/desktop/cascade/memories) (`trigger` frontmatter: `always_on`, `model_decision`, `glob`, `manual`; `.devin/rules` preferred, `.windsurf/rules` fallback, legacy `.windsurfrules` still read, `~/.codeium/windsurf/memories/global_rules.md`)
+- Windsurf / Devin Desktop — [Cascade memories & rules](https://docs.devin.ai/desktop/cascade/memories) (`trigger` frontmatter: `always_on`, `model_decision`, `glob`, `manual`; both `.devin/rules` and `.windsurf/rules` load, one file per rule in `.devin/rules` recommended, legacy `.windsurfrules` imported by default, home-directory rules in `~/.devin/rules/` and `~/.devin/global_rules.md`; re-read 2026-12-29)
 
 ---
 

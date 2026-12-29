@@ -6,6 +6,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+- **Windsurf / Devin Desktop users: global rules have moved.** The integrations guide now points to `~/.devin/global_rules.md` (or one file per rule in `~/.devin/rules/`), because Devin's docs no longer list the old `~/.codeium/windsurf/memories/global_rules.md` path. The guide also notes that Cursor's site now says *Cursor is now Grok Build*. Its docs moved to `docs.grok.com`, but `.cursor/rules` and `.mdc` still apply. Copilot, VS Code, Aider and Claude Code install paths were re-checked against vendor docs and are unchanged (`integrations/README.md`, last reviewed 2026-12-29).
+
 - **Meta lead forms now get the same CRM-first treatment as LinkedIn's.** The Social Ads Specialist's *Native Lead Forms* section has a Meta subsection, read from Meta's own Business Help Centre on 2026-12-28. It covers choosing *Higher intent* over the default *More volume* form, and the catch that higher-intent forms only show in mobile feeds. It also covers range and conditional questions that filter, tracking parameters as Meta's hidden fields, and the 90-day lead download window. The last part is the *Maximise number of qualified leads* goal: it needs a Conversions API for CRM feed, it is how Meta learns from the leads sales keeps, and Meta's lower-cost claim is treated as a hypothesis to test.
 
 ## [1.5.4] — 2026-12-28
