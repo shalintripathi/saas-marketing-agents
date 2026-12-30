@@ -213,6 +213,8 @@ The wrong description of a company is rarely something anyone invented. It is al
 
 So attach the reconciliation sweep to the **event**, not to a calendar: every funding, rebrand, acquisition, or leadership announcement ships with a profile-update list, or the announcement itself manufactures the contradiction. `pmm-launch-manager` runs the announcement; this supplies the rows.
 
+The other way drift surfaces is in someone else's research. When `seo-content-optimizer` rebuilds a page, it checks every changing fact in the ranking pages and AI answers against the primary source. Any stale fact it finds about *your own* company (an old plan name, a retired price, a pre-acquisition product name, a former CEO) comes here instead of being fixed on that one page. Each comes as a dated finding: the claim, where it appeared, and when it was pulled. Treat it as one row of the sweep: check it against the canonical fact record, find the profile or source that is repeating it, and give the correction an owner.
+
 One honesty note. No engine documents how it resolves contradictory facts about an entity. Pursue consistency as **risk reduction under uncertainty** — you are removing reasons to be described wrongly — not as a lever with a known transfer function. Never promise a citation or ranking effect from a profile edit.
 
 ### 4. Disambiguation

@@ -7770,3 +7770,17 @@ No new platform fact is asserted. Both lines restate what the PPC Strategist's s
 **Discoverability.** The `seo-growth` description swapped `is Googlebot hitting errors` (still in the full phrase list) for `rewrite without losing rankings`, and shortened `server log analysis` to `log analysis`. The phrase list, agent table row and routing examples gained the rebuild phrases. README, `AGENTS_INDEX.md`, `llms.txt` and the agent's own description name the capability. Counts are unchanged (98 agents, 19 skills), so the badges and About description are untouched.
 
 **Deferred.** P2 filed: reciprocal pointers from `content-copywriter` (writes the rebuild prose) and `seo-ai-search-optimizer` (takes stale facts about your own company).
+
+## 2026-12-30 — Maintenance: rebuild pointers to the Copywriter and the AI Search Optimizer (automated)
+
+**Health check (clean, no P0).** Manifests valid (`marketplace.json`, `saas-marketing` and `campaign-board` `plugin.json`, jq). 19/19 skills carry `name` + `description`. 0 broken internal `.md` links. Counts: 98 agent files across the 17 discipline dirs and 19 skills, matching README, `llms.txt`, `CITATION.cff` and the live GitHub About description. Oldest "Last reviewed" is `guides/aeo-geo-playbook.md` (2026-12-18), not due.
+
+**Item.** The P1 items are still blocked or not due (native subagents #1 waits on decisions, the awesome-lists are gated on stars and usage, the community-marketplace form is a human step, the Reddit residual is unconfirmable, the DSA re-read is dated 2027-01-11). So this run took the smallest scoped open item: the 12-29 P2 reciprocal pointers. A grep first confirmed `Earned-Block Inventory` existed only in the Content Optimizer, the `seo-growth` SKILL and maintenance files.
+
+**Change (both copies of each agent, byte-identical).** `content-copywriter` *Editing Copy You Didn't Write* gains one paragraph: when the Content Optimizer hands over a ranking page to rebuild, write the draft around its Earned-Block Inventory, and keep, replace (named) or cut (with the reason) each block. `seo-ai-search-optimizer` *Fact drift is a dated-event problem* gains one paragraph: stale facts about your own company found in a rebuild arrive as dated findings and become rows of the reconciliation sweep, checked against the canonical fact record, with an owner for each correction.
+
+**Verification.** `lint-agents.sh` 4/4 pass. Copies identical (`cmp`). No skill description touched.
+
+**Discoverability.** No count, name or capability change at the surface level. This links existing capabilities, so the README, the About description, badges and manifests are unchanged.
+
+**Deferred.** The watch items from the same backlog entry moved to their own open line.
