@@ -7784,3 +7784,19 @@ No new platform fact is asserted. Both lines restate what the PPC Strategist's s
 **Discoverability.** No count, name or capability change at the surface level. This links existing capabilities, so the README, the About description, badges and manifests are unchanged.
 
 **Deferred.** The watch items from the same backlog entry moved to their own open line.
+
+## 2026-12-30 — Skill scout (PMM / sales / GTM): ENHANCED — readable message test rounds and a Messaging Test Log, in the Messaging Architect (automated)
+
+**Run type: ENHANCE.** PMM / sales / GTM was the oldest focus (last 12-26). The last ten scout runs were ENHANCE, so rule 4 put an ADD first. The only open candidate, an open-source / COSS GTM persona, still has one collection behind it (Gingiris), and four GitHub sweeps found no second. No agent was manufactured. Counts stay 98 agents / 19 skills.
+
+**Source.** [noahatcheckpoint/gtm-skills](https://github.com/noahatcheckpoint/gtm-skills) `quarterly-messaging-test-sprint` (MIT, verified 2026-12-30), read in full. Ideas only, credited in-file. This closes the item deferred by the 12-26 scout.
+
+**Gap.** *Validating the Message* diagnosed a message, gated whether a test could answer the question, and judged on a composite. But it never said how to build the arms or run the round. Nothing kept results from round to round either. `follow-up round` and `rotate rather` were 0 roster-wide.
+
+**Change (both copies, byte-identical).** `pmm-messaging-architect` gains two blocks inside *Validating the Message*. *Run the test so the composite has something to read* sets five rules: one segment and one claim per round, arms that differ in one idea with everything else held, splits by rotation with matched-channel caveats, a plan frozen before launch (signals, minimum activity, guardrail, no mid-window edits, sales briefed so reactions reach the Language Bank), and raw counts beside every ratio. It also sets four review decisions tied to the composite verdict. *Keep a Messaging Test Log* covers one entry per round. A logged answer stands until the segment, product or competitive frame changes. Rounds run once a quarter. The log stays separate from the CRO experiment log and the Creative Strategist's paid verdicts. The *Message Validation Plan & Scorecard* deliverable and a new *Test Round Discipline* metric follow.
+
+**Discoverability.** The `product-marketing-ops` description swapped `when to hire our first AE` (still in the full list and the README phrase table) for `which messaging wins` (1,019/1,024). The full phrase list, the agent table row, README (roster line and phrase table), `AGENTS_INDEX.md`, `llms.txt` and `CHANGELOG.md` name the capability. No count change, so the badges and About description are unchanged.
+
+**Verification.** `lint-agents.sh` 2/2 pass; `cmp` identical; internal links checked.
+
+**Deferred.** The noahatcheckpoint `icp-segment-prioritization-review` confidence tag (strong / partial / opinion per score) is a possible one-line enhancement to the Industry Marketing Strategist's scorecard on a later PMM run. Three more noahatcheckpoint skills are on watch (ledger).
