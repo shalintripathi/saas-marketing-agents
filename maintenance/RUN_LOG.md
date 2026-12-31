@@ -7800,3 +7800,17 @@ No new platform fact is asserted. Both lines restate what the PPC Strategist's s
 **Verification.** `lint-agents.sh` 2/2 pass; `cmp` identical; internal links checked.
 
 **Deferred.** The noahatcheckpoint `icp-segment-prioritization-review` confidence tag (strong / partial / opinion per score) is a possible one-line enhancement to the Industry Marketing Strategist's scorecard on a later PMM run. Three more noahatcheckpoint skills are on watch (ledger).
+
+## 2026-12-31 — Maintenance: `install.sh` detects Devin Desktop (formerly Windsurf) (automated)
+
+**Health check (clean, no P0).** Manifests valid (`marketplace.json`, `saas-marketing` and `campaign-board` `plugin.json`, jq). 19/19 skills carry `name` + `description`. 0 broken internal `.md` links. Counts: 98 agent files across the 17 discipline dirs (`strategy/` holds 10 guides) and 19 skills, matching README badges, `llms.txt`, `CITATION.cff`, manifests and the live GitHub About description. No "Last reviewed" date over 90 days.
+
+**Item.** The 2026-12-29 backlog item: `detect_windsurf()` looked only for `~/.windsurf` or a `windsurf` binary. The item asked to check what the current app creates on disk first. Devin's [Devin Desktop FAQ](https://docs.devin.ai/desktop/devin-desktop-faq) (read 2026-12-31, *What local file paths does the application read from and write to?*) lists new write paths `~/.devin/extensions/` and `~/Library/Application Support/Devin/` (macOS; `~/.config/Devin/` on Linux), says the `surf` command became `devin-desktop`, and says new installs no longer create `surf`/`windsurf` shims. Devin CLI's [configuration page](https://docs.devin.ai/cli/extensibility/configuration) puts its config in `~/.config/devin/`.
+
+**Change.** `scripts/install.sh`: detection adds `~/.devin/extensions/`, `~/Library/Application Support/Devin/`, `devin-desktop` and `surf`, with a sourced comment. `~/.config/Devin/` is deliberately not checked, because on a case-insensitive macOS disk it is the Devin CLI directory, and a CLI-only machine would be misdetected; Linux desktop installs are still caught by `~/.devin/extensions/` or the `devin-desktop` command (the Linux package installs it by default). The bare `~/.devin` is not used for the same reason. Labels now read "Windsurf / Devin Desktop". Output file (`.windsurfrules`) unchanged.
+
+**Verification.** `bash -n` clean. Detection tested in throwaway HOME dirs with a minimal PATH: empty → not detected; `~/.devin/extensions` → detected; `~/Library/Application Support/Devin` → detected; `~/.windsurf` → detected; `devin-desktop` on PATH → detected; `~/.config/devin` only (Devin CLI) → not detected.
+
+**Discoverability.** No count, name or capability change; README, About description, badges and manifests untouched.
+
+**Deferred.** Writing one rule file per agent to `.devin/rules/` (the current convention) instead of the single `.windsurfrules` would be a behaviour change to the installer; not done this run.

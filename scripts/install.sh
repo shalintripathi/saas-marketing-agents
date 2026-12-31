@@ -3,7 +3,7 @@
 ###############################################################################
 # SaaS Marketing Agents - Installation Script
 # Deploys agents to local AI coding tools
-# Supports: Claude Cowork, Claude Code, Cursor, GitHub Copilot, Aider, Windsurf
+# Supports: Claude Cowork, Claude Code, Cursor, GitHub Copilot, Aider, Windsurf (Devin Desktop)
 ###############################################################################
 
 # Colors for output
@@ -95,8 +95,17 @@ detect_aider() {
     return 1
 }
 
+# Windsurf is now Devin Desktop (renamed 2026-06-02). A fresh Devin Desktop
+# install keeps extensions in ~/.devin/extensions/, IDE data in
+# ~/Library/Application Support/Devin/ on macOS, and installs the
+# `devin-desktop` command (`surf`/`windsurf` are legacy). ~/.config/Devin/ is
+# not checked: Devin CLI uses ~/.config/devin/, which is the same directory on
+# a case-insensitive macOS disk. Source: docs.devin.ai/desktop/devin-desktop-faq
 detect_windsurf() {
-    if [ -d "$HOME/.windsurf" ] || command -v windsurf &> /dev/null; then
+    if [ -d "$HOME/.windsurf" ] || [ -d "$HOME/.devin/extensions" ] \
+        || [ -d "$HOME/Library/Application Support/Devin" ] \
+        || command -v devin-desktop &> /dev/null \
+        || command -v windsurf &> /dev/null || command -v surf &> /dev/null; then
         return 0
     fi
     return 1
@@ -135,7 +144,7 @@ detect_all_tools() {
 
     if detect_windsurf; then
         DETECTED_TOOLS+=("windsurf")
-        print_success "Windsurf detected"
+        print_success "Windsurf / Devin Desktop detected"
     fi
 
     if [ ${#DETECTED_TOOLS[@]} -eq 0 ]; then
@@ -394,7 +403,7 @@ OPTIONS:
                         - cursor    Cursor (./.cursor/rules/)
                         - copilot   GitHub Copilot (~/.copilot/agents/)
                         - aider     Aider (CONVENTIONS.md)
-                        - windsurf  Windsurf (.windsurfrules)
+                        - windsurf  Windsurf / Devin Desktop (.windsurfrules)
                         - all       All detected tools (default)
 
     --parallel          Install to all tools simultaneously (future feature)
@@ -479,7 +488,7 @@ main() {
         echo "  - Cursor (https://www.cursor.com/)"
         echo "  - GitHub Copilot (https://github.com/copilot)"
         echo "  - Aider (https://aider.chat/)"
-        echo "  - Windsurf (https://windsurf.com/)"
+        echo "  - Windsurf / Devin Desktop (https://windsurf.com/)"
         exit 1
     fi
 
