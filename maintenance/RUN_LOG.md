@@ -7814,3 +7814,19 @@ No new platform fact is asserted. Both lines restate what the PPC Strategist's s
 **Discoverability.** No count, name or capability change; README, About description, badges and manifests untouched.
 
 **Deferred.** Writing one rule file per agent to `.devin/rules/` (the current convention) instead of the single `.windsurfrules` would be a behaviour change to the installer; not done this run.
+
+## 2026-12-31 — Skill scout (email / analytics / ops): ENHANCED — the lead response and routing audit, in the Marketing Ops Architect (automated)
+
+**Run type: ENHANCE.** Email / analytics / ops was the oldest focus (last 12-27). The last eleven scout runs were ENHANCE, so rule 4 put an ADD first. The candidate role, a lead-management / routing analyst, is owned by `analytics-marketing-ops-architect` (Rule 1, lifecycle and handoff criteria), so adding it would duplicate an owner. No agent was manufactured. Counts stay 98 agents / 19 skills.
+
+**Sources.** [coreyhaines31/marketingskills](https://github.com/coreyhaines31/marketingskills) `skills/revops/references/lead-response.md` (added in 2.14.66, 2026-12-29) and [davidcelekli/davidc-revops](https://github.com/davidcelekli/davidc-revops) `revops-lead-lifecycle` (the 12-27 watch), both MIT (GitHub API, 2026-12-31), both read in full. Ideas only, credited in-file. The Harvard Business Review article behind the usual speed-to-lead multipliers was offline (a security-incident notice) on 2026-12-31, so no figure from it is quoted.
+
+**Gap.** The Social Ads Specialist hands "routing and speed-to-lead" to the Ops Architect, and the Ops Architect said only that speed-to-lead "is the entire game" in one quadrant. `misrout`, `speed to lead` and `Wilson` were 0 roster-wide, `round-robin` appeared once (a workflow list item in the Email Automation Engineer), and nothing defined the SLA clock, the denominator or a fair rotation.
+
+**Change (both copies, byte-identical).** New section *Auditing the Handoff: Speed to Lead, Queues and Fair Distribution* above the GA4 audit, with five parts. A written clock per intent tier. Due/pending counting with misses kept, the median, never-touched counts and queue time split from rep time. An original eight-lead worked example with a five-row table of counting slips. The within-tier caution on published multipliers and a randomised half-tier test, read by `analytics-performance-analyst`. Weighted balance (expected = leads × weight ÷ available weight), assigning to the rep furthest below expected, keeping the original owner on reassignment, and owned-account and customer leads kept out of the rotation, with a replay test and an outcome-by-a-set-day check. The *Lead Response & Routing Audit* deliverable names the boundaries: `email-automation-engineer` builds the assignment workflow, `sales-pipeline-analyst` owns stages after acceptance, and `paid-media-social-ads-specialist` owns the form. The frontmatter description and the *Lead Lifecycle Adherence* metric point to it.
+
+**Discoverability.** The `marketing-analytics` description swapped `sample size` (still covered by `not enough traffic to A/B test` and the full list) for `speed to lead` (1,013/1,024). The full phrase list gained seven phrases. The agent table row, README roster line, `AGENTS_INDEX.md`, `llms.txt` and `CHANGELOG.md` name the capability. No count change, so the badges and About description are unchanged.
+
+**Verification.** `lint-agents.sh` 2/2 pass; `cmp` identical; `check-skill-descriptions.sh` passes; internal links checked.
+
+**Deferred.** `revops-outbound-compliance` (consent basis by country before a send, opt-out timing, owned-account touches) maps to `sales-outbound-strategist` and `email-deliverability-specialist`; compare on a later sales or email run.
