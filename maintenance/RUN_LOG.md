@@ -7830,3 +7830,17 @@ No new platform fact is asserted. Both lines restate what the PPC Strategist's s
 **Verification.** `lint-agents.sh` 2/2 pass; `cmp` identical; `check-skill-descriptions.sh` passes; internal links checked.
 
 **Deferred.** `revops-outbound-compliance` (consent basis by country before a send, opt-out timing, owned-account touches) maps to `sales-outbound-strategist` and `email-deliverability-specialist`; compare on a later sales or email run.
+
+## 2027-01-01 — Maintenance: Email Automation Engineer routes by weighted rotation, matching the Ops Architect (automated)
+
+**Health check (clean, no P0).** The marketplace and both plugin manifests (`saas-marketing`, `campaign-board`) jq-parse with their required fields. All 19 skills have `name` + `description`. Lint passes on all 98 agents across the 17 CI directories. There are 0 broken internal `.md` links. The AEO/GEO playbook "Last reviewed" date (2026-12-18) is inside 90 days. Public counts 98/19/17 match the README badge, the manifests, the CATALYST description and the live GitHub About. The remaining `80 agents` / `81 agents` strings are dated history notes.
+
+**Item.** The maintenance-sized part of the 2026-12-31 scout watch item. `email-automation-engineer` told readers to build "round-robin assignment: cycling leads through sales reps equally", while `analytics-marketing-ops-architect` (*Fair distribution is weighted, not equal*, shipped 12-31) says equal counts are fair only at equal capacity. The two agents contradicted each other.
+
+**Change (both copies, byte-identical).** The two bullets (equal round-robin, least-burdened) became one weighted-rotation bullet: a weight per rep, the next lead to the rep furthest below expected share, owned-account and customer leads skipping the rotation, the original owner kept when a lead is reassigned, and a pointer to *Auditing the Handoff*, which owns the rule.
+
+**Discoverability.** No count, name or capability change. The About description, README, badges and manifests are unchanged.
+
+**Verification.** `lint-agents.sh` 2/2 pass; `cmp` identical; the pointed-to section heading exists.
+
+**Deferred.** The `davidc-revops` `revops-outbound-compliance` and `revops-marketing-performance` comparisons stay on the backlog for a sales or email run.

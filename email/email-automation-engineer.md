@@ -204,8 +204,7 @@ _The evidence tiers and contamination mechanics are defined and cited in `email-
   - If lead has company affiliation → route to sales rep owning that account/region
   - If lead is from target ICP → route to inside sales (higher priority)
   - If lead is outside ICP but engaged → route to marketing qualified pool for secondary follow-up
-  - Round-robin assignment: cycling leads through sales reps equally
-  - Workload balancing: assigning to least-burdened rep (if available)
+  - Weighted rotation, not equal counts: each rep carries a weight (1 at full capacity, less while ramping, 0 while away) and the next lead goes to the rep furthest below their expected share. Leads at accounts that already have an owner, and leads from existing customers, skip the rotation (the account-owner rule above). Keep the original owner on the record when a lead is reassigned. This workflow builds the rule; the rule and its audit belong to `analytics-marketing-ops-architect` (*Auditing the Handoff: Speed to Lead, Queues and Fair Distribution*)
 
 - Lead scoring threshold: starting conservative (only hottest leads to sales) then lowering threshold as process matures and false positive rate understood
 
