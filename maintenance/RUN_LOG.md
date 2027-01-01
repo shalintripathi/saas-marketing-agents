@@ -7844,3 +7844,19 @@ No new platform fact is asserted. Both lines restate what the PPC Strategist's s
 **Verification.** `lint-agents.sh` 2/2 pass; `cmp` identical; the pointed-to section heading exists.
 
 **Deferred.** The `davidc-revops` `revops-outbound-compliance` and `revops-marketing-performance` comparisons stay on the backlog for a sales or email run.
+
+## 2027-01-01 — Skill scout (paid / social): ENHANCED — the CPL Change Diagnosis, in the Social Ads Specialist (automated)
+
+**Run type: ENHANCE.** Paid / social was the oldest focus (last 12-28). The last twelve scout runs were ENHANCE, so rule 4 put an ADD first. The one new candidate, a paid performance diagnostician, would have duplicated two owners: `paid-media-social-ads-specialist` (the platforms) and `analytics-performance-analyst` (the general change-reading method). No agent was manufactured. Counts stay 98 agents / 19 skills.
+
+**Source.** [Ryze-AI-Adgent/meta-ads-skills](https://github.com/Ryze-AI-Adgent/meta-ads-skills) `meta-performance-drop` 1.2.0 (MIT, verified 2027-01-01; 278★, up from 0–1★ on the 12-08 sweep), read in full with its NOTICE. Ideas only, credited in-file along with the two MIT sources its NOTICE names.
+
+**Gap.** The Specialist's fatigue section watches the early signals, but nothing answered "CPL jumped, why?" with arithmetic. `normal swing`, `rate effect` and `breakdown effect` were 0 roster-wide, and the analyst's mix rule is generic.
+
+**Change (both copies, byte-identical).** New section *When Cost per Lead Jumps: Diagnose the Drop Before Touching the Account*, above *Native Lead Forms*, in four steps. (1) A swing test by spend share (z, |z| ≥ 2 as a rule of thumb, no test below about 10 results), with the qualified count read at maturity. (2) Counting kept apart, extra cost at the old rate, and the mix/rate split, with a three-campaign worked table. (3) The CPM × CTR × conversion identity with a routing table (auction, creative, after the click, tracking break), and the same example traced to a deliberate form filter that held CPQL at 500. (4) A dated edit timeline with Meta's learning rule referenced and no invented rule for LinkedIn, Reddit or X, and changes sent through the write gate. Added a *CPL Change Diagnosis* deliverable, a success metric, and a frontmatter clause. All example arithmetic was checked in Python.
+
+**Discoverability.** The `paid-media-ops` description swapped `why did our Google Ads CPA go up` (kept in the full phrase list, which gained ten phrases) for `why did our CPL jump` (1,013/1,024). The agent table row, README roster line, `AGENTS_INDEX.md`, `llms.txt` and `CHANGELOG.md` name the capability. No count change, so the About description, badges and manifests are unchanged.
+
+**Verification.** `lint-agents.sh` 2/2 pass; `cmp` identical; `check-skill-descriptions.sh` passes; internal links checked.
+
+**Deferred.** Compare Ryze `meta-audience-overlap` with the Budget Optimizer's *Two Campaigns, One Buyer* on a later paid run. Meta's *What's new in placement settings* re-read (12-28 note) stays open.
