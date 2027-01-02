@@ -7860,3 +7860,19 @@ No new platform fact is asserted. Both lines restate what the PPC Strategist's s
 **Verification.** `lint-agents.sh` 2/2 pass; `cmp` identical; `check-skill-descriptions.sh` passes; internal links checked.
 
 **Deferred.** Compare Ryze `meta-audience-overlap` with the Budget Optimizer's *Two Campaigns, One Buyer* on a later paid run. Meta's *What's new in placement settings* re-read (12-28 note) stays open.
+
+## 2027-01-02 — Maintenance: PPC Strategist's target-bidding flags resolved against Google's own pages (automated)
+
+**Health check (clean, no P0).** The marketplace and both plugin manifests jq-parse with required fields. All 19 skills have `name` + `description`. There are 0 broken internal `.md` links. The AEO/GEO playbook "Last reviewed" date (2026-12-18) is inside 90 days. Public counts of 98 agents / 19 skills / 17 disciplines match the README badge, the CATALYST description and the live GitHub About.
+
+**Item.** The 2026-11-09 backlog item: re-read Google's [Changes to target-based bid strategies](https://support.google.com/google-ads/answer/17061251) in a browser, then confirm or remove the two points `paid-media-ppc-strategist` flagged as unconfirmed (sourced from trade press).
+
+**Read.** The full page this time (built-in browser), plus its companion [FAQ](https://support.google.com/google-ads/answer/17125145), whose collapsed answers were read from the page DOM. (1) **Demand Gen Target CPC: confirmed.** The FAQ names Target CPA, Target ROAS and "Target CPC (Demand Gen only)", and says manual CPC and Target Impression Share are unaffected. (2) **"Bid Target Adjustment Tool": removed.** Neither Google page names it. What Google documents is a mandatory service announcement to potentially affected advertisers, plus recommended targets on the Recommendations page for likely-affected campaigns, none calculated below 7 conversions. The FAQ also gives the rollout completion date, 27 August 2026.
+
+**Change (both copies, byte-identical).** *Scope, as Google states it* now names the covered strategies, the completion date, the announcement and recommendations, and the 7-conversion floor, with the B2B consequence: a missing recommendation means "not calculated", not "not affected". The four-decision table's *Match recent performance* row now quotes the FAQ's "shouldn't experience noticeable volatility" and keeps the read at 1 to 2 conversion cycles. The sources note is rewritten. The FAQ's "reacts to target changes in real time" is flagged as contested against the Learning-status documentation, and Rule 9 is kept. The two trade-press citations were removed.
+
+**Discoverability.** No count, name or capability change. The About description, README, badges and manifests are unchanged.
+
+**Verification.** `lint-agents.sh` 2/2 pass; `cmp` identical; no trade-press citation remains in the agent.
+
+**Deferred.** The DSA re-read (due 2027-01-11) was not done early, so it can catch Google's 15 January reminder.
