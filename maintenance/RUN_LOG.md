@@ -7876,3 +7876,19 @@ No new platform fact is asserted. Both lines restate what the PPC Strategist's s
 **Verification.** `lint-agents.sh` 2/2 pass; `cmp` identical; no trade-press citation remains in the agent.
 
 **Deferred.** The DSA re-read (due 2027-01-11) was not done early, so it can catch Google's 15 January reminder.
+
+## 2027-01-02 — Skill scout (content / SEO): ENHANCED — sites an AI app builder generated, in the Technical SEO Auditor (automated)
+
+**Run type: ENHANCE.** Content / SEO was the oldest focus (last 12-29). The last thirteen scout runs were ENHANCE, so rule 4 put an ADD first. The zero-grep topics (AI site builders, SEO lead attribution) resolved to `seo-technical-auditor` and the analytics attribution owners. No agent was manufactured. Counts stay 98 agents / 19 skills.
+
+**Source.** [Thibaultbm/seo-geo-aeo](https://github.com/Thibaultbm/seo-geo-aeo) `seo-ai-site-builders` 1.0.0 (MIT, verified 2027-01-02), read in full. Ideas only, credited in-file. Facts are cited to Google's *JavaScript SEO basics* and *Dynamic rendering as a workaround* and to Vercel's *The rise of the AI crawler*, all read 2027-01-02.
+
+**Gap.** Marketing sites, launch pages and free tools are now often generated in Lovable, Bolt, v0, Replit, Base44 or Bubble, and many serve an empty JavaScript shell. The roster had Rule 6 (what Googlebot renders) and one render-layer line in the AI Search Optimizer, but no diagnosis, no host-vs-code check and no fix choice. `Lovable` and `AI site builder` were 0 roster-wide.
+
+**Change (both copies, byte-identical).** New section *A Site a Generator Built Serves Whatever Its Host Renders*, above *Markup Buys a Display Feature*, in five parts. (1) Why it costs more now: the render queue and "not all bots can run JavaScript" from Google, plus the Vercel/MERJ crawler observation, dated and flagged. (2) A raw-HTML proof on five page types: the sentence test, head tags, `h1`, `<a href>` links and JSON-LD, with a second fetch as an AI crawler. (3) Builder, host and code ownership recorded first, because rendering can belong to the host and be lost on export. (4) A fix table by page type: platform rendering, build-time prerender, server-rendering framework for the public routes, or a crawler-only stopgap with an end date, which Google calls a workaround. (5) SPA soft 404s with Google's two remedies. Also: Rule 6 points to the section, a new *Rendering Verdict Sheet* deliverable, and a new void trigger (re-host or export of a generated site). `seo-ai-search-optimizer`'s render layer hands empty-shell fixes to the section (both copies). Not carried: the source's word-count thresholds, cost estimates, script and per-platform dates (unconfirmed on vendor pages).
+
+**Discoverability.** The `seo-growth` description swapped `hire an SEO agency or in-house` (kept in the full phrase list) for `Lovable site not indexed` (1,012/1,024). Eleven phrases were added to *More phrases that route here*. The agent table row, README roster line, `AGENTS_INDEX.md`, `llms.txt` and `CHANGELOG.md` name the capability. No count change, so the About description, badges and manifests are unchanged.
+
+**Verification.** `lint-agents.sh` 3/3 pass; `cmp` identical for both agents; `check-skill-descriptions.sh` passes; internal links checked.
+
+**Deferred.** The claude-seo PR #519 self-triggered-WAF-block paragraph (watch since 12-17) is the next content/SEO candidate. The jdevalk #394 WebMCP watch stays open.
